@@ -43,6 +43,7 @@ git clone https://github.com/mtlgames/osu-tatakae-ouendan-en
 cd osu-tatakae-ouendan-en
 # copy your dump to: rom/Osu! Tatakae! Ouendan! (J)(ProjectG).nds
 #   (67108864 bytes, SHA-1 f3b94b69e52ec935711521bbe6b7d9f9f3e6a3cb; the build refuses any other dump, see rom.sha1)
+python -m pip install -r requirements.txt
 python -X utf8 tools/build.py                          # -> build/osu-tatakae-ouendan_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```

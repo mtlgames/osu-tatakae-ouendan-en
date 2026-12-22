@@ -1,6 +1,7 @@
 # ROM layout, files and compression
 
-Tool: `tools/nitro.py unpack` writes every file decompressed to `work/unpacked/`.
+Tools: `tools/nitro.py unpack` writes every file decompressed to `work/unpacked/`; `tools/ndsimage.py` compresses files and
+the ARM9 and lays the image out again (`rebuild()`, used by `tools/build.py`).
 
 ## Layout (verified: read from the header and the FAT)
 - 64 MiB image, used size 0x3FF4410 (header 0x80). The 48,112 bytes after it hold the Download Play RSA signature
@@ -12,13 +13,20 @@ Tool: `tools/nitro.py unpack` writes every file decompressed to `work/unpacked/`
 
 ## Compression
 - **ARM9 is BLZ-compressed** (verified: `ndspy.codeCompression.decompress` gives 568,664 bytes with readable paths and
-  code). The module-params word for the compressed end (0x02052E64) is in the block at 0xAFC. Autoloads: ITCM
+  code). The module-params word for the compressed end (0x02052E64) is at 0xB10, in the block at 0xAFC. Autoloads: ITCM
   0x01FF8000 (0x620 bytes) and DTCM 0x027C0000 (0x60 bytes). Static BSS: 0x0208A6C0-0x0209D640.
+  12 bytes follow the stored ARM9 (`2106c0de`, two offsets), not counted in its header size.
 - **Every file whose extension ends in `_` is one LZ10 stream** (type 0x10), nothing around it (verified: all 11,333 of
   them decompress). The other 45 files are raw.
 - The game accepts files recompressed by another LZ10 encoder: see "Poison test" in `graphics.md`.
-- `ndspy.lz10.compress` output is not byte-identical to the original's (1 of 60 sampled files matched) and is 1% bigger.
-  The identity build must therefore copy untouched files, not recompress them.
+- **The original's encoders are reproduced exactly** in `tools/ndsimage.py` (verified: all 11,333 files and the ARM9 come
+  back byte for byte, `tests/test_identity.py`). Both are greedy: the longest match (3-18 bytes), the nearest of that
+  length.
+  - LZ10: distance 4-4096, overlap allowed, no padding after the stream.
+  - ARM9: runs from the end backwards, distance 3-4098, a match never overlaps its own output. The first 0x4000 bytes stay
+    plain. Padded with 0xFF to a multiple of 4. If the start doesn't compress, more of it must stay plain, because the
+    game unpacks in place; the tool does that.
+  - Don't use `ndspy.lz10.compress`: its output differs and is 1% bigger.
 
 ## File types
 | Files | What |
@@ -38,8 +46,12 @@ Inside a stage: `IN`/`OP` intro, `KNA`-`KND` the scenes between phases (`GD` goo
 during play, `OV` game over, `ED` ending (guess for `OV` and `ED`: from the names and the pictures).
 
 ## Room for bigger files
-- 48 KB is free after the used area, less than the redraws may need. Up to 2.9 MB more comes from packing files closer
-  than 512 bytes (guess: nothing in the game depends on the 512 alignment; test it in phase 3).
+- 48 KB is free after the used area, less than the redraws may need. Packing files at 4 bytes instead of 512 frees 2.9 MB
+  more: `ndsimage.rebuild(..., align=4)`. Turn it on when a build says it is too big.
+- **The game depends on neither the 512 alignment nor on where things sit** (verified 2026-12-23): an image with files at 4
+  bytes and an ARM9 stored 102,788 bytes bigger, so that the ARM7, file table, banner and all files moved, passed
+  `tools/debug/check.py` (148 scenes, 5 saves, 1,518 movie shots); 147 of 150 proof shots are identical to the normal
+  build's, the other 3 differ in under 1% of the pixels. Emulator only, not tried on hardware.
 - The image is already the full 64 MiB. Going past it needs a 128 MiB header capacity byte: avoid it.
 - ARM9 zero runs of 1,248 bytes at 0xB20 and 4,384 at 0x1EE0 are candidates for code, not proven free.
 

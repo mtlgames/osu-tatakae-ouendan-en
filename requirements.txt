@@ -1,0 +1,4 @@
+ndspy>=4.2
+numpy>=2
+pillow>=11
+pytest>=8
