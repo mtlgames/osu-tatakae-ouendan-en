@@ -8,7 +8,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua`, `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='intro_s05'" --frames 1500 --shot-every 100` (148 scenes in `tools/debug/scenes.tsv`, options at the top of `warp.lua`; never ask the user to play to a scene; add a missing scene there)
+- Shots:    `python -X utf8 tools/debug/view.py "s05/OP_*" --hold 0` shows any movie shot in the game (names: `tools/movies.py --list`). Saves: `tools/debug/save.py`. All of the debug tool: `python -X utf8 tools/debug/check.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

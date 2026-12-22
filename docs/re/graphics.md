@@ -54,4 +54,5 @@ Don't redraw these (guess, except `2d/title`: no script and no ARM9 path names t
 - `2d/`: `btn`, `logo`, `title`, `bg/d_g_bg`, `menu/rank_lv_m`, `menu/wireless`.
 - `3d/`: `bar_yellow`, `btn`, `icon_roll_arrow`, `pen`, `red_a_s`, `start_s`, and in `menu/`: `dlbtn`, `face`, `face_m`,
   `m_name`, `m_s_0`-`m_s_3`, `message1`, `message2`, `moji`, `msg_board`, `triangle`.
+- Pictures used only by the shots that no list plays (`screens.md`, Movie player). Do these last, if at all.
 The marker tour (phase 5) and QA (phase 8) will show it if one of them is loaded after all.
