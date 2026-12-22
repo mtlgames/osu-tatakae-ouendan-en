@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phase 3 (identity build) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_identity.py` exits 0.
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 (extract) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_extract.py` exits 0.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
@@ -15,14 +15,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3: `tools/ndsimage.py` rebuilds the image. All 11,333 compressed files and the ARM9 recompress to the original's
     bytes. `tools/build.py` goes through it: fill `files` / `arm9` in `build()` to insert edits. An image with everything
     moved and files packed closer (2.9 MB more room, `align=4`) passed the whole debug check (`docs/re/files.md`).
-- **Next:** phase 4. The text is pictures, so the round trip to prove is the graphics one: tiles, screens, sprite cells,
-  palettes and textures of every row in `script/graphics.tsv` decoded to a PNG and encoded back to the same bytes, plus
-  the banner and the two Download Play strings. Coverage: every row's files are extracted. `tools/nitro.py` only decodes
-  today, and its texture sizes are guesses (the real ones are in the ARM9).
+  - Phase 4: `tools/gfx.py` turns all 1,606 pictures of the 1,397 rows into indexed PNGs and back to the same bytes
+    (`script/pictures.tsv` = their files); `tools/romtext.py` does the 8 strings (`script/strings.tsv`). Real texture
+    formats and widths: `script/textures.tsv`, logged from the game's loader. Details: `docs/re/graphics.md`.
+- **Next:** phase 5.
+  - Writer for changed pictures: `gfx.encode()` keeps the original map, tile count and palette rows, and refuses what they
+    can't show. Lettering needs one that makes new tiles (shared tiles split, at most 1,024 per map), picks palette rows,
+    and adds or moves sprites. Prove it in the game first: find out how much video memory each layer has.
+  - Marker build: put each row's id into its picture, insert through `files` in `tools/build.py`, tour with `view.py` and
+    the warps. Japanese that stays, or ids that never show, are survey mistakes.
+  - Width gate: there is no text engine, so it is the size of each bubble and sprite. Bubbles are mostly vertical Japanese,
+    so English needs horizontal lettering in tall shapes.
 - **Later phases, already known:**
   - `warp.lua` hooks fixed ARM9 addresses. A build that moves code must keep them or update the constants at its top.
-  - Phase 5: there is no engine to extend for text. The width gate is the size of each bubble and sprite; bubbles are
-    mostly vertical Japanese, so English needs horizontal lettering in tall shapes.
   - Phase 6: rule once on the tiny 応援 star crests and costume emblems (translate or leave) before any redraw. The song
     titles are written two ways in the original (狙い撃ち / 狙いうち, 太陽は / 太陽が燃えている): the glossary needs one each.
     About 80 movie shots are in no play list (`docs/re/screens.md`): redraw pictures only they use last, if at all.

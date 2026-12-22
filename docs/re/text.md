@@ -19,6 +19,8 @@ opens it.)
 - Pointers are plain u32 RAM addresses. The strings can grow in place only to 0x89808 and 0x89850; both have one
   pointer, so relocating is easy.
 - The banner's CRC16 (banner +2, over 0x20-0x83F) must be updated with the text.
+- `script/strings.tsv` holds them; `tools/romtext.py` extracts and writes them in place (round trip and banner CRC tested in
+  `tests/test_extract.py`).
 - No control codes, no script, no text engine.
 
 ## The one font

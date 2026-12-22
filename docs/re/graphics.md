@@ -23,10 +23,27 @@ What it does not guarantee:
 - **Sprites** (verified the same way): `NCER` cells + `NCGR` + `NCLR`. Take the tile mapping from the **NCGR** (0 = 2D,
   0x10 / 0x100010 = 1D 32K / 64K). The mapping field in many NCERs is junk (0x12FDE4).
 - An `NCLR` with a `PMCP` chunk holds only some palette slots; the chunk lists which.
-- **Textures** (`data/3d`, verified by rendering, sizes and formats guessed by the tool): raw pixels with no header. The
-  colour count gives the format (4: 2 bpp, 16: 4 bpp, 256: 8 bpp, 18: A3I5, 6: A5I3; with an `.ntfi`: 4x4 blocks). The width
-  is the one where neighbouring rows look most alike. The real sizes are in the ARM9.
+- **Textures** (`data/3d`): raw pixels with no header. Format and width are in `script/textures.tsv`; its `source` column
+  says how each is known: `loader` = logged from the game's loader at 0x02065D04 over all 148 scenes with
+  `tools/debug/texlog.lua` (verified), `code` = read from the call in the ARM9, `sibling` = same as a logged one of the
+  same family, `guess` = never loaded there, from the colour count and the look. The loader is told 128x32 for
+  `hk/kiai_graph` and 128x256 for `menu/fukidashi`, but the files hold only the upper half.
+  Of the survey's guesses 12 were wrong; seen again at the right size, none hid Japanese the survey had missed.
 - **Which files go together** is not always a matter of names. For movies the `.omv` script says it.
+
+## Out of the ROM and back: `tools/gfx.py`
+Verified by `tests/test_extract.py`: all 1,606 pictures of the 1,397 rows go through a PNG and back to the same bytes, with
+the tiles they show wiped first; maps, sprite attributes and palettes too.
+- `script/pictures.tsv` gives the files of every copy of a row's picture (109 rows have 2 to 10 copies). The PNG holds the
+  game's colour numbers; the format is described at the top of `gfx.py`.
+- `gfx.encode()` keeps the map and the tile count. It refuses (`DoesNotFit`) a picture where two places that share a tile
+  now differ, where a tile uses another palette row, or with ink where there is no sprite. New lettering will often need new
+  tiles, palette rows or sprites: that writer is still to do. `write_screen` and `write_cells` already store changed
+  entries of the same count.
+- 126 of the 323 cell banks have overlapping sprites (up to 5 layers). Lettering is nearly always a sprite of its own.
+- Limits: a map entry has 10 bits for the tile number (1,024 tiles); some files hold more, reached only by sprites or never.
+- 56 of the files have a few tiles with ink that no picture shows: filler and scraps of scenery, no text
+  (`script/unshown.tsv`, looked at).
 
 ## Movie scripts (`.omv`)
 Verified for the file names: rendering by these pairs unscrambled every picture that pairing by name had garbled. The rest

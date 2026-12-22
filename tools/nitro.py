@@ -217,15 +217,21 @@ def to_image(cv, mask, pal):
     return Image.fromarray(rgba, "RGBA")
 
 
-def grid(images, width=512, gap=4):
+def grid_spots(sizes, width=512, gap=4):
+    """Places for boxes of these (w, h) in rows, and the size of the whole grid: [(x, y)], w, h."""
     x = y = row = 0
     spots = []
-    for im in images:
-        if x and x + im.width > width:
+    for w, h in sizes:
+        if x and x + w > width:
             x, y, row = 0, y + row + gap, 0
         spots.append((x, y))
-        x, row = x + im.width + gap, max(row, im.height)
-    out = Image.new("RGBA", (max(s[0] + i.width for s, i in zip(spots, images)), y + row), (0, 0, 0, 0))
+        x, row = x + w + gap, max(row, h)
+    return spots, max(s[0] + w for s, (w, _) in zip(spots, sizes)), y + row
+
+
+def grid(images):
+    spots, w, h = grid_spots([im.size for im in images])
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     for s, im in zip(spots, images):
         out.paste(im, s)
     return out
@@ -253,19 +259,45 @@ def pal_for(stem, pals):
     return best(pals, stem)
 
 
-def tex_dims(n):
-    """Likely (w, h) of an n-pixel texture: powers of two, w >= h, w <= 4h; several fit, so take the squarest."""
-    for h in (1024, 512, 256, 128, 64, 32, 16, 8):
-        if n % h == 0 and n // h >= h and (n // h) & (n // h - 1) == 0:
-            return n // h, h
-    return None
+def textures():
+    """{name under data/3d: (DS texture format, width, palette file)}: script/textures.tsv. The files carry neither, so
+    the table holds what the game passes to its loader (tools/debug/texlog.lua); see its `source` column."""
+    lines = (REPO / "script/textures.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    return {n: (int(f), int(w), pal) for n, f, w, pal, _ in (line.split("\t") for line in lines)}
 
 
-def render_4x4(raw, info, pal):
+# Bits per pixel by DS texture format: 1 A3I5, 2 4 colours, 3 16 colours, 4 256 colours, 5 4x4 blocks, 6 A5I3.
+TEX_BITS = {1: 8, 2: 2, 3: 4, 4: 8, 5: 2, 6: 8}
+
+
+def unpack_bits(raw, bits):
+    """Pixel values, lowest bits first, as the DS stores 2- and 4-bit pixels."""
+    raw = np.frombuffer(raw, np.uint8)
+    return np.stack([(raw >> s) & ((1 << bits) - 1) for s in range(0, 8, bits)], 1).reshape(-1)
+
+
+def pack_bits(px, bits):
+    px = np.asarray(px, np.uint8).reshape(-1, 8 // bits)
+    return np.bitwise_or.reduce(px << np.arange(0, 8, bits, dtype=np.uint8), axis=1).astype(np.uint8).tobytes()
+
+
+def texel_colours(fmt, pal):
+    """RGBA of each of the 256 values a pixel of a format 1, 2, 3, 4 or 6 texture can have."""
+    v = np.arange(256)
+    if fmt == 1:
+        index, alpha = v & 31, (v >> 5) * 36
+    elif fmt == 6:
+        index, alpha = v & 7, (v >> 3) * 8
+    else:
+        index, alpha = v, np.where(v == 0, 0, 255)
+    return np.column_stack([pal[np.minimum(index, len(pal) - 1)], alpha]).astype(np.uint8)
+
+
+def render_4x4(raw, info, pal, w):
     """Format 5 (4x4 blocks, 2 bits a pixel); info = one u16 per block: palette offset / 2, mode in bits 14-15."""
     blocks = np.frombuffer(raw, "<u4")
     info = np.frombuffer(info, "<u2")
-    w, h = tex_dims(len(blocks) * 16)
+    h = len(blocks) * 16 // w
     out = np.zeros((h, w, 4), np.uint8)
     pal = np.vstack([pal, np.zeros((8, 3), np.uint8)]).astype(np.uint16)
     for i, (b, e) in enumerate(zip(blocks.tolist(), info.tolist())):
@@ -285,37 +317,11 @@ def render_4x4(raw, info, pal):
     return Image.fromarray(out, "RGBA")
 
 
-def render_texture(path, pal_path):
-    """The files carry no format or size: guess the format from the colour count (18 colours: A3I5, 6: A5I3)."""
-    raw = np.frombuffer(path.read_bytes(), np.uint8)
-    pal = bgr555(pal_path.read_bytes()) if pal_path else GREY[:256]
-    n = len(pal)
-    info = path.with_name(path.name.replace(".ntft", ".ntfi"))
-    if info.exists():
-        return render_4x4(raw.tobytes(), info.read_bytes(), pal)
-    alpha = None
-    if n <= 4:
-        px = np.stack([(raw >> s) & 3 for s in (0, 2, 4, 6)], 1).reshape(-1)
-    elif n <= 8:
-        px, alpha = raw & 7, (raw >> 3) * 8
-    elif n <= 16:
-        px = np.stack([raw & 15, raw >> 4], 1).reshape(-1)
-    elif n <= 32:
-        px, alpha = raw & 31, (raw >> 5) * 36
-    else:
-        px = raw
-    if not tex_dims(len(px)):
-        return None
-    flat = pal[np.minimum(px, n - 1)].astype(np.int32)
-    # The width isn't stored either: the right one makes neighbouring rows most alike (ties: the squarest).
-    widths = [w for w in (8, 16, 32, 64, 128, 256, 512) if len(px) % w == 0 and 1 / 8 <= w * w / len(px) <= 16]
-    w = min(widths, key=lambda w: (round(float(np.abs(np.diff(flat.reshape(-1, w, 3), axis=0)).mean()), 2),
-                                   abs(np.log2(w * w / len(px)))))
-    dims = (w, len(px) // w)
-    cv = np.minimum(px, n - 1).reshape(dims[1], dims[0])
-    a = np.where(px == 0, 0, 255) if alpha is None else alpha
-    rgba = np.dstack([pal[cv], a.reshape(cv.shape)])
-    return Image.fromarray(rgba.astype(np.uint8), "RGBA")
+def render_texture(path, fmt, w, pal_path):
+    raw, pal = path.read_bytes(), bgr555(pal_path.read_bytes())
+    if fmt == 5:
+        return render_4x4(raw, path.with_name(path.name.replace(".ntft", ".ntfi")).read_bytes(), pal, w)
+    return Image.fromarray(texel_colours(fmt, pal)[unpack_bits(raw, TEX_BITS[fmt])].reshape(-1, w, 4), "RGBA")
 
 
 NAME = re.compile(rb"mv/[A-Za-z0-9_/]+")
@@ -458,6 +464,7 @@ def render_folder(job):
     """Pair a non-movie folder's files by name (the ARM9 loads them by path, one stem per set)."""
     src, out, folder = job
     rows, errors = [], []
+    tex_table = textures()
 
     def save(im, rel, kind, files):
         rows.append(save_png(out, im, rel, kind, files))
@@ -513,9 +520,9 @@ def render_folder(job):
                 errors.append(f"{rel}/{p.name}: {type(e).__name__}: {e}")
         for p in kinds[".ntft"]:
             stem = p.name.split(".")[0]
-            pl = best(kinds[".ntfp"], stem)
             try:
-                save(render_texture(p, pl), f"{rel}/{stem}.tex.png", "tex", f"{p.name} {pl.name if pl else '-'}")
+                fmt, w, pal = tex_table[f"{rel}/{stem}".removeprefix("3d/")]
+                save(render_texture(p, fmt, w, p.with_name(pal)), f"{rel}/{stem}.tex.png", "tex", f"{p.name} {pal}")
             except Exception as e:
                 errors.append(f"{rel}/{p.name}: {type(e).__name__}: {e}")
     return rows, errors

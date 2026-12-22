@@ -1357,7 +1357,7 @@ id	kind	tiles	used	jp	notes
 3d/govr/continue.tex	label	3d/govr/continue.ntft_	yes	再応援？	continue prompt, red lettering with white outline
 3d/govr/no.tex	label	3d/govr/no.ntft_	yes	いいえ	on a flame
 3d/govr/yes.tex	label	3d/govr/yes.ntft_	yes	はい	on a flame
-3d/hk/graph_t_221_105.tex	label	3d/hk/graph_t_221_105.ntft_	yes	気合 | 時間	axis labels of the result graph, grey on fine stripes; 気合 top left, 時間 bottom right, stretched
+3d/hk/graph_t_221_105.tex	label	3d/hk/graph_t_221_105.ntft_	yes	気合 | 時間	axis labels of the result graph, dark grey on a grey grid; 気合 top left, 時間 bottom right
 3d/hk/kiai_graph.tex	label	3d/hk/kiai_graph.ntft_	yes	気合グラフ	small, blue, black outline
 3d/hk/next.tex	label	3d/hk/next.ntft_	yes	次へ | リプレイ	double button, red and blue half
 3d/hk/stamp.tex	label	3d/hk/stamp.ntft_	yes	たいへん/よく/できました | もうすこし/がんばり/ましょう	two school stamps, vertical, tilted, red with white outline
@@ -1373,7 +1373,7 @@ id	kind	tiles	used	jp	notes
 3d/menu/fukidashi.tex	label	3d/menu/fukidashi.ntft_	yes	応援スタイルを/選ぶべし！	bubble cut at the left and bottom edge
 3d/menu/g_p.tex	system	3d/menu/g_p.ntft_	yes	あと2人参加できます/ゲームを開始しますか？ | あと1人参加できます/ゲームを開始しますか？ | ゲームを開始しますか？ | このゲームを解散しますか？ | 参加プレイヤーを待っています	host lobby messages, red with pale edge on transparent, placed at fixed heights in one texture
 3d/menu/g_s.tex	system	3d/menu/g_s.ntft_	yes	AパートとBパートに分かれて/交互にプレイします//プレイするパートを選んでください | このゲームから抜けますか？ | 青チームと赤チームに分かれて/応援の腕を競います//参加するチームを選んでください | 青チームに参加しました | 赤チームに参加しました | Aパートをプレイします | Bパートをプレイします | 他の参加プレイヤーを/待っています	guest lobby messages, red with pale edge on transparent, placed at fixed heights in one texture
-3d/menu/kettei.tex	label	3d/menu/kettei.ntft_	yes	決定 | もどる	shown scrambled on the sheet: the texture is 512x32, not 64x256; at the right width it is six fading 決定 buttons (red to grey) and a blue もどる
+3d/menu/kettei.tex	label	3d/menu/kettei.ntft_	yes	決定 | もどる	one row of buttons: six fading 決定 (red to grey) and a blue もどる
 3d/menu/m_m_lobbybtn.tex	label	3d/menu/m_m_lobbybtn.ntft_	yes	ゲーム開始 | 青 | 赤 | はい | A | いいえ | B	menu buttons in one texture, white on colour
 3d/menu/m_s_0.tex	sign	3d/menu/m_s_0.ntft_	no	応援	star crest on the headband, not legible, decoration
 3d/menu/m_s_2.tex	sign	3d/menu/m_s_2.ntft_	no	応援	star crest on the cap badge, not legible, decoration
@@ -1383,13 +1383,13 @@ id	kind	tiles	used	jp	notes
 3d/menu/message2.tex	system	3d/menu/message2.ntft_	no	参加するチームを/選んでください | 参加プレーヤーを/まっています | 接続の確認中 | ゲームへの参加が/拒否されました | ゲームに参加しました/間もなく開始します | 白チームに参加しました | 赤チームに参加しました	guest lobby messages, red on grey, 16 pixel lines close together in one texture
 3d/menu/modoru.tex	label	3d/menu/modoru.ntft_	yes	もどる	button, white on orange
 3d/menu/moji.tex	label	3d/menu/moji.ntft_	no	思い込んだら一本気。明日へ向かって	vertical, the same line four times side by side, white pixel font
-3d/menu/opt_btn1.tex	label	3d/menu/opt_btn1.ntft_	yes	格付 | 団 | 応援の記録 | 格付 | 団 | 応援の記録	menu tabs in two states (dark, bright); 団 is part of the icon; lettering stretched wide
-3d/menu/opt_btn2.tex	label	3d/menu/opt_btn2.ntft_	yes	設定 | お試し版の/配信 | 設定 | お試し版の/配信	menu tabs in two states (dark, bright); lettering stretched wide
+3d/menu/opt_btn1.tex	label	3d/menu/opt_btn1.ntft_	yes	格付 | 団 | 応援の記録	two menu tabs side by side, blue and green; 団 is part of the icon
+3d/menu/opt_btn2.tex	label	3d/menu/opt_btn2.ntft_	yes	設定 | お試し版の/配信	two menu tabs side by side, red and orange, with an icon each
 3d/menu/rank_level.tex	label	3d/menu/rank_level.ntft_	yes	格付 | かけだし団員 | 半人前 | 期待のルーキー | 盛り上げ上手 | 一丁前 | 精鋭団員 | 頼れるリーダー | 我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神	twelve rank plates, 格付 is vertical at the left of every plate; rank in black on yellow
 3d/menu/songtitle.tex	label	3d/menu/songtitle.ntft_	yes	ループ&ループ | 恋のダンスサイト | ガッツだぜ！！ | メロディー | リンダ リンダ | ココロオドル | 熱き鼓動の果て | スリル | 大切なもの | 狙いうち | One Night Carnival | Over The Distance | 太陽が燃えている | 上海ハニー | READY STEADY GO	song title plates, white on dark green
 3d/menu/songtitle_b.tex	label	3d/menu/songtitle_b.ntft_	yes	ループ&ループ | 恋のダンスサイト | ガッツだぜ！！ | メロディー | リンダ リンダ | ココロオドル | 熱き鼓動の果て | スリル | 大切なもの | 狙いうち | One Night Carnival | Over The Distance | 太陽が燃えている | 上海ハニー | READY STEADY GO	song title plates, selected state, yellow on bright green, two columns
 3d/osu_text.tex	label	3d/osu_text.ntft_	yes	押忍！ GO！	small, red to yellow, black outline
-3d/pause.tex	label	3d/pause.ntft_	yes	応援再開 | やりなおす | 中止	shown scrambled on the sheet: the texture is 512x32, not 64x256; at the right width it is the three pause menu buttons, yellow on red ovals
+3d/pause.tex	label	3d/pause.ntft_	yes	応援再開 | やりなおす | 中止	the three pause menu buttons in a row, yellow on red ovals
 3d/ren.tex	label	3d/ren.ntft_	yes	連	combo counter mark, red with white outline
 3d/roll_base.tex	label	3d/roll_base.ntft_	yes	応 | 援 | 団	spinner disc, three letters turned 120 degrees each, the disc rotates
 3d/skip.tex	label	3d/skip.ntft_	yes	スキップ	tiny red letters over a white arrow, 23 pixels wide

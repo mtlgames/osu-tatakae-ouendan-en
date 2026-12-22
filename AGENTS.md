@@ -15,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Paths
 - Original ROM: `rom/Osu! Tatakae! Ouendan! (J)(ProjectG).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). In bash, single-quote the name (`!`). Emulator: this repo's own copy in `tools/desmume/` (DeSmuME QA fork `qa-5`, https://github.com/mtlgames/desmume/releases/tag/qa-5; gitignored; default settings work). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: all drawn as graphics; `script/graphics.tsv` lists every picture with Japanese. `python -X utf8 tools/nitro.py unpack`, then `render` (needed once per clone) writes the files to `work/unpacked/` and the pictures to `work/gfx/survey/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: all drawn as graphics; `script/graphics.tsv` lists every picture with Japanese. `python -X utf8 tools/nitro.py unpack`, then `render` (needed once per clone) writes the files to `work/unpacked/` and the pictures to `work/gfx/survey/`. `tools/gfx.py extract [ID..]` writes editable PNGs to `work/gfx/jp/`, `gfx.py check` proves they go back to the same bytes. The few real strings: `script/strings.tsv`, `tools/romtext.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

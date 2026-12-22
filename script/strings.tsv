@@ -1,0 +1,9 @@
+id	place	offset	size	jp	en	notes
+banner_1	banner	0x240	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, Japanese
+banner_2	banner	0x340	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, English
+banner_3	banner	0x440	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, French
+banner_4	banner	0x540	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, German
+banner_5	banner	0x640	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, Italian
+banner_6	banner	0x740	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, Spanish
+dl_title	arm9	0x897D8	48	おす! たたかえ! おうえんだん(おためし)		trial version's title in another DS's Download Play list; pointer at 0x52B1C
+dl_text	arm9	0x89808	72	しんにゅうだんいん、だいかんげい!\r\nためしにおうえんしてみるべし!!		trial version's description there; pointer at 0x52B20

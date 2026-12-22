@@ -32,7 +32,7 @@ the ARM9 and lays the image out again (`rebuild()`, used by `tools/build.py`).
 | Files | What |
 |---|---|
 | `data/2d/**` `.NCGR_ .NCLR_ .NSCR_ .NCER_ .NANR_` | Nitro tiles, palettes, screens, sprite cells, cell animations |
-| `data/3d/**` `.ntft_ .ntfp_ .ntfi_` | raw texture pixels, palettes, 4x4 block info. No header, so no format or size |
+| `data/3d/**` `.ntft_ .ntfp_ .ntfi_` | raw texture pixels, palettes, 4x4 block info. No header: format and width are in `script/textures.tsv` |
 | `data/3d/**` `.nsbmd_ .nsbca_ .nsbtp_` | 3D models (dancers, map) and their animations |
 | `data/mov/**` `.omv_` | movie scripts: one shot of a story scene (layout in `graphics.md`) |
 | `data/**` `.oml_ .oml0_ .oml1_` | movie lists: which `.omv` shots a scene plays. A list name leaves out the difficulty suffix (`e n h x`) of the shot file |
