@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def check(listing=ROOT / "rom.sha1"):
+    """Returns the paths of the verified files."""
+    good = []
     for line in listing.read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
@@ -21,6 +23,8 @@ def check(listing=ROOT / "rom.sha1"):
             got = hashlib.file_digest(f, "sha1").hexdigest()
         if got != want.lower():
             sys.exit(f"{name.strip()}: SHA-1 {got}, expected {want}. Wrong revision, a header, or already patched?")
+        good.append(path)
+    return good
 
 
 if __name__ == "__main__":

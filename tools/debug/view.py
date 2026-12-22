@@ -29,6 +29,9 @@ BROKEN = {"s02/ct06_1", "test"}
 
 def view(rom, names, lengths, out, hold, every):
     """Show names in one boot; returns {name: what went wrong}."""
+    for n in names:  # they end up inside a quoted Lua string
+        if not re.fullmatch(r"[A-Za-z0-9_/]+", n):
+            sys.exit(f"odd shot name: {n!r}")
     frames = 900 + sum(LOAD + (min(hold, lengths[n]) if hold else lengths[n]) for n in names)
     p = subprocess.run([sys.executable, "-X", "utf8", str(pathlib.Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(out),
                         "--script", str(HERE / "warp.lua"), "--var", f"VIEW='{' '.join(names)}'", "--var", f"HOLD={hold}",

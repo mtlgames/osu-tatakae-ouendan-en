@@ -52,12 +52,16 @@ def unpack(out):
     import ndspy.codeCompression
     import ndspy.lz10
     import ndspy.rom
-    rom = ndspy.rom.NintendoDSRom.fromFile(str(next((REPO / "rom").glob("*.nds"))))
+    import check_rom
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(check_rom.check()[0]))
+    out = Path(out).resolve()
     for i, name in rom_names(rom).items():
         data = rom.files[i]
         if name.endswith("_"):
             data = ndspy.lz10.decompress(data)
-        path = out / name
+        path = (out / name).resolve()
+        if not path.is_relative_to(out):
+            sys.exit(f"file name leaves the output folder: {name!r}")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     (out / "arm9.bin").write_bytes(rom.arm9)
