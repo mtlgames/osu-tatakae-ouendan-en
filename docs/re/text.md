@@ -1,0 +1,31 @@
+# Text strings
+
+The game has almost no text strings: dialogue, menus, messages, song titles and credits are all drawn as graphics
+(`graphics.md`). Verified by scanning the decompressed ARM9, ARM7 and every unpacked file outside `sound_data.sdat` for
+runs of five or more Shift-JIS or UTF-16 kana: outside the places below, every hit is code, tile-number, palette or
+animation data. (One stray Windows shortcut, `2d/mv/m04/IN_04/*.lnk`, holds a developer's network path; the game never
+opens it.)
+
+| Where | Encoding | Text | Pointer | Limit |
+|---|---|---|---|---|
+| ROM banner (header 0x68 -> 0xBA600, version 1), six languages at +0x240, 0x100 bytes each | UTF-16LE, NUL-padded | おす! たたかえ! おうえんだん / Nintendo (the same in all six) | fixed offsets | 127 characters |
+| ARM9 0x0208 97D8 (file offset 0x897D8 decompressed) | UTF-16LE, NUL-terminated | おす! たたかえ! おうえんだん(おためし) | u32 at 0x02052B1C | see below |
+| ARM9 0x0208 9808 (0x89808) | UTF-16LE, NUL-terminated, CR LF | しんにゅうだんいん、だいかんげい! / ためしにおうえんしてみるべし!! | u32 at 0x02052B20 | see below |
+
+- The two ARM9 strings are the title and description another DS shows in its Download Play list. Verified: each has
+  exactly one pointer, side by side in one literal pool with `data/mbicon.nbfc` and `.nbfp`, the shape of an
+  MBGameRegistry. Not seen on screen: that needs a second DS. The SDK's limits are 48 characters for the title and 96
+  for the description (guess: from the SDK, not from this game's code).
+- Pointers are plain u32 RAM addresses. The strings can grow in place only to 0x89808 and 0x89850; both have one
+  pointer, so relocating is easy.
+- The banner's CRC16 (banner +2, over 0x20-0x83F) must be updated with the text.
+- No control codes, no script, no text engine.
+
+## The one font
+`data/2d/font10x11.*` and `data/3d/menu/font10x11.ntft_`: 10x11 px cells, 12 to a row, in the DS firmware's nickname
+character set: ASCII, accented Latin, kana, symbols, no kanji (verified: rendered and read). The game draws players' DS
+nicknames in the wireless lobby with it (guess: from the character set). It already has every Latin letter, so it needs
+no change.
+
+## Free space
+See `files.md`, "Room for bigger files".
