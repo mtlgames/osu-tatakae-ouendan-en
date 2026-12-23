@@ -234,6 +234,9 @@ def problems(entry, en, terms):
     jp = entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
+    parts = list(zip(jp.split(" | "), en.split(" | ")))
+    if "~" in [b for _, b in parts]:  # a part that stays as drawn has no terms to check
+        jp = " | ".join(a for a, b in parts if b != "~")
     out = []
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):

@@ -97,10 +97,11 @@ def resize_cells(data, cells):
 class _Pool:
     """The tiles of a file, given out again: `kept` ones stay, the rest is free, new ones go behind."""
 
-    def __init__(self, px, kept, room):
-        self.px, self.room = list(px), max(room, len(px))
+    def __init__(self, px, kept, room, numbers=1 << 20):
+        self.px, self.room = list(px), min(max(room, len(px)), numbers)
         self.free = np.ones(len(px), bool)
         self.free[list(kept)] = False
+        self.free[numbers:] = False  # some files are longer than their map can count
         self.where = {}
 
     def find(self, block):
@@ -152,7 +153,7 @@ def _screens(data, tiles, maps, edits, room):
         same = (old == new).all((1, 2))
         kept.update(lay.tile[same].tolist())
         todo[n] = lay, new, ~same
-    pool = _Pool(tiles.px, kept, room)
+    pool = _Pool(tiles.px, kept, room, 1024)  # a map entry has 10 bits for the tile
     for k in sorted(kept):
         pool.note(tiles.px[k], (k, 0, 0))
     out = {}
@@ -274,17 +275,22 @@ def _cells(data, tiles, banks, edits, room):
         spots, w, h = _spots(cells) if e is not None else ({}, 0, 0)
         if e is not None and not new and e.shape != (h, w):
             raise DoesNotFit(f"{e.shape[1]}x{e.shape[0]}, must be {w}x{h}")
+        whole = e is not None and (not new or (e.px.shape[0] >= h and e.px.shape[1] >= w))  # else only the boxes are given
         for i, cell in enumerate(cells):
             if i in new:
                 continue
             for k, o in enumerate(cell):
-                if e is None or new or (i, k) not in spots:
+                if whole and (i, k) in spots:
+                    (x, y), (ow, oh) = spots[i, k], o.box[2:]
+                    if any(x < b[5] + b[3] and b[5] < x + ow and y < b[6] + b[4] and b[6] < y + oh for b in (e.boxes if new else ())):
+                        raise DoesNotFit(f"a new box lies over cell {i} at {x},{y}: use a free place below or beside the picture")
+                if not whole or (i, k) not in spots:
                     keep(o)
                     continue
                 at = _tiles_of(o, tiles)
                 old = np.array([tiles.px[t] if t < len(tiles.px) else np.zeros((8, 8), np.uint8) for t in at])
                 x, y = spots[i, k]
-                t = _block(e, x, y, *o.box[2:], o)
+                t = _block(e.px if new else e, x, y, *o.box[2:], o)
                 row = o.row
                 if tiles.bpp == 4:
                     r = _one_row(t, f"the sprite at {x},{y}")
@@ -323,6 +329,8 @@ def _cells(data, tiles, banks, edits, room):
             pool.note(t, at)
         cells = all_cells[n]
         cells[i][k] = o._replace(tile=at * unit >> shift, row=row)
+    # The game loads the next file right behind this one, and a sprite can only start at a multiple of `step`.
+    pool.px += [np.zeros((8, 8), np.uint8)] * (-len(pool.px) % step)
     return (resize_tiles(data, np.array(pool.px)),
             {n: resize_cells(banks[n], c) for n, c in all_cells.items() if n in edits})
 

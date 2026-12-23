@@ -20,7 +20,6 @@ import argparse
 import collections
 import concurrent.futures
 import io
-import os
 import struct
 import sys
 from pathlib import Path
@@ -36,6 +35,8 @@ SRC = REPO / "work/unpacked/data"
 SURVEY = REPO / "work/gfx/survey/index.tsv"
 ROWS, PICTURES, UNSHOWN = (REPO / "script" / n for n in ("graphics.tsv", "pictures.tsv", "unshown.tsv"))
 OUT = REPO / "work/gfx/jp"
+# The colours of the hit marks: their own palette file is empty there, these were read from the game during play.
+GLOW = (0x7C1F, 1, 0x2F, 0x940, 0x7D, 0x198F, 0xAC1, 0x3EE0, 0x17E, 0x7E2D, 0x27E, 0x2FE7, 0x77E3, 0x6B55, 0xBDF, 0x7BFF)
 
 
 class Picture(NamedTuple):
@@ -347,6 +348,8 @@ def decode(pic):
     tiles = read_tiles(read(pic.tiles))
     rgb = nitro.GREY if pic.palette == "-" else nitro.load_nclr(SRC / pic.palette)
     alpha = np.where(np.arange(256) % (16 if tiles.bpp == 4 else 256) == 0, 0, 255)
+    if pic.id == "2d/if/glow.cells":
+        rgb = np.tile(nitro.bgr555(struct.pack("<16H", *GLOW)), (16, 1))
     return draw(layout_of(pic.kind, read(pic.map), tiles), tiles), np.column_stack([rgb[:256], alpha]).astype(np.uint8)
 
 
@@ -418,7 +421,7 @@ def round_trip(pic):
 
 
 def for_all(work, pics):
-    with concurrent.futures.ProcessPoolExecutor(max((os.cpu_count() or 2) // 2, 1)) as pool:
+    with concurrent.futures.ProcessPoolExecutor(nitro.WORKERS) as pool:
         return list(pool.map(work, pics, chunksize=16))
 
 

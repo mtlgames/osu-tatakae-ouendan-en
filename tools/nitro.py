@@ -24,6 +24,7 @@ import numpy as np
 from PIL import Image
 
 REPO = Path(__file__).resolve().parent.parent
+WORKERS = min(max((os.cpu_count() or 2) // 2, 1), 6)  # processes at once; check.py runs two sets: more ran out of memory (16 GB)
 
 # Stand-in for a file whose palette lives in another folder: index * 17, repeating every 16 colours.
 GREY = np.stack([np.arange(4096) % 16 * 17] * 3, 1).astype(np.uint8)
@@ -431,9 +432,8 @@ def render_all(src, out):
     folders = [p for p in sorted((src / "data").rglob("*")) if p.is_dir() and
                "2d/mv" not in p.relative_to(src).as_posix() and p.name != "seq"]
     rows, errors = [], []
-    workers = max((os.cpu_count() or 2) // 2, 1)
-    with concurrent.futures.ProcessPoolExecutor(workers) as pool:
-        jobs = [pool.submit(render_scripted, (src, out, items[i::workers * 4])) for i in range(workers * 4)]
+    with concurrent.futures.ProcessPoolExecutor(WORKERS) as pool:
+        jobs = [pool.submit(render_scripted, (src, out, items[i::WORKERS * 4])) for i in range(WORKERS * 4)]
         jobs += [pool.submit(render_folder, (src, out, f)) for f in folders]
         for j in jobs:
             r, e = j.result()

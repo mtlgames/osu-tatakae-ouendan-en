@@ -29,7 +29,12 @@ def rows():
     return [dict(zip(COLUMNS, line.split("\t"), strict=True)) for line in lines[1:]]
 
 
-def decode(raw, place="arm9"):
+def english():
+    """{id: text} of what is translated."""
+    return {r["id"]: r["en"] for r in rows() if r["en"]}
+
+
+def decode(raw,place="arm9"):
     if place == "arm9_tiles":
         return re.sub("[\x80-\xff]+", lambda m: f"<{ord(m[0][0]):02X}-{ord(m[0][-1]):02X}>", raw[:raw.index(0)].decode("latin-1"))
     text = raw.decode("utf-16-le")

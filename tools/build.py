@@ -2,6 +2,7 @@
 
 Inserts the English pictures (gfx/letters/, gfx/en/: tools/insert.py). Files are packed at 4 bytes instead of the
 original's 512 when the result would not fit otherwise (docs/re/files.md)."""
+import struct
 import sys
 from pathlib import Path
 
@@ -18,11 +19,19 @@ OUT = ROOT / "build" / "osu-tatakae-ouendan_en.nds"
 
 
 def build(orig, files):
-    """The patched image for the original image `orig`; files = {path in the ROM: decompressed bytes}."""
+    """The patched image for the original image `orig`; files = {path in the ROM: decompressed bytes}.
+    The strings of script/strings.tsv always go in."""
+    import romtext  # it imports this module
+
+    texts, data = romtext.english(), romtext.places(orig)
+    arm9 = romtext.write("arm9_tiles", romtext.write("arm9", data["arm9"], texts), texts)
+    at = struct.unpack_from("<I", orig, romtext.BANNER)[0]
+    banner = romtext.write("banner", data["banner"], texts)
+    orig = orig[:at] + banner + orig[at + len(banner):]
     try:
-        return ndsimage.rebuild(orig, files)
+        return ndsimage.rebuild(orig, files, arm9)
     except ndsimage.TooBig:
-        return ndsimage.rebuild(orig, files, align=4)
+        return ndsimage.rebuild(orig, files, arm9, align=4)
 
 
 def main():

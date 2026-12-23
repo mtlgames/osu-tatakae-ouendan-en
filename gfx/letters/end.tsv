@@ -1,0 +1,339 @@
+id	op	where	style	text
+2d/mv/end/endroll/bg00_s.screen	clear	0,85,256,17	-	-
+2d/mv/end/endroll/bg00_s.screen	text	1,85,254,16	bubble:16:#ffffff	"Osu! Tatakae! Ouendan"
+2d/mv/end/endroll/bg00_s~2.screen	clear	0,85,256,17	-	-
+2d/mv/end/endroll/bg00_s~2.screen	text	1,85,254,16	bubble:16:#ffffff	"Osu! Tatakae! Ouendan"
+2d/mv/end/endroll/bg01_s.screen	clear	0,11,256,13	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,28,256,15	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,62,256,13	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,79,256,16	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,116,256,14	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,134,256,14	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,169,256,13	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,186,256,15	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,223,256,12	-	-
+2d/mv/end/endroll/bg01_s.screen	clear	0,240,256,16	-	-
+2d/mv/end/endroll/bg01_s.screen	text	1,9,254,16	bubble:11-14:#ffffff	<Executive Producer>
+2d/mv/end/endroll/bg01_s.screen	text	1,27,254,16	bubble:11-14:#ffffff	Satoru Iwata
+2d/mv/end/endroll/bg01_s.screen	text	1,60,254,16	bubble:11-14:#ffffff	<Producers>
+2d/mv/end/endroll/bg01_s.screen	text	1,79,254,16	bubble:11-14:#ffffff	Masako Harada, Shinya Saito
+2d/mv/end/endroll/bg01_s.screen	text	1,115,254,16	bubble:11-14:#ffffff	<Director / Game Design>
+2d/mv/end/endroll/bg01_s.screen	text	1,133,254,16	bubble:11-14:#ffffff	Keiichi Yano
+2d/mv/end/endroll/bg01_s.screen	text	1,167,254,16	bubble:11-14:#ffffff	<Supervisor>
+2d/mv/end/endroll/bg01_s.screen	text	1,185,254,16	bubble:11-14:#ffffff	Masahiko Mashimo
+2d/mv/end/endroll/bg01_s.screen	text	1,221,254,16	bubble:11-14:#ffffff	<Game Concept>
+2d/mv/end/endroll/bg01_s.screen	text	1,240,254,16	bubble:11-14:#ffffff	Ittetsu Suzuki, Atsushi Saito, Taiyo Asari
+2d/mv/end/endroll/bg02_s.screen	clear	0,21,256,13	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,37,256,16	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,73,256,14	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,91,256,16	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,127,256,13	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,145,256,15	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,180,256,13	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,198,256,16	-	-
+2d/mv/end/endroll/bg02_s.screen	clear	0,237,256,12	-	-
+2d/mv/end/endroll/bg02_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	<Storyboards / Character Concepts>
+2d/mv/end/endroll/bg02_s.screen	text	1,37,254,16	bubble:11-14:#ffffff	Kotaro Umeji
+2d/mv/end/endroll/bg02_s.screen	text	1,72,254,16	bubble:11-14:#ffffff	<Illustration / Drawing Director>
+2d/mv/end/endroll/bg02_s.screen	text	1,91,254,16	bubble:11-14:#ffffff	Atsushi Saito
+2d/mv/end/endroll/bg02_s.screen	text	1,125,254,16	bubble:11-14:#ffffff	<Layout Design>
+2d/mv/end/endroll/bg02_s.screen	text	1,144,254,16	bubble:11-14:#ffffff	Risako Watanabe
+2d/mv/end/endroll/bg02_s.screen	text	1,178,254,16	bubble:11-14:#ffffff	<Planning>
+2d/mv/end/endroll/bg02_s.screen	text	1,198,254,16	bubble:11-14:#ffffff	Taiyo Asari, Shinya Matsumoto
+2d/mv/end/endroll/bg02_s.screen	text	1,235,254,16	bubble:11-14:#ffffff	<Scenario>
+2d/mv/end/endroll/bg03_s.screen	clear	0,0,256,16	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,34,256,13	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,52,256,15	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,86,256,14	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,104,256,14	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,139,256,13	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,157,256,16	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,192,256,13	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,209,256,16	-	-
+2d/mv/end/endroll/bg03_s.screen	clear	0,244,256,12	-	-
+2d/mv/end/endroll/bg03_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Koji Ito, Kishiko Miyagi
+2d/mv/end/endroll/bg03_s.screen	text	1,32,254,16	bubble:11-14:#ffffff	<Main Program>
+2d/mv/end/endroll/bg03_s.screen	text	1,51,254,16	bubble:11-14:#ffffff	Tetsuhide Okada
+2d/mv/end/endroll/bg03_s.screen	text	1,85,254,16	bubble:11-14:#ffffff	<Tool / Interface Program>
+2d/mv/end/endroll/bg03_s.screen	text	1,103,254,16	bubble:11-14:#ffffff	David Ventura
+2d/mv/end/endroll/bg03_s.screen	text	1,137,254,16	bubble:11-14:#ffffff	<Interface Design>
+2d/mv/end/endroll/bg03_s.screen	text	1,157,254,16	bubble:11-14:#ffffff	Akinori Ozawa, Hiroyuki Arai
+2d/mv/end/endroll/bg03_s.screen	text	1,190,254,16	bubble:11-14:#ffffff	<Interface Design Support>
+2d/mv/end/endroll/bg03_s.screen	text	1,209,254,16	bubble:11-14:#ffffff	Peacetex
+2d/mv/end/endroll/bg03_s.screen	text	1,240,254,16	bubble:11-14:#ffffff	<Drawing>
+2d/mv/end/endroll/bg04_s.screen	clear	0,7,256,15	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,44,256,12	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,60,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,79,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,99,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,118,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,160,256,12	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,176,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,196,256,16	-	-
+2d/mv/end/endroll/bg04_s.screen	clear	0,236,256,13	-	-
+2d/mv/end/endroll/bg04_s.screen	text	1,6,254,16	bubble:11-14:#ffffff	Risako Watanabe
+2d/mv/end/endroll/bg04_s.screen	text	1,42,254,16	bubble:11-14:#ffffff	<Drawing Support>
+2d/mv/end/endroll/bg04_s.screen	text	1,60,254,16	bubble:11-14:#ffffff	Kotaro Umeji, Tomohiro Kon
+2d/mv/end/endroll/bg04_s.screen	text	1,79,254,16	bubble:11-14:#ffffff	Digital Zero
+2d/mv/end/endroll/bg04_s.screen	text	1,99,254,16	bubble:11-14:#ffffff	Trans Arts
+2d/mv/end/endroll/bg04_s.screen	text	1,118,254,16	bubble:11-14:#ffffff	Vista
+2d/mv/end/endroll/bg04_s.screen	text	1,158,254,16	bubble:11-14:#ffffff	<Digital Paint>
+2d/mv/end/endroll/bg04_s.screen	text	1,176,254,16	bubble:11-14:#ffffff	Risako Watanabe, Akinori Ozawa, Yoko Ogasawara
+2d/mv/end/endroll/bg04_s.screen	text	1,196,254,16	bubble:11-14:#ffffff	Ayumi Kawamoto, Megumi Fukuda
+2d/mv/end/endroll/bg04_s.screen	text	1,234,254,16	bubble:11-14:#ffffff	<Digital Paint Support>
+2d/mv/end/endroll/bg05_s.screen	clear	0,0,256,16	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,19,256,16	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,56,256,12	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,72,256,16	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,106,256,13	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,124,256,15	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,145,256,16	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,184,256,13	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,202,256,16	-	-
+2d/mv/end/endroll/bg05_s.screen	clear	0,238,256,12	-	-
+2d/mv/end/endroll/bg05_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Studio Peacock
+2d/mv/end/endroll/bg05_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	Vista, Kotaro Umeji, Eiji Yoshioka
+2d/mv/end/endroll/bg05_s.screen	text	1,54,254,16	bubble:11-14:#ffffff	<Chief Animator>
+2d/mv/end/endroll/bg05_s.screen	text	1,72,254,16	bubble:11-14:#ffffff	Ittetsu Suzuki
+2d/mv/end/endroll/bg05_s.screen	text	1,104,254,16	bubble:11-14:#ffffff	<Animation Authoring>
+2d/mv/end/endroll/bg05_s.screen	text	1,123,254,16	bubble:11-14:#ffffff	Kenji Sakai, Chie Kobayashi, Kazuo Kubota
+2d/mv/end/endroll/bg05_s.screen	text	1,145,254,16	bubble:11-14:#ffffff	E-Smile, Yasushi Yuda
+2d/mv/end/endroll/bg05_s.screen	text	1,182,254,16	bubble:11-14:#ffffff	<3D Modeling>
+2d/mv/end/endroll/bg05_s.screen	text	1,202,254,16	bubble:11-14:#ffffff	Yuta Watanabe
+2d/mv/end/endroll/bg05_s.screen	text	1,236,254,16	bubble:11-14:#ffffff	<3D Animation>
+2d/mv/end/endroll/bg06_s.screen	clear	0,0,256,15	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,34,256,12	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,50,256,15	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,67,256,16	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,100,256,13	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,117,256,15	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,149,256,13	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,166,256,16	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,202,256,13	-	-
+2d/mv/end/endroll/bg06_s.screen	clear	0,219,256,16	-	-
+2d/mv/end/endroll/bg06_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Masahiro Shiraishi
+2d/mv/end/endroll/bg06_s.screen	text	1,32,254,16	bubble:11-14:#ffffff	<Motion Capture>
+2d/mv/end/endroll/bg06_s.screen	text	1,49,254,16	bubble:11-14:#ffffff	Naoto Oshima, Naruhito Kirihara, Masaya Uemura
+2d/mv/end/endroll/bg06_s.screen	text	1,67,254,16	bubble:11-14:#ffffff	Kanae Uehiro, MICO
+2d/mv/end/endroll/bg06_s.screen	text	1,98,254,16	bubble:11-14:#ffffff	<Sound Design>
+2d/mv/end/endroll/bg06_s.screen	text	1,116,254,16	bubble:11-14:#ffffff	Taiyo Asari
+2d/mv/end/endroll/bg06_s.screen	text	1,147,254,16	bubble:11-14:#ffffff	<Sound Authoring>
+2d/mv/end/endroll/bg06_s.screen	text	1,166,254,16	bubble:11-14:#ffffff	Masashi Miyata, Noisix
+2d/mv/end/endroll/bg06_s.screen	text	1,200,254,16	bubble:11-14:#ffffff	<Music Coordination / Music Tracks>
+2d/mv/end/endroll/bg06_s.screen	text	1,219,254,16	bubble:11-14:#ffffff	Michiaki Kato
+2d/mv/end/endroll/bg07_s.screen	clear	0,1,256,12	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,17,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,53,256,14	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,71,256,14	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,121,256,12	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,137,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,154,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,171,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,205,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,222,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	clear	0,239,256,16	-	-
+2d/mv/end/endroll/bg07_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	<Music Tracks>
+2d/mv/end/endroll/bg07_s.screen	text	1,17,254,16	bubble:11-14:#ffffff	Toshiki Kato, Toshimichi Isoe, Tsuyoshi Yamanaka
+2d/mv/end/endroll/bg07_s.screen	text	1,52,254,16	bubble:11-14:#ffffff	<Mixing / Mastering>
+2d/mv/end/endroll/bg07_s.screen	text	1,70,254,16	bubble:11-14:#ffffff	SONICA
+2d/mv/end/endroll/bg07_s.screen	text	1,119,254,16	bubble:11-14:#ffffff	<Music>
+2d/mv/end/endroll/bg07_s.screen	text	1,137,254,16	bubble:11-14:#ffffff	"Melody"
+2d/mv/end/endroll/bg07_s.screen	text	1,154,254,16	bubble:11-14:#ffffff	Lyrics: shogo.k
+2d/mv/end/endroll/bg07_s.screen	text	1,171,254,16	bubble:11-14:#ffffff	Music: shogo.k
+2d/mv/end/endroll/bg07_s.screen	text	1,205,254,16	bubble:11-14:#ffffff	"Atsuki Kodo no Hate"
+2d/mv/end/endroll/bg07_s.screen	text	1,222,254,16	bubble:11-14:#ffffff	Lyrics: Koshi Inaba
+2d/mv/end/endroll/bg07_s.screen	text	1,239,254,16	bubble:11-14:#ffffff	Music: Tak Matsumoto
+2d/mv/end/endroll/bg08_s.screen	clear	0,20,256,15	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,37,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,54,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,88,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,105,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,122,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,156,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,173,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,194,256,14	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,212,256,15	-	-
+2d/mv/end/endroll/bg08_s.screen	clear	0,232,256,16	-	-
+2d/mv/end/endroll/bg08_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	"Guts da ze!!"
+2d/mv/end/endroll/bg08_s.screen	text	1,37,254,16	bubble:11-14:#ffffff	Lyrics: Tortoise Matsumoto
+2d/mv/end/endroll/bg08_s.screen	text	1,54,254,16	bubble:11-14:#ffffff	Music: Tortoise Matsumoto
+2d/mv/end/endroll/bg08_s.screen	text	1,88,254,16	bubble:11-14:#ffffff	"Koi no Dance Site"
+2d/mv/end/endroll/bg08_s.screen	text	1,105,254,16	bubble:11-14:#ffffff	Lyrics: Tsunku
+2d/mv/end/endroll/bg08_s.screen	text	1,122,254,16	bubble:11-14:#ffffff	Music: Tsunku
+2d/mv/end/endroll/bg08_s.screen	text	1,156,254,16	bubble:11-14:#ffffff	"Kokoro Odoru"
+2d/mv/end/endroll/bg08_s.screen	text	1,173,254,16	bubble:11-14:#ffffff	Lyrics: G-TON & CRYSTAL BOY &
+2d/mv/end/endroll/bg08_s.screen	text	1,193,254,16	bubble:11-14:#ffffff	Yasu Ichiban? & HIDDEN FISH &
+2d/mv/end/endroll/bg08_s.screen	text	1,211,254,16	bubble:11-14:#ffffff	Nori da Funkyshibiresas
+2d/mv/end/endroll/bg08_s.screen	text	1,232,254,16	bubble:11-14:#ffffff	Music: DJ MITSU
+2d/mv/end/endroll/bg09_s.screen	clear	0,12,256,15	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,29,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,46,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,82,256,15	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,99,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,116,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,152,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,169,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,186,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,222,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	clear	0,239,256,16	-	-
+2d/mv/end/endroll/bg09_s.screen	text	1,11,254,16	bubble:11-14:#ffffff	"Shanghai Honey"
+2d/mv/end/endroll/bg09_s.screen	text	1,29,254,16	bubble:11-14:#ffffff	Lyrics: ORANGE RANGE
+2d/mv/end/endroll/bg09_s.screen	text	1,46,254,16	bubble:11-14:#ffffff	Music: ORANGE RANGE
+2d/mv/end/endroll/bg09_s.screen	text	1,81,254,16	bubble:11-14:#ffffff	"Thrill"
+2d/mv/end/endroll/bg09_s.screen	text	1,99,254,16	bubble:11-14:#ffffff	Lyrics: Yukinojo Mori
+2d/mv/end/endroll/bg09_s.screen	text	1,116,254,16	bubble:11-14:#ffffff	Music: Tomoyasu Hotei
+2d/mv/end/endroll/bg09_s.screen	text	1,152,254,16	bubble:11-14:#ffffff	"Taisetsu na Mono"
+2d/mv/end/endroll/bg09_s.screen	text	1,169,254,16	bubble:11-14:#ffffff	Lyrics: Kenichi Kitagawa
+2d/mv/end/endroll/bg09_s.screen	text	1,186,254,16	bubble:11-14:#ffffff	Music: Kenichi Kitagawa / Nobumasa Kondo
+2d/mv/end/endroll/bg09_s.screen	text	1,222,254,16	bubble:11-14:#ffffff	"Taiyo ga Moeteiru"
+2d/mv/end/endroll/bg09_s.screen	text	1,239,254,16	bubble:11-14:#ffffff	Lyrics: Kazuya Yoshii
+2d/mv/end/endroll/bg10_s.screen	clear	0,0,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,33,256,15	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,51,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,68,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,101,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,118,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,135,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,168,256,15	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,185,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,202,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	clear	0,238,256,16	-	-
+2d/mv/end/endroll/bg10_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Music: Kazuya Yoshii
+2d/mv/end/endroll/bg10_s.screen	text	1,32,254,16	bubble:11-14:#ffffff	"Neraiuchi"
+2d/mv/end/endroll/bg10_s.screen	text	1,51,254,16	bubble:11-14:#ffffff	Lyrics: Yu Aku
+2d/mv/end/endroll/bg10_s.screen	text	1,68,254,16	bubble:11-14:#ffffff	Music: Shunichi Tokura
+2d/mv/end/endroll/bg10_s.screen	text	1,101,254,16	bubble:11-14:#ffffff	"Linda Linda"
+2d/mv/end/endroll/bg10_s.screen	text	1,118,254,16	bubble:11-14:#ffffff	Lyrics: Hiroto Komoto
+2d/mv/end/endroll/bg10_s.screen	text	1,135,254,16	bubble:11-14:#ffffff	Music: Hiroto Komoto
+2d/mv/end/endroll/bg10_s.screen	text	1,167,254,16	bubble:11-14:#ffffff	"Loop & Loop"
+2d/mv/end/endroll/bg10_s.screen	text	1,185,254,16	bubble:11-14:#ffffff	Lyrics: Masafumi Gotoh
+2d/mv/end/endroll/bg10_s.screen	text	1,202,254,16	bubble:11-14:#ffffff	Music: Masafumi Gotoh
+2d/mv/end/endroll/bg10_s.screen	text	1,238,254,16	bubble:11-14:#ffffff	"One Night Carnival"
+2d/mv/end/endroll/bg11_s.screen	clear	0,0,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,17,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,50,256,15	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,67,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,84,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,118,256,15	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,135,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,152,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,203,256,12	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,220,256,16	-	-
+2d/mv/end/endroll/bg11_s.screen	clear	0,238,256,14	-	-
+2d/mv/end/endroll/bg11_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Lyrics: Show Ayanocozey
+2d/mv/end/endroll/bg11_s.screen	text	1,17,254,16	bubble:11-14:#ffffff	Music: Show Ayanocozey
+2d/mv/end/endroll/bg11_s.screen	text	1,49,254,16	bubble:11-14:#ffffff	"Over The Distance"
+2d/mv/end/endroll/bg11_s.screen	text	1,67,254,16	bubble:11-14:#ffffff	Lyrics: Hitomi Yaida
+2d/mv/end/endroll/bg11_s.screen	text	1,84,254,16	bubble:11-14:#ffffff	Music: Hitomi Yaida
+2d/mv/end/endroll/bg11_s.screen	text	1,117,254,16	bubble:11-14:#ffffff	"READY STEADY GO"
+2d/mv/end/endroll/bg11_s.screen	text	1,135,254,16	bubble:11-14:#ffffff	Lyrics: hyde
+2d/mv/end/endroll/bg11_s.screen	text	1,152,254,16	bubble:11-14:#ffffff	Music: tetsu
+2d/mv/end/endroll/bg11_s.screen	text	1,201,254,16	bubble:11-14:#ffffff	<Vocals>
+2d/mv/end/endroll/bg11_s.screen	text	1,220,254,16	bubble:11-14:#ffffff	"Melody"
+2d/mv/end/endroll/bg11_s.screen	text	1,237,254,16	bubble:11-14:#ffffff	175R
+2d/mv/end/endroll/bg12_s.screen	clear	0,15,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,32,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,66,256,15	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,83,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,117,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,134,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,153,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,190,256,16	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,208,256,14	-	-
+2d/mv/end/endroll/bg12_s.screen	clear	0,225,256,14	-	-
+2d/mv/end/endroll/bg12_s.screen	text	1,15,254,16	bubble:11-14:#ffffff	"Atsuki Kodo no Hate"
+2d/mv/end/endroll/bg12_s.screen	text	1,32,254,16	bubble:11-14:#ffffff	Tetsushi Kimura
+2d/mv/end/endroll/bg12_s.screen	text	1,65,254,16	bubble:11-14:#ffffff	"Guts da ze!!"
+2d/mv/end/endroll/bg12_s.screen	text	1,83,254,16	bubble:11-14:#ffffff	Hiroaki Takeuchi
+2d/mv/end/endroll/bg12_s.screen	text	1,117,254,16	bubble:11-14:#ffffff	"Koi no Dance Site"
+2d/mv/end/endroll/bg12_s.screen	text	1,134,254,16	bubble:11-14:#ffffff	Kaoru Kubota, Fumi Kobayashi, Yuko Yajima
+2d/mv/end/endroll/bg12_s.screen	text	1,153,254,16	bubble:11-14:#ffffff	Mari Nabatame, Akina Okabayashi
+2d/mv/end/endroll/bg12_s.screen	text	1,190,254,16	bubble:11-14:#ffffff	"Kokoro Odoru"
+2d/mv/end/endroll/bg12_s.screen	text	1,207,254,16	bubble:11-14:#ffffff	BUGASHMAN CANTAMAN MOSS
+2d/mv/end/endroll/bg12_s.screen	text	1,224,254,16	bubble:11-14:#ffffff	MOUSE-P SAUSEN
+2d/mv/end/endroll/bg13_s.screen	clear	0,2,256,15	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,20,256,14	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,37,256,14	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,53,256,16	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,87,256,15	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,104,256,16	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,138,256,16	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,156,256,14	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,189,256,16	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,206,256,16	-	-
+2d/mv/end/endroll/bg13_s.screen	clear	0,240,256,15	-	-
+2d/mv/end/endroll/bg13_s.screen	text	1,1,254,16	bubble:11-14:#ffffff	"Shanghai Honey"
+2d/mv/end/endroll/bg13_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	BUGASHMAN CANTAMAN MOSS
+2d/mv/end/endroll/bg13_s.screen	text	1,36,254,16	bubble:11-14:#ffffff	MOUSE-P SAUSEN mimi
+2d/mv/end/endroll/bg13_s.screen	text	1,53,254,16	bubble:11-14:#ffffff	Akasanaja
+2d/mv/end/endroll/bg13_s.screen	text	1,86,254,16	bubble:11-14:#ffffff	"Thrill"
+2d/mv/end/endroll/bg13_s.screen	text	1,104,254,16	bubble:11-14:#ffffff	Hiroaki Takeuchi
+2d/mv/end/endroll/bg13_s.screen	text	1,138,254,16	bubble:11-14:#ffffff	"Taisetsu na Mono"
+2d/mv/end/endroll/bg13_s.screen	text	1,155,254,16	bubble:11-14:#ffffff	NoB
+2d/mv/end/endroll/bg13_s.screen	text	1,189,254,16	bubble:11-14:#ffffff	"Taiyo ga Moeteiru"
+2d/mv/end/endroll/bg13_s.screen	text	1,206,254,16	bubble:11-14:#ffffff	Mitsuru Yanagisako
+2d/mv/end/endroll/bg13_s.screen	text	1,239,254,16	bubble:11-14:#ffffff	"Neraiuchi"
+2d/mv/end/endroll/bg14_s.screen	clear	0,1,256,16	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,35,256,16	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,52,256,16	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,86,256,15	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,103,256,15	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,137,256,16	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,154,256,16	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,188,256,15	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,206,256,14	-	-
+2d/mv/end/endroll/bg14_s.screen	clear	0,239,256,15	-	-
+2d/mv/end/endroll/bg14_s.screen	text	1,1,254,16	bubble:11-14:#ffffff	Kaoru Kubota
+2d/mv/end/endroll/bg14_s.screen	text	1,35,254,16	bubble:11-14:#ffffff	"Linda Linda"
+2d/mv/end/endroll/bg14_s.screen	text	1,52,254,16	bubble:11-14:#ffffff	Daisaku Shimada (Benvenuts)
+2d/mv/end/endroll/bg14_s.screen	text	1,85,254,16	bubble:11-14:#ffffff	"Loop & Loop"
+2d/mv/end/endroll/bg14_s.screen	text	1,102,254,16	bubble:11-14:#ffffff	Kyoya Asada
+2d/mv/end/endroll/bg14_s.screen	text	1,137,254,16	bubble:11-14:#ffffff	"One Night Carnival"
+2d/mv/end/endroll/bg14_s.screen	text	1,154,254,16	bubble:11-14:#ffffff	Kei Imai (South 2 Camp)
+2d/mv/end/endroll/bg14_s.screen	text	1,187,254,16	bubble:11-14:#ffffff	"Over The Distance"
+2d/mv/end/endroll/bg14_s.screen	text	1,205,254,16	bubble:11-14:#ffffff	Ayako Kawashima
+2d/mv/end/endroll/bg14_s.screen	text	1,238,254,16	bubble:11-14:#ffffff	"READY STEADY GO"
+2d/mv/end/endroll/bg15_s.screen	clear	0,0,256,16	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,34,256,14	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,52,256,15	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,85,256,12	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,101,256,16	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,121,256,16	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,140,256,15	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,174,256,12	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,190,256,15	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,224,256,12	-	-
+2d/mv/end/endroll/bg15_s.screen	clear	0,240,256,15	-	-
+2d/mv/end/endroll/bg15_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Tetsushi Kimura
+2d/mv/end/endroll/bg15_s.screen	text	1,33,254,16	bubble:11-14:#ffffff	<Voice Coordination>
+2d/mv/end/endroll/bg15_s.screen	text	1,51,254,16	bubble:11-14:#ffffff	Toritori Office
+2d/mv/end/endroll/bg15_s.screen	text	1,83,254,16	bubble:11-14:#ffffff	<Voices>
+2d/mv/end/endroll/bg15_s.screen	text	1,101,254,16	bubble:11-14:#ffffff	Yukie Abe, Daisuke Ishikawa, Toru Inamura
+2d/mv/end/endroll/bg15_s.screen	text	1,121,254,16	bubble:11-14:#ffffff	Mai Goto, Daisuke Sasaki, Maya Tanaka
+2d/mv/end/endroll/bg15_s.screen	text	1,139,254,16	bubble:11-14:#ffffff	Satoshi Tsuruoka, Hitoshi Kamibeppu, Ryo Majima
+2d/mv/end/endroll/bg15_s.screen	text	1,172,254,16	bubble:11-14:#ffffff	<Development Support>
+2d/mv/end/endroll/bg15_s.screen	text	1,189,254,16	bubble:11-14:#ffffff	Takahide Hoshino
+2d/mv/end/endroll/bg15_s.screen	text	1,222,254,16	bubble:11-14:#ffffff	<Artwork>
+2d/mv/end/endroll/bg15_s.screen	text	1,239,254,16	bubble:11-14:#ffffff	Minoru Iida, Kazuma Norisada
+2d/mv/end/endroll/bg16_s.screen	clear	0,21,256,13	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,38,256,16	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,55,256,16	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,90,256,13	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,106,256,16	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,144,256,12	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,160,256,16	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,179,256,15	-	-
+2d/mv/end/endroll/bg16_s.screen	clear	0,199,256,16	-	-
+2d/mv/end/endroll/bg16_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	<Debugging>
+2d/mv/end/endroll/bg16_s.screen	text	1,38,254,16	bubble:11-14:#ffffff	Nobuo Matsumiya, Yoshinori Oie
+2d/mv/end/endroll/bg16_s.screen	text	1,55,254,16	bubble:11-14:#ffffff	Super Mario Club
+2d/mv/end/endroll/bg16_s.screen	text	1,88,254,16	bubble:11-14:#ffffff	<Project Management / Ouendan Supervision>
+2d/mv/end/endroll/bg16_s.screen	text	1,106,254,16	bubble:11-14:#ffffff	Hiroshi Sato
+2d/mv/end/endroll/bg16_s.screen	text	1,142,254,16	bubble:11-14:#ffffff	<Special Thanks>
+2d/mv/end/endroll/bg16_s.screen	text	1,160,254,16	bubble:11-14:#ffffff	Tokyo School of Music
+2d/mv/end/endroll/bg16_s.screen	text	1,178,254,16	bubble:11-14:#ffffff	Shoichi Matsunaga, Yusuke Kozaki, Kikuyo Koide
+2d/mv/end/endroll/bg16_s.screen	text	1,199,254,16	bubble:11-14:#ffffff	Shigeki Yoshida, Hiroshi Fukaya
+2d/mv/end/next/obj_s.cells	cell	0,-52,-24,112,24,0,24	-	-
+2d/mv/end/next/obj_s.cells	text	0,26,104,20	bubble:13-15:#ffffff:#000000	To Be Continued
+2d/mv/end/fin/obj_m.cells	cell	0,-8,-59,72,64,0,64	-	-
+2d/mv/end/fin/obj_m.cells	text	0,64,72,64	sfx:28-34:#e00000:#ffffff::3	The\nEnd

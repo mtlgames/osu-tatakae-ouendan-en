@@ -1,0 +1,9 @@
+id	op	where	style	text
+2d/mv/title/obj_m.cells	fill	0,344,128,16	#ff1010	-
+2d/mv/title/obj_m.cells	text	0,344,128,16	bubble:11-13:#000000	Osu! Tatakae! Ouendan
+2d/mv/title/obj_m.cells	cell	6,-20,-12,128,16,0,344	-	-
+2d/mv/title/obj_m.cells	fill	8,368,112,18	#ffc500	-
+2d/mv/title/obj_m.cells	fill	4,370,120,14	#ffc500	-
+2d/mv/title/obj_m.cells	fill	2,373,124,8	#ffc500	-
+2d/mv/title/obj_m.cells	text	4,369,120,17	bubble:15:#000000	Touch to Start
+2d/mv/title/obj_m.cells	cell	9,0,-17,128,24,0,368	-	-

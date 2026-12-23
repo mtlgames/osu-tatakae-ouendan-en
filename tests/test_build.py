@@ -12,6 +12,7 @@ import check_rom
 import gfx
 import insert
 import nitro
+import romtext
 
 needs_rom = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
 
@@ -34,6 +35,13 @@ def test_build_keeps_the_header():
     if not (gfx.SRC / "2d").is_dir():
         nitro.unpack(gfx.SRC.parent)
     out = build.build(build.ROM.read_bytes(), insert.changed_files())
+    data = romtext.places(out)
+    for r in romtext.rows():
+        at = int(r["offset"], 16)
+        raw = data[r["place"]][at:at + int(r["size"])]
+        assert r["en"] and romtext.decode(raw, r["place"]) == r["en"], r["id"]
+    banner = data["banner"]
+    assert struct.unpack_from("<H", banner, 2)[0] == romtext.crc16(banner[slice(*romtext.BANNER_CRC)])
     assert out[0x0C:0x10] == b"AOSJ"
     assert len(out) == 0x4000000
     crc = 0xFFFF

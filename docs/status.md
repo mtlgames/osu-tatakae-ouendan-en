@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Phase 5 (engine spike and marker build) passed 2026-12-23: `python -X utf8 tools/debug/boxtour.py check` exits 0.
+- **Phase:** 7. Insert, fit, check, not started. Phase 6 (translate) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_script.py` exits 0.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
@@ -24,21 +24,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `docs/fonts.md`. Marker ROM boots through every scene and shot; `docs/boxes.tsv` has the measured box of all 1,366
     different pictures in use; 21 are never loaded or never shown (`used` = `no` in `script/graphics.tsv`).
     It also brought up four strings the survey had missed ("connection lost", `docs/re/text.md`).
-- **Next:** phase 6. The build doesn't write `script/strings.tsv` yet: hand `romtext.write()` for `arm9` and `arm9_tiles` to
-  `ndsimage.rebuild(arm9=..)`, and place the banner (tried for `arm9_tiles`, works). The text is lettered into the pictures, so a batch = rows of `script/graphics.tsv` with their box from
-  `docs/boxes.tsv` (width, height, frames on screen). Set up `tools/batches.py` and the briefs for that, rule on the points
-  below, translate, then letter through `gfx/letters/`. Pictures of one shot belong together (lines of one bubble can be
-  separate layers).
+  - Phase 6: the whole script is in English (`script/text.tsv`, 12 strings in `script/strings.tsv`) and drawn into the pictures
+    (`gfx/letters/`, 1,170 pictures); 207 stay as drawn, each with its reason (`script/keep_jp.txt`: emblems, unreadable
+    signs); the 21 pictures the game never shows are left alone. Two independent reviews of all 22 chapters; the second has no open Critical or Important
+    point. The build writes everything, strings and banner too. `tools/debug/objcheck.py` compares sprite memory with the
+    original's: it found that a sprite file must end on a full step, or every sprite loaded after it is torn (fixed).
+- **Next:** phase 7. Work through `docs/polish.md` (small lettering faults, by scene), then the checks: `romdiff.py` against
+  allowed ranges, control codes of the strings. Compare with `preview.py game SCENE` / `warp SCENE PLACE`. After a change of
+  sprites run `objcheck.py` (10 minutes). Reviews go by chapter file: a changed text makes its chapter's verdict stale, so
+  end with `batches.py chapters`, `qa_gate.py init`, and a new verdict (`work/qa/story/`, not in git: a fresh clone skips that
+  test).
 - **Later phases, already known:**
   - `warp.lua` hooks fixed ARM9 addresses. A build that moves code must keep them or update the constants at its top.
-  - Phase 6: rule once on the tiny 応援 star crests and costume emblems (translate or leave) before any redraw. The song
-    titles are written two ways in the original (狙い撃ち / 狙いうち, 太陽は / 太陽が燃えている): the glossary needs one each.
-    About 80 movie shots are in no play list (`docs/re/screens.md`): redraw pictures only they use last, if at all.
-  - `letter.py` can't write format 5 textures. Only `3d/map/FieldTex` (town map) has Japanese in one: shop signs 7 pixels
-    high, 花田金物店 among them. Decide in phase 6: leave them, or add that format.
+  - About 80 movie shots are in no play list (`docs/re/screens.md`).
   - Phase 8: `warp.lua` GOD, HIT and SPIN play any song to its result screen by itself. `view.py --all --hold 0` plays every shot in full (1 h 42 min of game time); warps cover what is laid over
     the movies (score, buttons, results). The skip button (スキップ, `t246,184`) skips the tutorial's current part only.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocks. Not tried by hand: keyboard input in the emulator window (scripted input
+- **Waiting on the user:** nothing blocks. Rulings made without you, to overrule if you like: D10-D13 in
+  `docs/decisions.md` (emblems and the title logo stay Japanese, spelling of staff names, shortened lines). Not tried by hand: keyboard input in the emulator window (scripted input
   works, and the window opens and runs the game). To check: open `tools/desmume/desmume-qa/DeSmuME.exe`, load the ROM,
   touch the title with the mouse, press keys in a menu.

@@ -43,12 +43,15 @@ the tiles they show wiped first; maps, sprite attributes and palettes too.
 
 ## Redraws: `tools/insert.py` and `tools/letter.py`
 Verified by `tests/test_insert.py` (all 1,387 different pictures redrawn completely, read back as drawn, neighbours in the
-same files unchanged) and in the game by the marker build (148 scenes, 1,309 shots) and the pilot (`gfx/letters/pilot.tsv`).
+same files unchanged) and in the game by the marker build (148 scenes, 1,309 shots) and the English of phase 6.
 - `letter.py` draws the operations in `gfx/letters/*.tsv` (clear, fill, text, new sprite boxes) into every copy of a row;
   `gfx/en/` takes hand-drawn PNGs. `insert.py` makes the tiles, maps and sprites. Sprites may move, grow and multiply.
 - Every map belongs to one tile file, but 30 tile files serve several maps; all of a file's pictures go in together
   (`script/users.tsv`).
-- Not supported yet: lettering in format 5 (4x4 block) textures. Colours can only be ones the palette rows already have.
+- Not supported: lettering in format 5 (4x4 block) textures; the only one with Japanese (`3d/map/FieldTex`) stays as drawn.
+  Colours can only be ones the palette rows already have. The same colour can stand under two numbers, and the game may change
+  only one of them, so `letter.py` prefers the numbers the picture uses.
+- A screen map can name only 1,024 tiles, though some tile files are longer: `insert.py` keeps new tiles below that.
 
 ### Room (verified)
 Each layer has its fixed place in video memory, in movies and in all other screens (`tools/debug/bglog.lua`, `memlog.lua`
@@ -62,6 +65,9 @@ over all 148 scenes). The loader copies whole tile files and checks nothing: a f
 | main screen background 3 | 1,024 |
 
 - `script/users.tsv` has the limit per file: that of the smallest layer it is ever shown on, or its own size if larger.
+- **Sprite files are loaded one right behind the other**, and a sprite can only start at a multiple of the mapping step (64 bytes,
+  32 in the few files with mapping 0). All original files are full steps long, so `insert.py` pads to that; a file half a step
+  longer tore every sprite loaded after it (score digits, portraits, "YOU"). `tools/debug/objcheck.py` compares both ROMs' loads.
 - Sprites: a bank reaches 2,048 tiles; the tool stops at 1,024 or 64 more than the original. Most seen in use at once on the
   sub screen: 43 KB of 128 KB.
 - **Main memory:** a stage loads the pictures of all its shots at once. Least free during play: 226 KB (stage 15, extra),

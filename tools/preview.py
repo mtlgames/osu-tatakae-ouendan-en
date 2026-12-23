@@ -6,6 +6,8 @@
         --left: only what is not lettered yet
   python -X utf8 tools/preview.py game SCENE [SHOT..]   builds a ROM with only this scene's letters and plays its shots:
         original and English side by side -> work/preview/<scene>/game_NN.png
+  python -X utf8 tools/preview.py warp SCENE PLACE..   the same for screens that are no movie: the places of
+        tools/debug/scenes.tsv, e.g. `warp menu options records` -> work/preview/<scene>/warp_<place>.png
   python -X utf8 tools/preview.py check SCENE..   what is not lettered yet, differs from the script or does not fit
 
 Needs work/qa/view_jp: view.py --all --hold 0 --every 20 --rom <the original> --out work/qa/view_jp.
@@ -14,6 +16,7 @@ import argparse
 import concurrent.futures
 import functools
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -30,6 +33,7 @@ import movies  # noqa: E402
 import omv  # noqa: E402
 import story  # noqa: E402
 import view  # noqa: E402
+from skill import SKILL  # noqa: E402
 
 REPO = HERE.parent
 OUT = REPO / "work/preview"
@@ -219,6 +223,50 @@ def game(scene, only):
     return 1 if bad or lost else 0
 
 
+def warp(scene, places):
+    """The places of tools/debug/scenes.tsv, original beside English: every 50 frames where something changed."""
+    ids = {r["id"] for r, _ in pick([scene])}
+    done, bad = letter.edits(ids)
+    files, unfit = insert.insert(done)
+    bad += [f"{k[1]}: {why}" for k, why in unfit]
+    print("\n".join(bad))
+    folder = OUT / scene
+    folder.mkdir(parents=True, exist_ok=True)
+    rom = folder / "warp.nds"
+    rom.write_bytes(build.build(build.ROM.read_bytes(), {"data/" + n: d for n, d in files.items()}))
+    frames = {line.split("\t")[0]: int(line.split("\t")[2])
+              for line in (HERE / "debug/scenes.tsv").read_text(encoding="utf-8").splitlines() if line.count("\t") == 2 and line[0] != "#"}
+    for p in places:
+        shots = []
+        for name, r in (("jp", build.ROM), ("en", rom)):
+            out = folder / "warp" / p / name
+            shutil.rmtree(out, ignore_errors=True)
+            run = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(r), "--out", str(out), "--script",
+                                  str(HERE / "debug/warp.lua"), "--var", f"SCENE='{p}'", "--frames", str(frames[p] + 300),
+                                  "--shot-every", "50"], capture_output=True, text=True, encoding="utf-8")
+            if run.returncode:
+                sys.exit(f"{p}: {run.stdout}{run.stderr}")
+            shots.append({f.stem: f for f in sorted(out.glob("f0*.png"))})
+        pairs, last = [], None
+        for f in sorted(shots[0].keys() & shots[1].keys()):
+            pair = [Image.open(s[f]).convert("RGB") for s in shots]
+            seen = np.array(pair[1]).astype(int)
+            if seen.max() and (last is None or (np.abs(seen - last).max(-1) > 40).mean() > 0.02):
+                pairs.append((f, pair))
+            last = seen
+        pairs = pairs[-9:]
+        sheet = Image.new("RGB", (3 * 524, max(-(-len(pairs) // 3), 1) * 404), "#404040")
+        for k, (f, pair) in enumerate(pairs):
+            x, y = k % 3 * 524, k // 3 * 404
+            ImageDraw.Draw(sheet).text((x + 4, y + 2), f"{p} {f}", fill="#ffff00")
+            for i, im in enumerate(pair):
+                sheet.paste(im, (x + 2 + i * 260, y + 16))
+        sheet.save(folder / f"warp_{p}.png")
+    rom.unlink()
+    print(f"{len(places)} places, {folder.relative_to(REPO).as_posix()}/warp_*.png")
+    return 1 if bad else 0
+
+
 def check(scenes):
     ids = {r["id"] for r, _ in pick(scenes)}
     done, bad = letter.edits(ids)
@@ -230,12 +278,14 @@ def check(scenes):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=["show", "game", "check"])
+    ap.add_argument("what", choices=["show", "game", "warp", "check"])
     ap.add_argument("names", nargs="+")
     ap.add_argument("--left", action="store_true")
     a = ap.parse_args()
     if a.what == "show":
         return show(a.names, a.left)
+    if a.what == "warp":
+        return warp(a.names[0], a.names[1:])
     return game(a.names[0], a.names[1:]) if a.what == "game" else check(a.names)
 
 

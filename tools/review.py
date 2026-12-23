@@ -37,6 +37,11 @@ def review(chapter, scenes):
     sheets = [p.relative_to(REPO).as_posix() for s in scenes for p in sorted((REPO / "work/story").glob(f"{s}_*.png"))]
     prompt = (f"Read docs/story-reviewer-brief.md and follow it for the chapter {chapter.relative_to(REPO).as_posix()}.\n"
               f"Its scene sheets: {' '.join(sheets)}\n")
+    before = STORY / "round1" / f"{chapter.stem}.md"
+    if before.exists():
+        prompt += (f"This is a second round. The findings of the first, {before.relative_to(REPO).as_posix()}, were ruled on since: check "
+                   "that the serious ones are settled, then judge the text as it is now. A part `~` stays as drawn on purpose, and "
+                   "some lines were shortened because their picture has no more room.\n")
     report = STORY / "reports" / f"{chapter.stem}.md"
     report.parent.mkdir(parents=True, exist_ok=True)
     p = run(SCRIPTS / "review_agent.py", AGENT, "--out", report, input=prompt, capture_output=True)

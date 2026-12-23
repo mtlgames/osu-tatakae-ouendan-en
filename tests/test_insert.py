@@ -115,4 +115,11 @@ def test_fonts_have_every_letter():
 
 
 def test_letters_fit():
-    assert letter.edits()[1] == []
+    done, bad = letter.edits()
+    assert bad == []
+    files, unfit = insert.insert(done)
+    assert unfit == []
+    for u in insert.users():
+        if u.kind == "cells" and u.tiles in files:  # the next file follows at once and must start where sprites can point to
+            tiles = gfx.read_tiles(files[u.tiles])
+            assert len(tiles.px) * tiles.bpp * 8 % (32 << (tiles.mapping >> 20)) == 0, u.tiles

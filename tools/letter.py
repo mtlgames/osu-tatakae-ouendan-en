@@ -83,7 +83,7 @@ def operations():
 
 def words(text):
     """The words of a text in any order: the script and the letters may list the parts of a picture differently."""
-    return sorted(text.replace("\\n", " ").replace("|", " ").replace(" / ", " ").replace("~", " ").upper().split())
+    return sorted(text.replace("-\\n", "-").replace("\\n", " ").replace("|", " ").replace(" / ", " ").replace("~", " ").upper().split())
 
 
 def unlettered(scenes=None):
@@ -156,6 +156,18 @@ def _oval(text, font, w, h, step, cap):
 
 
 def _text(im, op):
+    style = (op.style.split(":") + [""] * 6)[:7]
+    if not style[6]:
+        return _draw_text(im, op)
+    # tilted: on a larger sheet, so that nothing is cut off at the picture's edge before it is turned
+    x, y, w, h = op.where
+    pad = w + h
+    sheet = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    _draw_text(sheet, op._replace(where=(x + pad, y + pad, w, h)))
+    im.alpha_composite(sheet.crop((pad, pad, pad + im.width, pad + im.height)))
+
+
+def _draw_text(im, op):
     name, *more = op.style.split(":")
     size, colour, outline, side, thick, angle = (more + [""] * 6)[:6]
     style = STYLES[name]
@@ -310,6 +322,7 @@ def letter(pic, ops):
     changed = (old != after).any(-1)
     rows = np.unique(px[(px & 15) != 0] >> 4).tolist() if bpp == 4 else [0]
     n = 16 if bpp == 4 else 256
+    strange = np.where(np.isin(np.arange(len(colours)), px), 0, 40)
     # sprites have one palette row each, screens one per tile
     areas = [(x, y, 8, 8) for y in range(0, h, 8) for x in range(0, w, 8)]
     if pic.kind == "cells":
@@ -324,7 +337,8 @@ def letter(pic, ops):
         on = t[..., 3] >= 128
         best = None
         for r in rows:
-            d = np.abs(t[..., None, :3] - colours[r * n + 1:(r + 1) * n, :3].astype(int)).sum(-1)
+            # numbers the picture doesn't use may show another colour in the game: only when clearly nearer
+            d = np.abs(t[..., None, :3] - colours[r * n + 1:(r + 1) * n, :3].astype(int)).sum(-1) + strange[r * n + 1:(r + 1) * n]
             total = np.where(on, d.min(-1), 0).sum()
             if best is None or total < best[0]:
                 best = total, np.where(on, d.argmin(-1) + 1 + r * n, 0)
@@ -333,7 +347,7 @@ def letter(pic, ops):
     if changed.any():
         y, x = np.argwhere(changed)[0]
         raise DoesNotFit(f"{ops[0].line}: draws at {x},{y}, where the picture has no sprite")
-    return insert.Boxes(out, boxes) if boxes else out
+    return insert.Boxes(out, boxes) if boxes else out[:px.shape[0], :px.shape[1]] if pic.kind == "cells" else out
 
 
 def _snap_texture(pic, px, colours, before, after):

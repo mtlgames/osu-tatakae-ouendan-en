@@ -1,0 +1,114 @@
+id	op	where	style	text
+2d/mv/s12/OP_01/obj_s.cells	clear	218,6,36,52	-	-
+2d/mv/s12/OP_01/obj_s.cells	text	213,5,50,62	bubble:11-12	What's the matter, Mr. Ishida?
+2d/mv/s12/OP_01/obj_s.cells	clear	20,0,16,46	-	-
+2d/mv/s12/OP_01/obj_s.cells	text	5,2,46,46	bubble:12-13	Let go of me!
+2d/mv/s12/OP_01/obj_s.cells	cell	0,0,-53,56,56,0,0	-	-
+2d/mv/s12/OP_01/obj_s.cells	cell	3,0,-72,64,80,208,0	-	-
+2d/mv/s12/OP_01/obj_s.cells	cell	1,-4,-48,48,48,0,88	-	-
+2d/mv/s12/OP_01/obj_s.cells	fill	0,88,48,48	#ffffff	-
+2d/mv/s12/OP_01/obj_s.cells	text	1,88,46,48	bubble:11	Please! Let me go back!
+2d/mv/s12/OP_01/obj_s.cells	cell	2,-16,-73,64,88,72,88	-	-
+2d/mv/s12/OP_01/obj_s.cells	text	72,88,64,88	narrow:11-12:#000000:#ffffff::2	Toru Ishida (27), killed in a motorcycle accident
+2d/mv/s12/OP_01/obj_m.cells	clear	6,6,36,64	-	-
+2d/mv/s12/OP_01/obj_m.cells	text	2,6,49,68	bubble:11-12	We had a fight, and I never got to...
+2d/mv/s12/OP_01/obj_m.cells	clear	93,4,12,40	-	-
+2d/mv/s12/OP_01/obj_m.cells	text	84,6,29,36	narrow:10-12	My wife...
+2d/mv/s12/OP_01/bg0_m.screen	clear	68,128,62,64	-	-
+2d/mv/s12/OP_01/bg0_m.screen	text	68,130,58,58	bubble:11-13	Please! Let me go back down there!!
+2d/mv/s12/OP_01/bg1_m.screen	clear	128,24,40,92	-	-
+2d/mv/s12/OP_01/bg1_m.screen	text	123,24,54,90	bubble:11-13	Just once more, I want to tell her I love her!
+2d/mv/s12/OP_01/bg1_m.screen	clear	56,60,9,34	-	-
+2d/mv/s12/OP_01/bg1_m.screen	text	49,66,22,22	bubble:14	...
+2d/mv/s12/OP_02/bg0_s.screen	clear	200,6,50,82	-	-
+2d/mv/s12/OP_02/bg0_s.screen	text	196,8,58,80	bubble:12-14	Very well. I will give you three hours.
+2d/mv/s12/OP_02/bg1_s.screen	clear	84,14,32,66	-	-
+2d/mv/s12/OP_02/bg1_s.screen	text	74,12,54,68	bubble:12-14	I'll be back in time!
+2d/mv/s12/OP_02/bg1_s.screen	clear	6,2,14,66	-	-
+2d/mv/s12/OP_02/bg1_s.screen	text	1,6,34,36	bubble:11-13	Thank you!
+2d/mv/s12/OP_02/obj_m.cells	heal	49,2,18,70	*@lr	-
+2d/mv/s12/OP_02/obj_m.cells	heal	3,4,17,40	*@lr	-
+2d/mv/s12/OP_02/obj_m.cells	text	20,0,46,44	bubble:11-13:#ffffff:#000000::2	I have to hurry...
+2d/mv/s12/OP_02/obj_m.cells	text	0,44,34,30	bubble:11-13:#ffffff:#000000::2	All right!
+2d/mv/s12/OP_02/bg0_m.screen	clear	4,0,40,72	-	-
+2d/mv/s12/OP_02/bg0_m.screen	text	5,2,47,62	bubble:12-14	Ryoko, I'm on my way!!
+2d/mv/s12/OP_02/bg2_m.screen	fill	174,47,60,69	#000000	-
+2d/mv/s12/OP_02/bg2_m.screen	text	148,66,106,32	sfx:20-30:#ffffff:#000000::2	OUENDAAAN!!
+2d/mv/s12/IN_01/bg2_s.screen	fill	0,0,256,48	#000000	-
+2d/mv/s12/IN_01/bg2_s.screen	text	0,2,256,18	bubble:14-15:#ffffff	Put Your Soul into It!
+2d/mv/s12/IN_01/bg2_s.screen	text	0,22,256,24	bubble:15-18:#ffffff	Bring Her a Miracle of Love!
+2d/mv/s12/KNA_03/bg0_s.screen	fill	176,19,24,10	#b8b8d8	-
+2d/mv/s12/KNA_03/bg0_s.screen	text	171,17,34,14	narrow:10:#101010	Ishida
+2d/mv/s12/KNA_05/bg1_s.screen	fill	0,0,48,72	-	-
+2d/mv/s12/KNA_05/bg1_s.screen	text	-10,28,88,28	sfx:20-28:#000000:#ffffff::3:-58	VROOOM
+2d/mv/s12/KNA_06_BD/bg1_s.screen	fill	0,0,56,64	-	-
+2d/mv/s12/KNA_06_BD/bg1_s.screen	text	-4,20,76,28	sfx:20-28:#000000:#ffffff::3:-58	VROOM
+2d/mv/s12/KNA_05/bg0_s.screen	clear	90,8,15,54	-	-
+2d/mv/s12/KNA_05/bg0_s.screen	text	81,12,36,44	narrow:9-10	Toru-san...?
+2d/mv/s12/KNA_06_BD/bg0_s.screen	heal	166,8,46,22	#ffffff~100/#200000~60+1	-
+2d/mv/s12/KNA_06_BD/bg0_s.screen	text	162,10,62,14	narrow:9-10:#ffffff:#300000::1:17	Dragon Ramen
+2d/mv/s12/KNA_07_BD/bg4_s.screen	clear	30,18,46,112	-	-
+2d/mv/s12/KNA_07_BD/bg4_s.screen	text	18,30,72,86	bubble:13-16	Don't get my hopes up!
+2d/mv/s12/KNA_07_BD/bg3_s.screen	clear	30,8,50,104	-	-
+2d/mv/s12/KNA_07_BD/bg3_s.screen	text	20,16,70,90	bubble:12-14	It's like he's cheering me up...
+2d/mv/s12/KNC_01/obj_s.cells	cell	0,0,-24,64,24,0,0	-	-
+2d/mv/s12/KNC_01/obj_s.cells	fill	0,0,64,24	-	-
+2d/mv/s12/KNC_01/obj_s.cells	text	2,1,58,20	sfx:15-18:#000000:#ffffff::2:-8	CLINK
+2d/mv/s12/KNC_01/obj_s.cells	cell	2,0,-40,64,40,104,0	-	-
+2d/mv/s12/KNC_01/obj_s.cells	fill	138,0,28,26	-	-
+2d/mv/s12/KNC_01/obj_s.cells	fill	150,24,16,16	-	-
+2d/mv/s12/KNC_01/obj_s.cells	text	104,0,64,28	sfx:18-22:#000000:#ffffff::2:-12	RATTLE
+2d/mv/s12/KNC_05/obj_s.cells	cell	0,0,-46,48,48,0,112	-	-
+2d/mv/s12/KNC_05/obj_s.cells	text	2,114,42,44	sfx:16-18:#000000:#ffffff::2:-35	CLACK
+2d/mv/s12/KNC_05/obj_s.cells	cell	1,0,-98,64,104,56,112	-	-
+2d/mv/s12/KNC_05/obj_s.cells	text	58,130,60,68	sfx:24-33:#ffff20>#e00000:#000000::3:-20	POP
+2d/mv/s12/KNB_05/bg1_s.screen	fill	0,0,80,104	-	-
+2d/mv/s12/KNB_05/bg1_s.screen	text	-8,36,96,32	sfx:30-40:#ffffc0>#f00000:#000000::3:-55	CRASH
+2d/mv/s12/KNB_06_BD/bg2_s.screen	clear	22,5,56,92	-	-
+2d/mv/s12/KNB_06_BD/bg2_s.screen	clear	34,96,44,22	-	-
+2d/mv/s12/KNB_06_BD/bg2_s.screen	text	12,30,66,70	bubble:16-20	HOTTT!!
+2d/mv/s12/KNB_06_BD/bg3_s.screen	clear	22,5,56,92	-	-
+2d/mv/s12/KNB_06_BD/bg3_s.screen	clear	34,96,44,22	-	-
+2d/mv/s12/KNB_06_BD/bg3_s.screen	text	12,30,66,70	bubble:16-20	OWWW!!
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	0,0,0,72,48,0,0	-	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	fill	0,0,72,48	#ffffff	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	text	1,1,70,46	bubble:11-13	Ryoko, about that day...
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	1,0,0,32,24,0,56	-	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	fill	0,56,32,24	#ffffff	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	text	0,56,32,24	bubble:12-13	I'm
+2d/mv/s12/KNC_06_GD/obj_s.cells	fill	4,75,24,1	#000000	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	3,-2,0,48,24,40,56	-	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	fill	40,56,48,24	#ffffff	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	text	40,56,48,24	bubble:12-13	sorry
+2d/mv/s12/KNC_06_GD/obj_s.cells	fill	46,75,36,1	#000000	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	2,0,0,8,8,96,56	-	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	4,0,0,8,8,104,56	-	-
+2d/mv/s12/KNC_06_GD/obj_s.cells	cell	5,0,0,8,8,112,56	-	-
+2d/mv/s12/ED_03/obj_s.cells	cell	0,-8,-13,32,24,0,40	-	-
+2d/mv/s12/ED_03/obj_s.cells	text	0,40,32,24	bubble:16:#000000:#ffffff::2	I...
+2d/mv/s12/ED_03/obj_s.cells	cell	3,-22,-16,48,24,40,40	-	-
+2d/mv/s12/ED_03/obj_s.cells	text	40,40,48,24	bubble:16:#000000:#ffffff::2	LOVE...
+2d/mv/s12/ED_03/obj_s.cells	cell	5,-20,-18,40,24,96,40	-	-
+2d/mv/s12/ED_03/obj_s.cells	text	96,40,40,24	bubble:16:#000000:#ffffff::2	YOU
+2d/mv/s12/ED_03/obj_s.cells	cell	1,0,0,8,8,144,40	-	-
+2d/mv/s12/ED_03/obj_s.cells	cell	2,0,0,8,8,152,40	-	-
+2d/mv/s12/ED_03/obj_s.cells	cell	4,0,0,8,8,160,40	-	-
+2d/mv/s12/ED_04/bg0_s.screen	clear	189,20,63,90	-	-
+2d/mv/s12/ED_04/bg0_s.screen	text	189,22,61,86	bubble:12-14	You came back just to tell me that?
+2d/mv/s12/ED_02_a/bg2_s.screen	clear	122,2,20,74	-	-
+2d/mv/s12/ED_02_a/bg2_s.screen	text	108,14,44,50	bubble:12-14	Toru-san!
+2d/mv/s12/KNC_07_GD/bg3_s.screen	fill	186,4,44,56	#ffffff	-
+2d/mv/s12/KNC_07_GD/bg3_s.screen	text	193,8,42,24	narrow:9-10	Toru-san...
+2d/mv/s12/KNC_07_GD/bg3_s.screen	fill	0,0,36,96	#ffffff	-
+2d/mv/s12/KNC_07_GD/bg3_s.screen	text	0,6,25,84	narrow:8-9	Have you come home?
+2d/mv/s12/KNC_07_GD/bg4_s.screen	fill	178,12,44,56	#ffffff	-
+2d/mv/s12/KNC_07_GD/bg4_s.screen	text	189,9,36,64	narrow:9-10	It's as if he were here...
+2d/mv/s12/KNC_07_GD/bg4_s.screen	fill	0,4,22,100	#ffffff	-
+2d/mv/s12/KNC_07_GD/bg4_s.screen	text	0,8,22,60	narrow:8-9	It can't be...
+2d/mv/s12/OV_01/bg1_s.screen	clear	28,8,64,108	-	-
+2d/mv/s12/OV_01/bg1_s.screen	text	16,16,80,96	bubble:13-15	Mr. Ishida... I'm afraid your time is up.
+2d/mv/s12/OV_02/bg1_s.screen	clear	16,12,26,98	-	-
+2d/mv/s12/OV_02/bg1_s.screen	text	6,20,46,80	bubble:11-14	Ryoko...
+2d/mv/s12/KND_03_BD/obj_s.cells	fill	1,0,22,47	#ffffff	-
+2d/mv/s12/KND_03_BD/obj_s.cells	fill	1,49,26,46	#ffffff	-
+2d/mv/s12/KND_03_BD/obj_s.cells	text	0,4,30,88	narrow:10-11:#000000:#ffffff::2	Too much force...

@@ -1,0 +1,101 @@
+id	op	where	style	text
+2d/mv/m05/IN_03_a/obj_s.cells	cell	0,-8,-12,72,104,0,104	-	-
+2d/mv/m05/IN_03_a/obj_s.cells	text	-16,134,104,44	sfx:26-42:#ffffc0>#ff2000:#000000::3:-70	CHEER
+2d/mv/m05/IN_03_a/obj_s.cells	cell	1,-36,0,104,104,80,104	-	-
+2d/mv/m05/IN_03_a/obj_s.cells	text	92,145,80,18	bubble:12-14:#000000:#ffffff	Butchy T
+2d/mv/m05/IN_03_b/obj_s.cells	cell	0,-18,-12,80,104,0,104	-	-
+2d/mv/m05/IN_03_b/obj_s.cells	text	-12,134,104,44	sfx:26-42:#ffffc0>#ff2000:#000000::3:-70	CHEER
+2d/mv/m05/IN_03_b/obj_s.cells	cell	1,-40,0,96,104,88,104	-	-
+2d/mv/m05/IN_03_b/obj_s.cells	text	97,145,78,18	bubble:12-14:#000000:#ffffff	Joe Rodman
+2d/mv/m05/IN_06/obj_s.cells	cell	0,-12,-104,104,152,0,152	-	-
+2d/mv/m05/IN_06/obj_s.cells	text	-20,202,144,52	sfx:34-46:#ffffc0>#ff2000:#000000::3:-66	DIIING
+2d/mv/m05/PLA_01_KT/obj_s.cells	cell	0,0,0,64,88,0,88	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,88,64,64,68,0	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,144,64,32,0,56	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	14,106,28,46	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	20,150,14,9	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	text	6,112,44,34	bubble:12-15:::o	Guh!
+2d/mv/m05/PLA_01_KT/obj_s.cells	cell	1,-4,-66,56,80,72,88	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	72,152,32,16,136,64	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	120,120,8,32,184,32	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	104,120,16,32,168,32	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	120,88,8,32,184,0	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	104,88,16,32,168,0	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	72,88,32,64,136,0	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	90,102,26,36	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	text	86,104,36,34	bubble:12-15:::o	Bwah!!
+2d/mv/m05/PLA_01_KT/obj_s.cells	cell	2,0,0,64,80,136,88	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	136,88,64,64,264,0	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	copy	136,136,64,32,196,48	-	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	153,106,27,48	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	160,152,14,8	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	text	147,110,42,34	bubble:12-15:::o	Ugh!
+2d/mv/m05/KNA_02/obj_s.cells	cell	0,-8,0,64,104,0,104	-	-
+2d/mv/m05/KNA_02/obj_s.cells	text	-20,134,104,44	sfx:28-42:#ffffc0>#ff2000:#000000::3:-72	CHEER
+2d/mv/m05/KNA_06_GDa/obj_s.cells	cell	0,-75,0,200,120,0,120	-	-
+2d/mv/m05/KNA_06_GDa/obj_s.cells	text	0,144,200,72	sfx:48-48:#ffffc0>#ff2000:#000000::3:20	KABOOM
+2d/mv/m05/KNB_08_GDb/obj_s.cells	cell	0,-1,0,88,104,0,104	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	32,200,32,8,32,96	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	80,168,8,32,80,64	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	64,168,16,32,64,64	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	0,168,64,32,0,64	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	80,136,8,32,80,32	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	64,136,16,32,64,32	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	80,104,8,32,80,0	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	64,104,16,32,64,0	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	0,104,64,64,0,0	-	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	fill	27,106,40,71	#ffffff	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	text	22,112,62,66	bubble:13-16:::o	Keep the\nchange!!
+2d/mv/m05/ED_03_a/obj_s.cells	cell	0,-125,-61,248,104,0,104	-	-
+2d/mv/m05/ED_03_a/obj_s.cells	text	16,120,216,72	sfx:48-48:#ffffc0>#ff2000:#000000::3:14	THUUUD
+2d/mv/m05/ED_04/obj_s.cells	cell	0,0,0,112,88,0,88	-	-
+2d/mv/m05/ED_04/obj_s.cells	text	0,100,112,64	sfx:44-48:#ffffc0>#ff2000:#000000::4:-20	DING
+2d/mv/m05/ED_05_a1/obj_s.cells	cell	0,-23,0,72,72,0,72	-	-
+2d/mv/m05/ED_05_a1/obj_s.cells	text	-9,88,90,36	sfx:22-28:#ffffc0>#ff2000:#000000::3:-80	CHEER
+2d/mv/m05/IN_01/bg1_s.screen	fill	0,0,512,256	-	-
+2d/mv/m05/IN_01/bg1_s.screen	text	0,0,224,32	sfx:20-28:#40a8ff>#101880:#ffffff::3	Heavyweight Deathmatch!
+2d/mv/m05/IN_01/bg2_s.screen	fill	0,0,512,256	-	-
+2d/mv/m05/IN_01/bg2_s.screen	text	0,0,240,24	sfx:18-20:#ff0000>#b00000:#ffffff::2	Win the Champion Belt of Glory!
+2d/mv/m05/IN_02_a/bg3_s.screen	fill	0,0,64,96	#ffffff	-
+2d/mv/m05/IN_02_a/bg3_s.screen	fill	40,96,23,29	#ffffff	-
+2d/mv/m05/IN_02_a/bg3_s.screen	text	1,2,62,94	bubble:12-14	In the red corner, 225 pounds, the Blue Lightning of Italy
+2d/mv/m05/IN_02_b/bg4_s.screen	fill	0,0,64,96	#ffffff	-
+2d/mv/m05/IN_02_b/bg4_s.screen	fill	40,96,23,29	#ffffff	-
+2d/mv/m05/IN_02_b/bg4_s.screen	text	1,2,62,94	bubble:11-13	In the blue corner, 240 pounds, the Giant Hurricane of the Caribbean
+2d/mv/m05/PLA_01_KT/bg7_s.screen	fill	0,0,256,256	-	-
+2d/mv/m05/PLA_01_KT/bg7_s.screen	text	0,0,240,64	sfx:44-48:#ffffc0>#ff2000:#000000::3:5	SHABABABAM
+2d/mv/m05/KNA_02/bg2_s.screen	fill	8,12,46,91	#ffffff	-
+2d/mv/m05/KNA_02/bg2_s.screen	fill	18,102,20,14	#ffffff	-
+2d/mv/m05/KNA_02/bg2_s.screen	text	4,16,68,96	bubble:14-16:::o	The battle's white-hot!
+2d/mv/m05/KNA_03/bg1_s.screen	fill	14,4,54,94	#ffffff	-
+2d/mv/m05/KNA_03/bg1_s.screen	text	8,14,84,80	bubble:18-22:::o	Here I come!!
+2d/mv/m05/KNA_04/bg1_s.screen	fill	36,31,32,86	#ffffff	-
+2d/mv/m05/KNA_04/bg1_s.screen	fill	68,40,8,44	#ffffff	-
+2d/mv/m05/KNA_04/bg1_s.screen	fill	44,21,8,7	#ffffff	-
+2d/mv/m05/KNA_04/bg1_s.screen	text	20,36,60,80	bubble:14-18:::o	Big Bang Crusher!!
+2d/mv/m05/KNB_01/bg2_s.screen	fill	34,6,22,65	#ffffff	-
+2d/mv/m05/KNB_01/bg2_s.screen	fill	84,6,20,76	#ffffff	-
+2d/mv/m05/KNB_01/bg2_s.screen	text	73,26,52,40	bubble:11-13	Rodman!!
+2d/mv/m05/KNB_01/bg2_s.screen	text	11,26,54,40	bubble:11-13	Butchyyy!
+2d/mv/m05/KNB_01/bg4_s.screen	fill	19,25,42,47	#ffffff	-
+2d/mv/m05/KNB_01/bg4_s.screen	text	14,26,56,40	sfx:20-26:#000000:#ffffff::1:-14	Hmph!
+2d/mv/m05/KNB_03/bg3_s.screen	fill	0,0,256,256	-	-
+2d/mv/m05/KNB_03/bg3_s.screen	text	0,0,224,56	sfx:40-48:#ffffc0>#ff2000:#000000::3:8	GRAAAH!
+2d/mv/m05/KNB_04_a/bg3_s.screen	fill	36,30,38,66	#ffffff	-
+2d/mv/m05/KNB_04_a/bg3_s.screen	fill	36,94,15,12	#ffffff	-
+2d/mv/m05/KNB_04_a/bg3_s.screen	text	22,34,66,70	bubble:13-15:::o	The crowd's on fire, too!!
+2d/mv/m05/KNB_04_a/bg4_s.screen	fill	0,0,256,256	-	-
+2d/mv/m05/KNB_04_a/bg4_s.screen	text	0,22,224,60	sfx:48-48:#ffffc0>#ff2000:#000000::3:16	OOOOH
+2d/mv/m05/KNB_04_a/bg1_s.screen	fill	22,22,26,66	#ffffff	-
+2d/mv/m05/KNB_04_a/bg1_s.screen	text	12,38,46,36	bubble:13-16:::o	Whoa!
+2d/mv/m05/KNB_05/bg1_s.screen	fill	20,2,28,93	#ffffff	-
+2d/mv/m05/KNB_05/bg1_s.screen	fill	26,95,14,7	#ffffff	-
+2d/mv/m05/KNB_05/bg1_s.screen	text	4,34,72,36	bubble:20-24	HRAAAH!
+2d/mv/m05/KNB_06/bg2_s.screen	fill	8,14,48,118	#ffffff	-
+2d/mv/m05/KNB_06/bg2_s.screen	fill	160,38,86,96	-	-
+2d/mv/m05/KNB_06/bg2_s.screen	text	4,28,62,84	bubble:14-18:::o	Volcano Smash!
+2d/mv/m05/KNB_06/bg2_s.screen	text	164,62,76,52	sfx:24-34:#ffffc0>#ff2000:#000000::3:-12	FWOOM
+2d/mv/m05/KNB_08_GDa/bg3_s.screen	fill	0,0,256,256	-	-
+2d/mv/m05/KNB_08_GDa/bg3_s.screen	text	0,8,224,104	sfx:48-48:#ffffc0>#ff2000:#000000::3:17	KABOOOM
+2d/mv/m05/KNB_08_GDb/bg4_s.screen	fill	0,0,256,256	-	-
+2d/mv/m05/KNB_08_GDb/bg4_s.screen	text	0,8,160,96	sfx:44-48:#ffffc0>#ff2000:#000000::3:22	KABOOM

@@ -6,7 +6,8 @@
 
 Columns of text.tsv: id, scene (s01.. = stage, m01.. = versus stage, menu, ..), shot (the first movie shot that shows it, with
 the frames it is up), jp, en. In both languages ` | ` separates texts that stand apart in the picture; `/` in jp is a
-line break of the drawing (English wraps by itself: write none). An id in script/keep_jp.txt stays as drawn.
+line break of the drawing (English wraps by itself: write none, except ` / ` between the lines of the staff roll). A part
+`~` stays as drawn, and so does every id in script/keep_jp.txt.
 """
 import argparse
 import collections

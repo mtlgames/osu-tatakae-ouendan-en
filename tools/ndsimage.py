@@ -8,7 +8,6 @@ Formats and layout: docs/re/files.md.
 """
 import argparse
 import concurrent.futures
-import os
 import struct
 import sys
 from pathlib import Path
@@ -123,7 +122,7 @@ def rebuild(orig, files=None, arm9=None, align=512):
         sys.exit(f"not in the ROM: {', '.join(unknown[:5])}")
     jobs = sorted((files or {}).items(), key=lambda j: -len(j[1]))
     if len(jobs) > 50:
-        with concurrent.futures.ProcessPoolExecutor(max(1, (os.cpu_count() or 2) // 2)) as pool:
+        with concurrent.futures.ProcessPoolExecutor(nitro.WORKERS) as pool:
             packed = list(pool.map(pack_file, *zip(*jobs), chunksize=8))
     else:
         packed = [pack_file(*j) for j in jobs]
@@ -197,7 +196,7 @@ def repack_all(orig):
     """Every file and the ARM9 unpacked and packed again: ({file id: stored bytes}, stored ARM9)."""
     ids, where = file_ids(orig), spans(orig)
     jobs = sorted(((name, orig[slice(*where[i])]) for name, i in ids.items()), key=lambda j: -len(j[1]))
-    with concurrent.futures.ProcessPoolExecutor(max(1, (os.cpu_count() or 2) // 2)) as pool:
+    with concurrent.futures.ProcessPoolExecutor(nitro.WORKERS) as pool:
         stored = dict(zip((ids[name] for name, _ in jobs), pool.map(_repack, jobs, chunksize=16)))
     at, size = struct.unpack_from("<I", orig, 0x20)[0], struct.unpack_from("<I", orig, 0x2C)[0]
     return stored, compress_arm9(decompress_arm9(orig[at:at + size]))

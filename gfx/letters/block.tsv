@@ -1,0 +1,11 @@
+id	op	where	style	text
+2d/mv/block/b01_1/bg0_s.screen	fill	1,153,8,17	#3474bc	-
+2d/mv/block/b01_1/bg0_s.screen	fill	7,154,12,14	#3474bc	-
+2d/mv/block/b01_1/bg0_s.screen	fill	19,152,12,14	#3474bc	-
+2d/mv/block/b01_1/bg0_s.screen	fill	31,151,11,13	#3474bc	-
+2d/mv/block/b01_1/bg0_s.screen	text	1,150,43,20	narrow:14:#ffffff:::1:8	Racetrack
+2d/mv/block/b01_1/bg0_s.screen	fill	76,100,54,19	#c81818/#ffe8c0	-
+2d/mv/block/b01_1/bg0_s.screen	text	76,101,54,18	bubble:13-14:#ffffff	Festival
+2d/mv/block/b03_1/bg0_m.screen	heal	176,28,19,16	#705840~110+1	-
+2d/mv/block/b03_1/bg0_m.screen	fill	175,1,81,29	#f0d8b0/#806048	-
+2d/mv/block/b03_1/bg0_m.screen	text	176,3,79,26	bubble:11-12:#503020	Mayoral Election\nPosters
