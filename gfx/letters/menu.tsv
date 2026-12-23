@@ -1,0 +1,5 @@
+id	op	where	style	text
+3d/menu/opt_btn1.tex	rows	10,7,36,18	-	-
+3d/menu/opt_btn1.tex	text	10,7,60,18	bubble:17:#ffffff::l	Rank
+3d/menu/opt_btn1.tex	rows	136,8,90,20	-	-
+3d/menu/opt_btn1.tex	text	130,8,94,20	bubble:17:#ffffff::r	Records

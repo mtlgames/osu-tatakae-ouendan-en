@@ -1,0 +1,4 @@
+id	op	where	style	text
+2d/mv/s02/01/bg2.screen	clear	122,22,16,148	-	-
+2d/mv/s02/01/bg2.screen	fill	14,140,124,28	#ffffff/#000000	-
+2d/mv/s02/01/bg2.screen	text	16,142,120,24	bubble:12	This is Sachiko Yamagata, an office worker.

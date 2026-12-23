@@ -1,0 +1,139 @@
+2d/bg/m_s_2.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b01_1/bg0_m.screen marks nobody can read as text in the original
+2d/mv/block/b02_1/bg0_m.screen marks nobody can read as text in the original
+2d/mv/block/b07_1/bg0_m.screen marks nobody can read as text in the original
+2d/mv/m02/ED_01/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/IN_05/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KNA_05_BDa/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KNB_05_GDa/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KNC_03/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KNC_05_GDa/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KND_04/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/KND_05_GDb/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKa/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKa/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKa/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKb/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKb/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_GKb/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_KT/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/m02/PLA_01_KT/bg4_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/rnk/LV_01/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/rnk/LV_01/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/rnk/LV_01/bg2_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_GK/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_GK/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_GK/bg2_s~2.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_GK/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_KT/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PL_01_NL/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg0_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg4_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/ST_01/bg9_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/IN_01/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s01/IN_01/bg4_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/IN_01/bg4_s~2.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/IN_02_a/bg1_sa.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/IN_02_a/bg2_ma.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/IN_02_a/bg2_sa.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/KNB_01_a/bg1_s.screen marks nobody can read as text in the original
+2d/mv/s01/OP_02/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s01/PLA_01_NL/bg0_m.screen marks nobody can read as text in the original
+2d/mv/s01/PLD_01_GK/bg0_m.screen marks nobody can read as text in the original
+2d/mv/s02/01/bg9.screen marks nobody can read as text in the original
+2d/mv/s02/08a_1/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s02/08a_1/bg1_s.screen marks nobody can read as text in the original
+2d/mv/s02/08c_1/bg2_c.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s02/08c_1/bg2_c~2.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s02/08c_1/bg5_c.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s02/08c_1/bg6_c.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s02/11/bg1_u.screen marks nobody can read as text in the original
+2d/mv/s03/IN_02_a/bg0_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s03/IN_02_a/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s03/IN_02_a/bg2_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s03/IN_02_a/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s03/IN_02_a/bg3_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s03/OP_01/bg2_m.screen marks nobody can read as text in the original
+2d/mv/s03/PLA_01_GK/bg4_s.screen marks nobody can read as text in the original
+2d/mv/s03/PLB_01_GK/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s04/ED_03/bg0_sb.screen marks nobody can read as text in the original
+2d/mv/s04/ED_04/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/IN_01_a/obj_s.cells marks nobody can read as text in the original
+2d/mv/s04/KNA_04_BD/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/KNA_05_BD/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/KNA_06/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/KNB_01/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/KNB_01/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/KNC_01/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/OP_01/bg1_m.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/OV_02/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_GK/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_NL/bg1_2s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_NL/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_NL/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLA_01_NL/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLB_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s04/PLC_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s05/IN_02_a/bg1_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s06/IN_02_a/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s09/IN_02_a/bg1_s.screen marks nobody can read as text in the original
+2d/mv/s09/IN_02_a/bg2_m.screen marks nobody can read as text in the original
+2d/mv/s09/IN_02_a/bg2_s.screen marks nobody can read as text in the original
+2d/mv/s09/KNA_05_BD/bg1_s.screen marks nobody can read as text in the original
+2d/mv/s11/ED_06/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/ED_06/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNA_04/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNB_02/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNB_02/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNB_02/bg4_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNB_02/bg5_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNB_03_GD/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s11/KNB_03_GD/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNC_01/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNC_01/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNC_02/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/KNC_03_BD/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/OV_01_a/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_GK/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_GK/bg4_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_KT/bg0_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_KT/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_KT/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_NL/bg1_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_NL/bg2_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_NL/bg3_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s11/PLD_01_NL/bg4_s.screen an emblem that is part of a costume or prop (D10)
+2d/mv/s12/KNC_05/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s13/IN_01/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s13/IN_01/bg0_sb.screen marks nobody can read as text in the original
+2d/mv/s14/KNA_01_a/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s15/IN_08/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/IN_12/bg0_s.screen marks nobody can read as text in the original
+2d/mv/s15/KNA_01/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/KNC_09_BD/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/KNC_09_BD/bg4_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OP_06/bg4_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OP_06/bg5_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OP_06/bg9_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OV_02_1/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OV_02_2/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OV_05_1/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/OV_05_2/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/PLA_01_GK/bg3_s.screen marks nobody can read as text in the original
+2d/mv/s15/PLA_01_GK/bg4_s.screen marks nobody can read as text in the original
+2d/mv/s15/SP_04/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/SP_04/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/SP_04/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/title/bg3_m.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/title/bg5_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/title/bg6_s.screen the squad crest on a costume, badge or flag: a logo (D10)
+3d/cbf20.tex the squad crest on a costume, badge or flag: a logo (D10)
+3d/cbf22.tex the squad crest on a costume, badge or flag: a logo (D10)
+3d/hk/thumb/s09.tex marks nobody can read as text in the original
+3d/map/FieldTex.tex lettering too small to read in the original too (D10)
+3d/roll_base.tex the squad crest on a costume, badge or flag: a logo (D10)

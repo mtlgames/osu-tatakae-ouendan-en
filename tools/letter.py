@@ -8,11 +8,21 @@ drawn alike. Places are x,y,w,h in the PNG that `gfx.py extract` writes.
   clear  rect                 paint over with the colour found most often on the rectangle's own edge
   rows   rect                 the same line by line with the line's leftmost colour, for stripes and gradients
   fill   rect  #rrggbb       paint a box; `#rrggbb/#rrggbb` = with a 1 pixel frame of the second colour; `-` = transparent
-  text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. A line that is
-                              wider or a block that is higher than the rectangle is an error.
+  heal   rect  colours       take lettering off drawn art: each pixel of these colours takes the nearest other one's colour.
+                              `#000000/#ffffff` = black letters with a white rim, `~90` after a colour = how far off it may
+                              be (60), `+1` at the end = one pixel more all round, `*` = everything in the rectangle.
+                              `@tb` last = only from the top and bottom (upright stripes), `@lr` sideways, `@l` one side.
+  copy   x,y,w,h,sx,sy        copy w x h from sx,sy to x,y, for patterned art
+  text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. Text that does
+                              not fit the rectangle at the smallest size is an error.
   cell   n,x,y,w,h,px,py      sprites only: cell n gets a box of w x h at x,y from its centre, drawn at px,py of the picture
                               (use a place outside the original picture: the canvas grows). The cell's old sprites go.
-Style: name[:size][:colour][:outline colour][:l or r], e.g. `bubble:12`, `sfx:20:#ffe000:#c00000`, `bubble:11:#000000::l`.
+Style: name:size:colour:outline colour:place:outline width:angle, any of them empty or left out at the end.
+  size    14, or 11-14 = the largest of these that fits. Empty: bubble 11-14, narrow 14-16, sfx 18-48.
+  colour  #rrggbb, or #rrggbb>#rrggbb = from the top of the letters to their foot (the big effects)
+  place   letters out of l r (left, right), t b (top, bottom), o (keep inside the oval that fills the rectangle: bubbles)
+  angle   degrees, turned to the left around the middle of the rectangle
+  e.g. `bubble`, `bubble::::o`, `bubble:12:#ffffff:#000000:l`, `sfx:20-40:#ffe000>#ff4000:#000000::2:8`.
 """
 import argparse
 import collections
@@ -33,15 +43,16 @@ OUT = REPO / "work/gfx/en"
 
 class Style(NamedTuple):
     font: str
-    size: int
+    size: str  # smallest-largest
     leading: float  # line distance / size
 
 
 STYLES = {
-    "bubble": Style("Boogaloo-Regular.ttf", 13, 1.0),
-    "narrow": Style("MouseMemoirs-Regular.ttf", 15, 0.95),  # columns under about 45 pixels
-    "sfx": Style("Bangers-Regular.ttf", 22, 0.95),  # below 18 pixels it fills in: use bubble
+    "bubble": Style("Boogaloo-Regular.ttf", "11-14", 1.0),
+    "narrow": Style("MouseMemoirs-Regular.ttf", "14-16", 0.95),  # columns under about 45 pixels
+    "sfx": Style("Bangers-Regular.ttf", "18-48", 0.95),  # below 18 pixels it fills in: use bubble
 }
+WHERE = {"clear": 4, "rows": 4, "fill": 4, "heal": 4, "text": 4, "copy": 6, "cell": 7}  # numbers under `where`
 
 
 class Op(NamedTuple):
@@ -53,18 +64,43 @@ class Op(NamedTuple):
     line: str  # file:line, for messages
 
 
+ONLY = set()  # scenes (names of files) to read; empty = all. preview.py: somebody else's half-written file doesn't matter
+
+
 def operations():
     """{id: [Op]}"""
     out = collections.defaultdict(list)
     ids = {r[0] for r in gfx.table(gfx.ROWS)}
-    for path in sorted(LETTERS.glob("*.tsv")):
+    for path in sorted(p for p in LETTERS.glob("*.tsv") if not ONLY or p.stem in ONLY):
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines()[1:], 2):
             where = f"{path.name}:{n}"
             cols = line.split("\t")
-            if len(cols) != 5 or cols[0] not in ids or cols[1] not in ("clear", "rows", "fill", "text", "cell"):
+            if len(cols) != 5 or cols[0] not in ids or len(cols[2].split(",")) != WHERE.get(cols[1]):
                 sys.exit(f"{where}: not `id  op  where  style  text` with an id of script/graphics.tsv")
             out[cols[0]].append(Op(cols[0], cols[1], tuple(int(v) for v in cols[2].split(",")), cols[3], cols[4], where))
     return out
+
+
+def words(text):
+    """The words of a text in any order: the script and the letters may list the parts of a picture differently."""
+    return sorted(text.replace("\\n", " ").replace("|", " ").replace(" / ", " ").replace("~", " ").upper().split())
+
+
+def unlettered(scenes=None):
+    """What script/text.tsv asks for and the letters don't show yet: [message]."""
+    import story
+    kept = {line.split(" ")[0] for line in (REPO / "script/keep_jp.txt").read_text(encoding="utf-8").splitlines()}
+    ops, bad = operations(), []
+    for r in story.rows():
+        if scenes and r["scene"] not in scenes:
+            continue
+        have = " ".join(o.text for o in ops.get(r["id"], ()) if o.op == "text")
+        if r["id"] in kept:
+            if r["id"] in ops:
+                bad.append(f"{r['id']}: lettered, but script/keep_jp.txt keeps it")
+        elif words(have) != words(r["en"]):
+            bad.append(f"{r['id']}: " + (f"lettered {have!r}, the script has {r['en']!r}" if have else "not lettered"))
+    return bad
 
 
 def _wrap(text, font, width):
@@ -82,28 +118,144 @@ def _wrap(text, font, width):
     return out
 
 
+def _balanced(text, font, width):
+    """Wrapped at spaces into as few lines as the width allows, the lines about equally long."""
+    lines = _wrap(text, font, width)
+    if "\\n" in text or len(lines) < 2:
+        return lines
+    low, high = width // 2, width
+    while low < high:  # the narrowest box with as many lines
+        mid = (low + high) // 2
+        tried = _wrap(text, font, mid)
+        if len(tried) == len(lines) and max(font.getlength(t) for t in tried) <= mid:
+            high = mid
+        else:
+            low = mid + 1
+    return _wrap(text, font, high)
+
+
+def _oval(text, font, w, h, step, cap):
+    """Lines that stay inside the ellipse in a w x h box, or None."""
+    words = text.replace("\\n", " ").split(" ")
+    for n in range(1, len(words) + 1):
+        top = (h - step * (n - 1) - cap) / 2
+        if top < 0:
+            return None
+        lines, left = [], list(words)
+        for i in range(n):
+            y0 = top + i * step - h / 2
+            far = min(max(abs(y0), abs(y0 + cap)) / (h / 2), 1)
+            room = w * (1 - far * far) ** 0.5
+            line = ""
+            while left and font.getlength(f"{line} {left[0]}".strip()) <= room:
+                line = f"{line} {left.pop(0)}".strip()
+            lines.append(line)
+        if not left and all(lines):
+            return lines
+    return None
+
+
 def _text(im, op):
     name, *more = op.style.split(":")
-    size, colour, outline, side = (more + [""] * 4)[:4]
+    size, colour, outline, side, thick, angle = (more + [""] * 6)[:6]
     style = STYLES[name]
-    size = int(size or style.size)
-    font = ImageFont.truetype(str(REPO / "fonts" / style.font), size)
+    low, _, high = (size or style.size).partition("-")
     x, y, w, h = op.where
-    edge = 1 if outline else 0
-    lines = _wrap(op.text, font, w - 2 * edge)
-    step = round(size * style.leading)
-    top = font.getbbox("H")
-    height = step * (len(lines) - 1) + top[3] - top[1] + 2 * edge
-    wide = max(font.getlength(t) for t in lines) + 2 * edge
-    if wide > w or height > h:
-        raise DoesNotFit(f"{op.line}: the text is {wide:.0f}x{height}, its box {w}x{h}: {' / '.join(lines)}")
-    draw = ImageDraw.Draw(im)
-    y0 = y + (h - height) // 2 - top[1] + edge
+    edge = int(thick or 1) if outline else 0
+    for size in range(int(high or low), int(low) - 1, -1):  # the largest that fits
+        font = ImageFont.truetype(str(REPO / "fonts" / style.font), size)
+        step = round(size * style.leading) + max(edge - 1, 0)
+        top = font.getbbox("H")
+        cap = top[3] - top[1]
+        if "o" in side:
+            lines = _oval(op.text, font, w - 2 * edge, h - 2 * edge, step, cap)
+            if not lines:
+                continue
+        else:
+            lines = _balanced(op.text, font, w - 2 * edge)
+        height = step * (len(lines) - 1) + cap + 2 * edge
+        wide = max(font.getlength(t) for t in lines) + 2 * edge
+        if wide <= w and height <= h:
+            break
+    else:
+        raise DoesNotFit(f"{op.line}: does not fit its box {w}x{h} at size {low}: {op.text}")
+    ink = Image.new("L", im.size)
+    rim = Image.new("L", im.size)
+    y0 = y + (0 if "t" in side else h - height if "b" in side else (h - height) // 2) - top[1] + edge
     for i, t in enumerate(lines):
         room = w - font.getlength(t)
-        x0 = x + (edge if side == "l" else room - edge if side == "r" else room / 2)
-        draw.text((round(x0), y0 + i * step), t, font=font, fill=colour or "#000000", stroke_width=edge,
-                  stroke_fill=outline or None)
+        x0 = x + (edge if "l" in side else room - edge if "r" in side else room / 2)
+        ImageDraw.Draw(ink).text((round(x0), y0 + i * step), t, font=font, fill=255)
+        ImageDraw.Draw(rim).text((round(x0), y0 + i * step), t, font=font, fill=255, stroke_width=edge)
+    first, _, last = (colour or "#000000").partition(">")
+    paint = Image.new("RGBA", im.size, first)
+    if last:  # from the top of each line to its foot
+        a, b = (np.array(ImageColor.getrgb(c)[:3], float) for c in (first, last))
+        rows = np.arange(im.height) - (y0 + top[1])
+        t = np.clip(rows - np.clip(rows // step, 0, len(lines) - 1) * step, 0, cap) / cap
+        px = np.array(paint)
+        px[..., :3] = np.round(a + (b - a) * t[:, None])[:, None]
+        paint = Image.fromarray(px, "RGBA")
+    layer = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    if edge:
+        layer.paste(Image.new("RGBA", im.size, outline), (0, 0), rim)
+        solid = np.array(layer)
+        solid[..., 3] = np.array(rim)
+        layer = Image.fromarray(solid, "RGBA")
+        layer.alpha_composite(Image.merge("RGBA", (*paint.split()[:3], ink)))
+    else:
+        layer = Image.merge("RGBA", (*paint.split()[:3], ink))
+    if angle:
+        layer = layer.rotate(float(angle), Image.BICUBIC, center=(x + w / 2, y + h / 2))
+    im.alpha_composite(layer)
+
+
+def _heal(im, rect, style):
+    """Paint lettering over with the art around it: every pixel of the named colours takes the nearest other pixel."""
+    x, y, w, h = rect
+    style, _, sides = style.partition("@")
+    names, _, more = style.partition("+")
+    ways = [d for k, d in {"l": (0, -1), "t": (-1, 0), "r": (0, 1), "b": (1, 0)}.items() if not sides or k in sides]
+    whole = np.array(im)
+    # one pixel more on each side, so that a rectangle that is wiped completely has something to start from
+    x1, y1 = max(x - 1, 0), max(y - 1, 0)
+    part = whole[y1:y + h + 1, x1:x + w + 1]
+    inside = np.zeros(part.shape[:2], bool)
+    inside[y - y1:y - y1 + h, x - x1:x - x1 + w] = True
+    if names == "*":
+        gone = inside.copy()
+    else:
+        t = part.astype(int)
+        gone = np.zeros_like(inside)
+        for c in names.split("/"):
+            c, _, tol = c.partition("~")
+            gone |= (np.abs(t[..., :3] - ImageColor.getrgb(c)[:3]).sum(-1) <= int(tol or 60)) & (t[..., 3] > 0)
+        for _ in range(int(more or 0)):
+            grown = gone.copy()
+            grown[1:] |= gone[:-1]
+            grown[:-1] |= gone[1:]
+            grown[:, 1:] |= gone[:, :-1]
+            grown[:, :-1] |= gone[:, 1:]
+            gone = grown
+        gone &= inside
+    turn = 0
+    while gone.any():
+        done = np.zeros_like(gone)
+        first = turn % len(ways)
+        for dy, dx in ways[first:] + ways[:first]:
+            near = np.roll(gone, (-dy, -dx), (0, 1))
+            if dy:
+                near[-1 if dy > 0 else 0] = True
+            else:
+                near[:, -1 if dx > 0 else 0] = True
+            take = gone & ~near & ~done
+            part[take] = np.roll(part, (-dy, -dx), (0, 1))[take]
+            done |= take
+        if not done.any():
+            raise DoesNotFit(f"heal {rect}: nothing on that side of the rectangle to copy")
+        gone &= ~done
+        turn += 1
+    im.paste(Image.fromarray(whole, "RGBA"))
 
 
 def _edge_colour(im, rect):
@@ -132,9 +284,12 @@ def letter(pic, ops):
     im = big
     for op in ops:
         if op.op == "text":
-            layer = Image.new("RGBA", im.size, (0, 0, 0, 0))
-            _text(layer, op)
-            im.alpha_composite(layer)
+            _text(im, op)
+        elif op.op == "heal":
+            _heal(im, op.where, op.style)
+        elif op.op == "copy":
+            x, y, bw, bh, sx, sy = op.where
+            im.paste(im.crop((sx, sy, sx + bw, sy + bh)), (x, y))
         elif op.op != "cell":
             x, y, bw, bh = op.where
             if op.op == "rows":
@@ -193,17 +348,19 @@ def _snap_texture(pic, px, colours, before, after):
     return out
 
 
+def _job(job):
+    try:
+        return letter(*job), None
+    except DoesNotFit as e:
+        return None, f"{job[0].png}: {e}"
+
+
 def edits(ids=None):
     """{(kind, map, tiles): picture} for insert(), and what went wrong."""
     ops = operations()
-    out, bad = {}, []
-    for pic in gfx.pictures():
-        if pic.id in ops and (not ids or pic.id in ids):
-            try:
-                out[pic.kind, pic.map, pic.tiles] = letter(pic, ops[pic.id])
-            except DoesNotFit as e:
-                bad.append(f"{pic.png}: {e}")
-    return out, bad
+    jobs = [(p, ops[p.id]) for p in gfx.pictures() if p.id in ops and (not ids or p.id in ids)]
+    done = gfx.for_all(_job, jobs) if len(jobs) > 100 else [_job(j) for j in jobs]
+    return ({(p.kind, p.map, p.tiles): new for (p, _), (new, e) in zip(jobs, done) if not e}, [e for _, e in done if e])
 
 
 def main():

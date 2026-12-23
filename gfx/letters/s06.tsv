@@ -1,0 +1,31 @@
+id	op	where	style	text
+2d/mv/s06/OP_01/obj_s.cells	cell	2,-120,-110,136,16,0,120	-	-
+2d/mv/s06/OP_01/obj_s.cells	cell	3,-101,-65,136,16,0,136	-	-
+2d/mv/s06/OP_01/obj_s.cells	cell	4,-84,-49,136,16,0,152	-	-
+2d/mv/s06/OP_01/obj_s.cells	text	0,120,136,16	bubble:13:#000000:#ffffff:r	Master potter Seizan Furin,
+2d/mv/s06/OP_01/obj_s.cells	text	0,136,136,16	bubble:13:#000000:#ffffff:r	at work on the pieces
+2d/mv/s06/OP_01/obj_s.cells	text	0,152,136,16	bubble:13:#000000:#ffffff:r	for his next exhibition.
+2d/mv/s06/OP_01/bg0_s.screen	heal	131,2,28,14	*	-
+2d/mv/s06/OP_01/bg0_s.screen	heal	205,12,20,13	*	-
+2d/mv/s06/OP_01/bg0_s.screen	fill	200,4,52,55	#ffffff/#000000	-
+2d/mv/s06/OP_01/bg0_s.screen	text	202,6,48,51	bubble:12-13	Furin Residence
+2d/mv/s06/OP_01/bg0_s.screen	text	118,2,54,14	bubble:12:#000000:#ffffff	TRICKLE
+2d/mv/s06/OP_01/bg0_s.screen	text	148,36,48,14	bubble:11:#000000:#ffffff	TRICKLE
+2d/mv/s06/OP_01/bg1_s.screen	heal	141,78,46,23	*@tb	-
+2d/mv/s06/OP_01/bg1_s.screen	text	138,76,42,16	bubble:13:#000000:#ffffff	WHIRL
+2d/mv/s06/OP_01/bg1_s.screen	text	168,88,42,16	bubble:13:#000000:#ffffff	WHIRL
+2d/mv/s06/OP_01/bg0_m.screen	fill	4,144,60,32	#ffffff	-
+2d/mv/s06/OP_01/bg0_m.screen	text	4,144,60,32	bubble:16-18	Finished
+2d/mv/s06/OP_01/bg0_m.screen	heal	1,42,18,38	#ffffff~120	-
+2d/mv/s06/OP_01/bg0_m.screen	text	2,0,60,12	bubble:11:#ffffff::l	Hmm...
+2d/mv/s06/OP_01/obj_m.cells	heal	12,2,50,45	*@b	-
+2d/mv/s06/OP_01/obj_m.cells	heal	96,2,56,45	*@b	-
+2d/mv/s06/OP_01/obj_m.cells	heal	12,50,54,24	*@t	-
+2d/mv/s06/OP_01/obj_m.cells	heal	92,50,62,22	*@t	-
+2d/mv/s06/OP_01/obj_m.cells	text	22,6,40,40	sfx:30-40:#ff60ff>#8000c0:#000000::2	A
+2d/mv/s06/OP_01/obj_m.cells	text	93,6,66,40	sfx:24-40:#ff60ff>#8000c0:#000000::2	DUD!
+2d/mv/s06/OP_01/obj_m.cells	text	16,52,130,26	sfx:18-28:#ff60ff>#d000ff:#000000::2	BLEH...
+2d/mv/s06/OP_01/bg1_m.screen	clear	128,20,32,111	-	-
+2d/mv/s06/OP_01/bg1_m.screen	text	114,22,62,90	bubble:13-20	It's no good!!
+2d/mv/s06/OP_02/bg1_m.screen	heal	10,8,240,46	*	-
+2d/mv/s06/OP_02/bg1_m.screen	text	2,2,252,80	sfx:30-66:#ffe860>#ff4000:#000000::3:5	OUENDAAAN!!

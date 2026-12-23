@@ -1,0 +1,3 @@
+id	op	where	style	text
+2d/mv/s15/SP_03/bg3_s.screen	fill	2,10,46,80	#ffffff	-
+2d/mv/s15/SP_03/bg3_s.screen	text	0,8,60,80	bubble:16	Fading away...
