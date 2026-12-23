@@ -9,6 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
 import check_rom
+import gfx
+import insert
+import nitro
 
 needs_rom = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
 
@@ -28,7 +31,9 @@ def test_wrong_dump_is_refused(tmp_path):
 @needs_rom
 def test_build_keeps_the_header():
     check_rom.check()
-    out = build.build(build.ROM.read_bytes())
+    if not (gfx.SRC / "2d").is_dir():
+        nitro.unpack(gfx.SRC.parent)
+    out = build.build(build.ROM.read_bytes(), insert.changed_files())
     assert out[0x0C:0x10] == b"AOSJ"
     assert len(out) == 0x4000000
     crc = 0xFFFF

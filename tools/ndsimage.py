@@ -27,6 +27,10 @@ FOOTER = 12                # word 0xDEC00621 and two offsets after the ARM9, not
 SIGNATURE = 0x88           # Download Play signature after the used area
 
 
+class TooBig(SystemExit):
+    """The image doesn't fit the cartridge."""
+
+
 def _matches(data, start_dist, max_dist, overlap):
     """Greedy LZ tokens as (position, length, distance): the longest match, the nearest one of that length.
     Distance 0 is a literal byte. Without `overlap`, a match may not run into the bytes it writes."""
@@ -117,7 +121,13 @@ def rebuild(orig, files=None, arm9=None, align=512):
     unknown = sorted(set(files or {}) - set(ids))
     if unknown:
         sys.exit(f"not in the ROM: {', '.join(unknown[:5])}")
-    stored = {ids[name]: pack_file(name, data) for name, data in (files or {}).items()}
+    jobs = sorted((files or {}).items(), key=lambda j: -len(j[1]))
+    if len(jobs) > 50:
+        with concurrent.futures.ProcessPoolExecutor(max(1, (os.cpu_count() or 2) // 2)) as pool:
+            packed = list(pool.map(pack_file, *zip(*jobs), chunksize=8))
+    else:
+        packed = [pack_file(*j) for j in jobs]
+    stored = {ids[name]: data for (name, _), data in zip(jobs, packed)}
     return assemble(orig, stored, compress_arm9(arm9) if arm9 is not None else None, align)
 
 
@@ -158,7 +168,7 @@ def assemble(orig, stored, arm9=None, align=512):
     struct.pack_into("<I", out, 0x80, len(out))
     out.extend(orig[used:used + SIGNATURE])
     if len(out) > len(orig):
-        sys.exit(f"the image is {len(out) - len(orig)} bytes too big for the cartridge")
+        raise TooBig(f"the image is {len(out) - len(orig)} bytes too big for the cartridge")
     out.extend(b"\xff" * (len(orig) - len(out)))
     if out[:0x15E] != orig[:0x15E]:
         # Flashcart menus and nds-bootstrap know a game by its header CRC, so keep it: two unused bytes make up for

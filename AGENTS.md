@@ -8,8 +8,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='intro_s05'" --frames 1500 --shot-every 100` (148 scenes in `tools/debug/scenes.tsv`, options at the top of `warp.lua`; never ask the user to play to a scene; add a missing scene there)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='intro_s05'" --frames 1500 --shot-every 100` (151 scenes in `tools/debug/scenes.tsv`; options at the top of `warp.lua`, e.g. `GOD HIT SPIN` play a song by itself; never ask the user to play to a scene; add a missing scene there)
 - Shots:    `python -X utf8 tools/debug/view.py "s05/OP_*" --hold 0` shows any movie shot in the game (names: `tools/movies.py --list`). Saves: `tools/debug/save.py`. All of the debug tool: `python -X utf8 tools/debug/check.py`
+- Lettering: lines in `gfx/letters/*.tsv` (format at the top of `tools/letter.py`); `python -X utf8 tools/letter.py [ID..]` previews them in `work/gfx/en/`; the build inserts them (`tools/insert.py`: room and memory limits)
+- Marker:   `python -X utf8 tools/marker.py build`, then `marker.py read SHOT.png`: which picture is where on a screenshot. Measured box of every picture: `docs/boxes.tsv` (from `tools/debug/boxtour.py`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

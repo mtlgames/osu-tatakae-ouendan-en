@@ -21,7 +21,17 @@ opens it.)
 - The banner's CRC16 (banner +2, over 0x20-0x83F) must be updated with the text.
 - `script/strings.tsv` holds them; `tools/romtext.py` extracts and writes them in place (round trip and banner CRC tested in
   `tests/test_extract.py`).
-- No control codes, no script, no text engine.
+- No control codes, no script, no text engine for the rest.
+
+## The "connection lost" screen (0xC3): the one text printer
+Verified with `tools/debug/vramdump.lua` (scene `ram_error`) and a test build that shows English there.
+A trial version whose host is gone can't read files, so its message is in the ARM9: 16-colour 8x8 tiles at 0x020865A8 (171,
+ASCII from the space on, then 75 tiles of ready-made Japanese), palette at 0x020863A8. 0x0205EFF8 prints a string: one byte
+= tile byte - 0x20, at most to the right edge, no line breaks. 0x0205B2A4 on: four strings, copied to the stack first, so
+their slots can't grow: rows 9 and 10 from column 9 (15 letters each), rows 12 and 13 from column 5 (23 each). The Japanese
+uses two rows per line, upper and lower halves. In English each row is a line of its own: `lost_1a` to `lost_2b` in
+`script/strings.tsv`. The survey missed it (it covered files only); a render of the ARM9's whole data area as tiles shows no
+other picture.
 
 ## The one font
 `data/2d/font10x11.*` and `data/3d/menu/font10x11.ntft_`: 10x11 px cells, 12 to a row, in the DS firmware's nickname

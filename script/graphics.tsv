@@ -60,7 +60,7 @@ id	kind	tiles	used	jp	notes
 2d/menu/m_tag_battle.cells	label	2d/menu/m_tag_battle.NCGR_	yes	協力プレイ | 対戦プレイ	yellow on red brush frame, with figures and a DS icon
 2d/menu/m_title.cells	label	2d/menu/m_title.NCGR_	yes	♪ループ＆ループ | ♪恋のダンスサイト | ♪ガッツだぜ！ | ♪（タイアップ曲） | ♪リンダリンダ | ♪ココロオドル | ♪熱き鼓動の果て | ♪スリル | ♪大切なもの | ♪狙い撃ち | ♪One Night Carnival | ♪Over The Distance | ♪太陽は燃えている | ♪上海ハニー | ♪READY STEADY GO	song names in small white pixel font under the client faces; （タイアップ曲） is a placeholder, so probably an unused early sheet; the credits write 狙いうち and 太陽が燃えている
 2d/menu/menu_s.cells	label	2d/menu/menu_s.NCGR_	yes	ひとりで応援 | みんなで応援 | 入団/案内 | オプション	title menu buttons; 入団案内 in a spiky star, オプション in a small bubble; colours look wrong in the render
-2d/menu/rank_level.cells	label	2d/menu/rank_level.NCGR_	yes	かけだし団員 | 半人前 | 盛り上げ上手 | 期待のホープ | 一丁前 | 精鋭団員 | 頼れるリーダー | 我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神	vertical; rank names, colours wrong in the render; built from several sprites each; has 期待のホープ where 126 has 期待のルーキー, and another order, so probably an older unused version
+2d/menu/rank_level.cells	label	2d/menu/rank_level.NCGR_	no	かけだし団員 | 半人前 | 盛り上げ上手 | 期待のホープ | 一丁前 | 精鋭団員 | 頼れるリーダー | 我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神	never loaded: the game opens 3d/menu/rank_level; vertical; rank names, colours wrong in the render; built from several sprites each; has 期待のホープ where 126 has 期待のルーキー, and another order, so probably an older unused version
 2d/menu/rank_lv_m.cells	label	2d/menu/rank_lv_m.NCGR_	no	? | 半 | 上 | ? | 一 | 精 | 頼 | ? | 鬼 | 師 | 救 | ?	rank badges, one tiny kanji each (about 12 px) in a hexagon with plum, bamboo or pine; order follows the ranks in 124 and 126; unreadable ones: 1st (員 or 見), 4th (期 or 盛), 8th (誇 or 誉), 12th (神 or 気); 精 頼 師 救 also rest on the rank order
 2d/menu/rank_name.cells	label	2d/menu/rank_name.NCGR_	yes	かけだし団員 | 半人前 | 期待のルーキー | 盛り上げ上手 | 一丁前 | 精鋭団員 | 頼れるリーダー | 我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神	vertical; 12 ladder pictures, each adds one rank on the left in red under a yellow arrow, earlier ranks stay in black to the right; built from several sprites
 2d/menu/record_btn.cells	label	2d/menu/record_btn.NCGR_	yes	気軽に応援 | 果敢に応援 | 激烈に応援 | 華麗に応援	difficulty names; each in a dark and a lit version, with a flame
@@ -310,7 +310,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s00/HR1_01/obj_s.cells	bubble	2d/mv/s00/HR1_01/obj_s.NCGR_	yes	フレーズマーカーについて | これが、/フレーズマーカーだ。 | で、これが | ボール。 | このボールに合わせて | タッチペンを | スライドしろ。 | それじゃあ、/やってみろ！ | フレーズマーカーについて/その2 | もし、端が | 矢印の時は、 | ボールが | タッチペンを | 油断/するな！ | 戻ってくるから | はなすな！	tutorial text cut into separate sprites that appear in turn; フレーズマーカー and ボール in blue; それじゃあ and 油断するな are vertical; the two フレーズマーカーについて are headings; タッチペンを comes in normal and bold
 2d/mv/s00/HT1_01/bg2_s.screen	bubble	2d/mv/s00/HT1_01/bg2_s.NCGR_	yes	まずはこれだ。	horizontal text layer, white box background
 2d/mv/s00/HT1_01/bg3_s.screen	bubble	2d/mv/s00/HT1_01/bg3_s.NCGR_	yes	タッチしろ！	horizontal text layer, bold, white box background
-2d/mv/s00/HT1_01/bg4_s.screen	bubble	2d/mv/s00/HT1_01/bg4_s.NCGR_	yes	気合も/上がるぞ！	horizontal text layer, bold, two lines
+2d/mv/s00/HT1_01/bg4_s.screen	bubble	2d/mv/s00/HT1_01/bg4_s.NCGR_	no	気合も/上がるぞ！	never shown: named only at the end of its shot, layer off; horizontal text layer, bold, two lines
 2d/mv/s00/HT1_01/obj_s.cells	bubble	2d/mv/s00/HT1_01/obj_s.NCGR_	yes	ヒットマーカーのふちに | 重なったタイミングで/……… | だんだん小さくなる、 | タイマーサークルが | タイマーサークル！ | ヒットマーカーと | タッチするタイミング | によって得点が変わる。 | それじゃあ、/やってみろ！ | 気合値も/上がるぞ！ | 気	tutorial text cut into separate sprites; marker names and 気合値 in blue; それじゃあ is vertical; 気 is the tiny round gauge icon; also 50/100/300 score bursts and !! marks
 2d/mv/s00/HT2_01/obj_s.cells	bubble	2d/mv/s00/HT2_01/obj_s.NCGR_	yes	マーカーについて その2 | このような | 同じ色の | 連続した | マーカーを | 全てうまく | タッチすると | 気合ボーナス/が入る！ | さらに気合値が/上がるぞ！ | それじゃあ、/やってみろ！ | 重なっている時も/あるから・・・ | 気をつけろ！ | 激300 | 喝300 | 喝100 | 気	tutorial text cut into separate sprites; 気合ボーナス and 気合値 in blue; それじゃあ is vertical; 激300, 喝300 and 喝100 are star-burst score marks with the kanji over the number; 気 is the tiny round gauge icon
 2d/mv/s00/KI_01/bg10_sa.screen	label	2d/mv/s00/KI_01/bg10_s.NCGR_	yes	団員六箇条/其の一	horizontal two-line heading, red-yellow gradient with white and black outline
@@ -533,9 +533,9 @@ id	kind	tiles	used	jp	notes
 2d/mv/s03/PLB_01_GK/bg0_s.screen	unclear	2d/mv/s03/PLB_01_GK/bg0_s.NCGR_	yes	ドロボー?	white-blue graffiti on the skateboard, half hidden by the feet; ドロボー or DOBO-style lettering, tilted
 2d/mv/s03/PLC_01_GK/obj_s.cells	sfx	2d/mv/s03/PLC_01_GK/obj_s.NCGR_	yes	ド	-
 2d/mv/s03/PLC_01_NL/obj_s.cells	sfx	2d/mv/s03/PLC_01_NL/obj_s.NCGR_	yes	バシャ	tilted
-2d/mv/s03/PLD_01_GK/bg2_sb.screen	sign	2d/mv/s03/PLA_01_GK/bg2_s.NCGR_	yes	5 | ビリド	saddle cloth, ビリドン partly hidden by the boot; sheet colours slightly off (foreign palette)
-2d/mv/s03/PLD_01_GK/bg3_sb.screen	sign	2d/mv/s03/PLA_01_GK/bg3_s.NCGR_	yes	5 | ビリ	saddle cloth, ビリドン partly hidden by the boot
-2d/mv/s03/PLD_01_GK/bg4_sb.screen	unclear	2d/mv/s03/PLA_01_GK/bg4_s.NCGR_	yes	?	saddle cloth, only the edge of ビリドン shows beside the boot
+2d/mv/s03/PLD_01_GK/bg2_sb.screen	sign	2d/mv/s03/PLA_01_GK/bg2_s.NCGR_	no	5 | ビリド	never loaded: named only by the stray file s06/PLB_01_GK.omv; saddle cloth, ビリドン partly hidden by the boot; sheet colours slightly off (foreign palette)
+2d/mv/s03/PLD_01_GK/bg3_sb.screen	sign	2d/mv/s03/PLA_01_GK/bg3_s.NCGR_	no	5 | ビリ	never loaded: named only by the stray file s06/PLB_01_GK.omv; saddle cloth, ビリドン partly hidden by the boot
+2d/mv/s03/PLD_01_GK/bg4_sb.screen	unclear	2d/mv/s03/PLA_01_GK/bg4_s.NCGR_	no	?	never loaded: named only by the stray file s06/PLB_01_GK.omv; saddle cloth, only the edge of ビリドン shows beside the boot
 2d/mv/s03/PLD_01_GK/bg5_s.screen	sign	2d/mv/s03/PLD_01_GK/bg5_s.NCGR_	yes	5 | ビリドン	saddle cloth, tiny, tilted
 2d/mv/s03/PLD_01_GK/bg6_s.screen	sign	2d/mv/s03/PLD_01_GK/bg6_s.NCGR_	yes	5 | ビリドン	saddle cloth, tiny, tilted
 2d/mv/s03/PLD_01_GK/bg7_s.screen	sign	2d/mv/s03/PLD_01_GK/bg7_s.NCGR_	yes	5 | ビリドン	saddle cloth, tiny, tilted
@@ -706,7 +706,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s05/OP_02/obj_m.cells	sfx	2d/mv/s05/OP_02/obj_m.NCGR_	yes	ぷる | ぺっぺっ	small diagonal handwriting with white outline, separate sprites; cat shaking and spitting
 2d/mv/s05/OP_02/obj_s.cells	sfx	2d/mv/s05/OP_02/obj_s.NCGR_	yes	ナー | ガビーン | ナー	vertical/diagonal; two cat meows in small spiky bubbles, ガビーン handwritten with white outline; separate sprites
 2d/mv/s05/OV_01/bg0_s.screen	sign	2d/mv/s05/OV_01/bg0_s.NCGR_	yes	ラーメン | 閉店	noren behind the glass, dark red; 閉店 vertical on a tilted paper taped to the door
-2d/mv/s05/OV_01/bg2_s.screen	sfx	2d/mv/s05/OV_01/bg2_s.NCGR_	yes	ナー	handwritten with white outline; cat meow
+2d/mv/s05/OV_01/bg2_s.screen	sfx	2d/mv/s05/OV_01/bg2_s.NCGR_	no	ナー	never shown: its layer is off for the whole shot; handwritten with white outline; cat meow
 2d/mv/s05/OV_01/obj_s.cells	bubble	2d/mv/s05/OV_01/obj_s.NCGR_	yes	だめアルか私のラーメン | ナー	handwritten with white outline, one letter per sprite in reading order (だ め ア ル か 私 の ラ ー メ ン), line continues in the second row; ー drawn vertical, so the line is vertical on screen; ナー is the cat
 2d/mv/s05/PLA_01_GK/bg0_m.screen	sign	2d/mv/s05/PLA_01_GK/bg0_m.NCGR_	yes	ラーメン | ラーメン	noren over the door, one letter per flap; second one vertical in red on the street sign, cut by the right edge
 2d/mv/s05/PLA_01_GK/bg0_s.screen	sfx	2d/mv/s05/PLA_01_GK/bg0_s.NCGR_	yes	ドドドドドドド	letters get smaller to the right
@@ -1058,7 +1058,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s11/IN_02_b/bg0_s.screen	label	2d/mv/s11/IN_02_b/bg0_s.NCGR_	yes	ストップ・ザ・悪玉菌！/気合で耐え抜け！	stage title, white
 2d/mv/s11/IN_02_b/bg1_s.screen	label	2d/mv/s11/IN_02_b/bg1_s.NCGR_	yes	ストップ・ザ・悪玉菌！/気合で耐え抜け！	slanted grey shadow of 2769
 2d/mv/s11/IN_04/bg2_s.screen	sfx	2d/mv/s11/IN_04/bg2_s.NCGR_	yes	ギャア！	vertical, yellow to red gradient
-2d/mv/s11/IN_04/obj_s.cells	sfx	2d/mv/s11/IN_04/obj_s.NCGR_	yes	ギャア！	vertical, yellow to red gradient; sprite version of 2781
+2d/mv/s11/IN_04/obj_s.cells	sfx	2d/mv/s11/IN_04/obj_s.NCGR_	no	ギャア！	never shown: its sprite is off in all three shots that load it; vertical, yellow to red gradient; sprite version of 2781
 2d/mv/s11/IN_05/bg0_s.screen	sfx	2d/mv/s11/IN_05/bg0_s.NCGR_	yes	ウォォォォォォ	shrinking to the right, yellow to red gradient
 2d/mv/s11/KNA_01/obj_s.cells	sfx	2d/mv/s11/KNA_01/obj_s.NCGR_	yes	ゴロゴロ…	vertical, tilted, white outline; stomach rumble; extra three-stroke tremble mark at the left is a separate piece
 2d/mv/s11/KNA_02_BD/bg1_s.screen	sfx	2d/mv/s11/KNA_02_BD/bg1_s.NCGR_	yes	暖房～	red-yellow gradient, black outline, slightly tilted; caption for the train heater
@@ -1161,7 +1161,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s12/PLA_01_GK/bg0_m.screen	sign	2d/mv/s12/PLA_01_GK/bg0_m.NCGR_	yes	石田 | ?	name plate on the wall, only a few pixels (石田 known from 2937); vertical address plate on the utility pole at the left edge is illegible
 2d/mv/s12/PLA_01_GK/bg0_m~2.screen	sign	2d/mv/s12/PLA_01_GK/bg0_m.NCGR_	yes	石田 | ?	same as 3015 in another palette
 2d/mv/s13/ED_04/bg2_s.screen	sfx	2d/mv/s13/ED_04/bg2_s.NCGR_	yes	イチローMAN勝利！	yellow-red gradient title shout, black outline, arched
-2d/mv/s13/ED_04/bg3_s.screen	sfx	2d/mv/s13/ED_04/bg3_s.NCGR_	yes	ズドーン	white-yellow-red gradient, black outline, slightly tilted
+2d/mv/s13/ED_04/bg3_s.screen	sfx	2d/mv/s13/ED_04/bg3_s.NCGR_	no	ズドーン	never shown: scrolled behind the black bar below the picture; white-yellow-red gradient, black outline, slightly tilted
 2d/mv/s13/ED_05/bg2_s.screen	bubble	2d/mv/s13/ED_05/bg2_s.NCGR_	yes	ありがとう / お父さん！！	horizontal, white outline, no bubble, slightly tilted
 2d/mv/s13/ED_06/bg1_s.screen	bubble	2d/mv/s13/ED_06/bg1_s.NCGR_	yes	どこに / 行くの？ | デカイまま…	vertical; どこに行くの？ in a bubble cut at the right edge; デカイまま… small, tilted, white outline, far left
 2d/mv/s13/ED_07/bg4_s.screen	bubble	2d/mv/s13/ED_07/bg4_s.NCGR_	yes	もちろん / 仕事さ！	vertical, bubble cut at the right and top edge
@@ -1262,7 +1262,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s14/PLD_01_GK/bg8_s.screen	sfx	2d/mv/s14/PLD_01_GK/bg8_s.NCGR_	yes	ズドドドド	shrinking to the right
 2d/mv/s14/PLD_01_GK/obj_s.cells	sfx	2d/mv/s14/PLD_01_GK/obj_s.NCGR_	yes	ギ | エ	two separate letter sprites, the game places them (ギエ)
 2d/mv/s15/IN_01_a/bg7_s.screen	label	2d/mv/s15/IN_01_a/bg7_s.NCGR_	yes	〜地球最期の日〜/結集せよ！/世界の気合を今こそ一つに！	stage title card, stage 15
-2d/mv/s15/IN_01_a/bg8_s.screen	label	2d/mv/s15/IN_01_a/bg8_s.NCGR_	yes	〜地球最期の日〜/結集せよ！/世界の気合を今こそ一つに！	slanted grey copy (shadow) of 3343
+2d/mv/s15/IN_01_a/bg8_s.screen	label	2d/mv/s15/IN_01_a/bg8_s.NCGR_	no	〜地球最期の日〜/結集せよ！/世界の気合を今こそ一つに！	never shown: its layer is off until bg7_s replaces it; slanted grey copy (shadow) of 3343
 2d/mv/s15/IN_01_a/obj_s.cells	bubble	2d/mv/s15/IN_01_a/obj_s.NCGR_	yes	押忍!!	vertical, sprite sheet with fireballs
 2d/mv/s15/IN_02_b/bg0_s.screen	sfx	2d/mv/s15/IN_02_b/bg0_s.NCGR_	yes	ウオオオオオオ	shrinking to the right
 2d/mv/s15/IN_04_b/bg0_s.screen	sign	2d/mv/s15/IN_04_b/bg0_s.NCGR_	yes	花の大学生 | 入門編 | 花の大学生 | ??	magazine cover and spine, tilted and tiny; 花の is clear, 大学生 read from the blurred spine; green strip on the cover is illegible

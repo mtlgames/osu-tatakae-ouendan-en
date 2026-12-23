@@ -2,11 +2,13 @@
 --   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='intro_s05'" --frames 1200 --sheet
 --   scene names: tools/debug/scenes.tsv; what the numbers mean: docs/re/screens.md
 --   options, each --var NAME=1: GOD (life bar stays full), FAIL (life bar stays empty: game over)
---   DIFF=0..3 (easy, normal, hard, extra) overrides a scene's difficulty
+--   HIT=0..3: every note counts as 300, 100, 50, miss without touching; SPIN=1: the pen keeps circling (spinners)
+--   DIFF=0..3 (easy, normal, hard, extra) and STAGE=0..14 override a scene's difficulty and stage
 -- Shot viewer: any movie shots by name, in the game's own player, one after another in one boot:
 --   --var "VIEW='s01/OP_01 s05/IN_01x'" [--var HOLD=60] [--var EVERY=30]
 --   logs "SHOWN <shot> frame <n>", writes v_<shot>_<frame of the shot>.png (EVERY frames apart, up to HOLD; HOLD=0 plays
---   the whole shot) and stops after the last one with "VIEW_DONE <count>".
+--   the whole shot; one shot's own: 's01/OP_01:200') and stops after the last one with "VIEW_DONE <count>".
+-- STILLS=30: also a picture every 30 frames from the warp on, s_<frame>.png.
 -- scene_states.py passes SCENE_FLAG/SCENE_VAL: a RAM byte, or below 0x1000 an offset into the live screen object
 --   (0x8 = low byte of the screen id). SCENE_OK also needs the right screen id and the files in `want` opened.
 -- Lua 5.1 (DeSmuME). Addresses are the original ROM's ARM9: a build that moves code must keep these or update them.
@@ -14,7 +16,9 @@
 local PC_LOOP = 0x02026DA4      -- main loop, r0 = what the current screen's update returned, r5 = screen manager
 local PC_OPEN_SHOT = 0x0202CC84 -- r1 = name of the .omv to open
 local PC_OPEN_FILE = 0x0207B424 -- r1 = path of any file; the hooks inside the .oml opener (0x020461D8) never fire
-local FROM_LIST = 0x02046208    -- its return address there
+local PC_READ_FILE = 0x0207B454 -- r2 = path of a file to read whole
+local PATH_BUFFER = 0x0209598C  -- where the picture loader builds that path
+local FROM_LIST =0x02046208    -- its return address there
 local PC_MAP_PICK = 0x0203BEC0  -- stage map: r0 = 1 opens the card of the stage in the game state
 local P_GAME, P_SAVE, P_LINK = 0x0208F58C, 0x02090160, 0x0209667C
 local GOTO = 0xE0010000
@@ -63,6 +67,7 @@ local SCENES = {
   -- wireless
   link_menu = { id = 0x80 },
   link_role = { id = 0x81 },
+  link_mode = { id = 0x81, taps = { { 200, "t73,122", 6 } } }, -- host button: co-op or versus
   link_none = { id = 0x8B },
   link_lost = { id = 0x8A },
   link_host_coop = { id = 0x83, mode = 1 },
@@ -71,6 +76,7 @@ local SCENES = {
   link_level_vs = { id = 0x6, mode = 2, link = true },
   link_songs_coop = { id = 0x7, mode = 1, link = true },
   link_songs_vs = { id = 0x7, mode = 2, link = true },
+  link_pick = { id = 0x7, mode = 2, link = true, taps = { { 200, "t120,30", 8 } } }, -- a song plate touched
   link_wait = { id = 0x85, mode = 2, link = true }, -- a guest takes the mode from the host's broadcast: always versus here
   link_join_coop = { id = 0x86, mode = 1, link = true },
   link_join_vs = { id = 0x86, mode = 2, link = true },
@@ -105,6 +111,7 @@ local RANK_AT = { 400000, 1200000, 2500000, 5000000, 8000000, 12000000, 17000000
 for i, score in ipairs(RANK_AT) do
   SCENES[string.format("rankup_%02d", i)] = { id = 0x106, score = score, settle = 300, want = { string.format("rnk/LV_%02d", i) } }
 end
+SCENES.map_extra = { id = 0x7, diff = 3 } -- the cheerleaders' messages
 for i, clears in ipairs({ 0, 1, 4, 8, 11, 12, 14 }) do
   SCENES["map_" .. (i - 1)] = { id = 0x7, clears = clears }
   SCENES["block_" .. (i - 1)] = { id = 0x107, clears = clears, want = { string.format("block/%d_n", i - 1) } }
@@ -115,7 +122,7 @@ local function set_state(s)
   local g, save = rd(P_GAME), rd(P_SAVE)
   local diff = DIFF or s.diff or 1
   wd(g, diff)
-  wd(g + 4, s.stage or 0)
+  wd(g + 4, STAGE or s.stage or 0)
   wd(g + 0xA4, s.mode or 0)
   if s.done then wd(save + 4, s.done) end
   local function record(stage, d, rank, score)
@@ -160,6 +167,7 @@ local opened = {}         -- files opened since the warp
 local target              -- number of the screen that proves the scene
 local arrived, picked     -- frame the scene's screen came up; the map card was opened
 local view, vi, vname, vlen, vopen = nil, 0, nil, 0, 0
+local holds = {}          -- a shot's own HOLD: VIEW='s01/OP_01:200'
 local view_at = 0         -- frame the current shot was asked for
 -- This shot names a picture file the cartridge lacks and crashes the game unless the other one is loaded first, as the
 -- versus list does.
@@ -168,7 +176,11 @@ local AFTER = { ["m04/KNA_05_GDa"] = "m04/KNA_05_BDb" }
 local function go(num) memory.setregister("arm9.r0", GOTO + num) end
 if VIEW then
   view = {}
-  for w in VIEW:gmatch("%S+") do view[#view + 1] = w end
+  for w in VIEW:gmatch("%S+") do
+    local name, hold = w:match("^(.-):(%d+)$")
+    view[#view + 1] = name or w
+    holds[#view] = tonumber(hold)
+  end
   scene, phase = { id = 0x102 }, "walk"
 end
 
@@ -235,9 +247,13 @@ L.on_exec(PC_LOOP, function()
       wd(list + 4, first)
     end
     vlen = rd(rd(list) + 4)
+    local line = rd(obj + 0x44) -- the host list's timeline, 16 bytes a shot, start frame first
+    wd(line + 16, 0x7FFFFF00)   -- its second shot would come up at frame 1710, over the one to view
+    wd(line + 32, 0x7FFFFFF0)
   elseif phase == "view" then
     local t = n0 - seen_at
-    local last = HOLD == 0 and vlen or math.min(vlen, HOLD or 60)
+    local hold = holds[vi] or HOLD or 60
+    local last = hold == 0 and vlen or math.min(vlen, hold)
     if t > 0 and (t % (EVERY or 30) == 0 and t <= last or t == last) then
       L.shot(string.format("v_%s_%04d.png", vname:gsub("/", "-"), t))
     end
@@ -270,6 +286,33 @@ L.on_exec(PC_OPEN_SHOT, function()
   opened[shot] = true
   L.log("SHOT " .. shot)
 end)
+-- HIT=0..3: every beat, slide and spinner ends as 300, 100, 50 or a miss, whatever is touched. The three places where the
+-- game hands a result to the scoring (0x0202F340).
+if HIT then
+  L.on_exec(0x0202E004, function() ww(reg("r5") + 0x46, HIT) end)
+  L.on_exec(0x0203033C, function() memory.setregister("arm9.r7", HIT) end)
+  L.on_exec(0x020399C8, function() memory.setregister("arm9.r6", HIT) end)
+end
+-- SWAP='bg/opt_bg1.NSCR=bg/guide.NSCR bg/opt_bg1.NCGR=bg/guide.NCGR ..' loads other picture files in place of a screen's
+-- own: for backdrops that only a second console can bring up.
+if SWAP then
+  local swaps = {}
+  for from, to in SWAP:gmatch("(%S-)=(%S+)") do swaps["data/2d/" .. from] = "data/2d/" .. to end
+  L.on_exec(PC_READ_FILE, function()
+    local a, t = reg("r2"), {}
+    for i = 0, 95 do
+      local c = rb(a + i)
+      if c == 0 then break end
+      t[#t + 1] = string.char(c)
+    end
+    local to = swaps[(table.concat(t):gsub("_$", ""))]
+    if to and a == PATH_BUFFER then
+      if t[#t] == "_" then to = to .. "_" end
+      for i = 1, #to + 1 do wb(a + i - 1, to:byte(i) or 0) end
+      L.log("SWAP " .. to)
+    end
+  end)
+end
 L.on_exec(PC_MAP_PICK, function()
   if scene and scene.pick and phase == "there" and not picked and n0 - seen_at >= 90 then
     picked = true
@@ -297,6 +340,7 @@ if scene and scene.from ~= "logo" then L.press("-", 40); L.press("a", 6) end -- 
 local last, ok_at
 L.on_frame(function(n)
   n0 = n
+  if STILLS and n % STILLS == 0 and (phase == "load" or phase == "there") then L.shot(string.format("s_%05d.png", n)) end
   if scene and scene.link and (phase == "walk" and step > 2 or phase == "load" or phase == "there") then fake_link() end
   if scene and phase == "there" then
     if id == 0x100 and (scene.life or GOD or FAIL) then set_life(FAIL and 0 or scene.life or 100) end
@@ -307,6 +351,9 @@ L.on_frame(function(n)
         L.press("-", tap[1] - t)
         L.press(tap[2], tap[3])
         t = tap[1] + tap[3]
+      end
+      for i = 1, SPIN and 6000 or 0 do -- a circle in 10 steps of 1 frame
+        L.press(string.format("t%d,%d", 128 + 55 * math.cos(i * 0.628), 100 + 55 * math.sin(i * 0.628)), 1)
       end
     end
   elseif GOD and id == 0x100 then

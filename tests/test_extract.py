@@ -129,14 +129,14 @@ def test_every_texture_has_a_format(pics):
 
 def test_strings_come_back_byte_for_byte(places):
     rows = romtext.rows()
-    assert len(rows) == 8
+    assert len(rows) == 12
     for place, data in places.items():
         texts = {r["id"]: r["jp"] for r in rows if r["place"] == place}
         wiped = bytearray(data)
         for r in rows:
             if r["place"] == place:
                 at = int(r["offset"], 16)
-                assert romtext.decode(data[at:at + int(r["size"])]) == r["jp"]
+                assert romtext.decode(data[at:at + int(r["size"])], place) == r["jp"]
                 wiped[at:at + int(r["size"])] = b"\xAA" * int(r["size"])
         assert romtext.write(place, bytes(wiped), texts) == data
 

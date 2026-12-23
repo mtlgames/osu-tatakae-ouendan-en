@@ -7,3 +7,7 @@ banner_5	banner	0x640	256	おす! たたかえ! おうえんだん\nNintendo		ti
 banner_6	banner	0x740	256	おす! たたかえ! おうえんだん\nNintendo		title in the console menu, Spanish
 dl_title	arm9	0x897D8	48	おす! たたかえ! おうえんだん(おためし)		trial version's title in another DS's Download Play list; pointer at 0x52B1C
 dl_text	arm9	0x89808	72	しんにゅうだんいん、だいかんげい!\r\nためしにおうえんしてみるべし!!		trial version's description there; pointer at 0x52B20
+lost_1a	arm9_tiles	0x89EA0	16	<80-8D>		line 1, upper half of 通信が途切れました; 15 letters in English (the lower half's line can stay empty); pointer at 0x5B324
+lost_1b	arm9_tiles	0x89EB0	16	<8E-9C>		line 1, lower half
+lost_2a	arm9_tiles	0x89EE4	24	<9D-B3>		line 2, upper half of 電源を切って終了してください; 23 letters; pointer at 0x5B328
+lost_2b	arm9_tiles	0x89EFC	24	<B4-CA>		line 2, lower half; 23 letters

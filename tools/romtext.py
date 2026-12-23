@@ -2,10 +2,13 @@
 
   python -X utf8 tools/romtext.py extract   fill the jp column of script/strings.tsv from the ROM (keeps en and notes)
 
-script/strings.tsv: id; place (`banner` or `arm9`); offset in it (hex); size of the slot in bytes; jp; en; notes.
+script/strings.tsv: id; place (`banner`, `arm9` or `arm9_tiles`); offset in it (hex); size of the slot in bytes; jp; en; notes.
 Line breaks are written \\n and \\r\\n, as the game stores them. banner_1..6 are the title in the six banner languages.
+`arm9_tiles`: one byte = one 8x8 tile of the font at 0x020865A8, plain ASCII; <80-8D> = the ready-made tiles 0x80 to 0x8D,
+which hold the Japanese (docs/re/text.md).
 """
 import argparse
+import re
 import struct
 import sys
 from pathlib import Path
@@ -26,14 +29,20 @@ def rows():
     return [dict(zip(COLUMNS, line.split("\t"), strict=True)) for line in lines[1:]]
 
 
-def decode(raw):
+def decode(raw, place="arm9"):
+    if place == "arm9_tiles":
+        return re.sub("[\x80-\xff]+", lambda m: f"<{ord(m[0][0]):02X}-{ord(m[0][-1]):02X}>", raw[:raw.index(0)].decode("latin-1"))
     text = raw.decode("utf-16-le")
     return text[:text.index("\0")].replace("\r", "\\r").replace("\n", "\\n")
 
 
-def encode(text, size):
-    """UTF-16 with its NUL, the rest of the slot zero-filled."""
-    raw = (text.replace("\\r", "\r").replace("\\n", "\n") + "\0").encode("utf-16-le")
+def encode(text, size, place="arm9"):
+    """The bytes with their NUL, the rest of the slot zero-filled."""
+    if place == "arm9_tiles":
+        run = re.sub("<(..)-(..)>", lambda m: "".join(map(chr, range(int(m[1], 16), int(m[2], 16) + 1))), text)
+        raw = (run + "\0").encode("latin-1")
+    else:
+        raw = (text.replace("\\r", "\r").replace("\\n", "\n") + "\0").encode("utf-16-le")
     if len(raw) > size:
         raise ValueError(f"{text!r}: {len(raw)} bytes, room for {size}")
     return raw.ljust(size, b"\0")
@@ -54,7 +63,7 @@ def write(place, data, texts):
     for r in rows():
         if r["place"] == place and r["id"] in texts:
             at, size = int(r["offset"], 16), int(r["size"])
-            out[at:at + size] = encode(texts[r["id"]], size)
+            out[at:at + size] = encode(texts[r["id"]], size, place)
     if place == "banner":
         struct.pack_into("<H", out, 2, crc16(out[slice(*BANNER_CRC)]))
     return bytes(out)
@@ -64,7 +73,8 @@ def places(image):
     """{place: bytes} of a ROM image."""
     at = struct.unpack_from("<I", image, BANNER)[0]
     start, size = struct.unpack_from("<I", image, 0x20)[0], struct.unpack_from("<I", image, 0x2C)[0]
-    return {"banner": image[at:at + BANNER_CRC[1]], "arm9": bytes(ndsimage.decompress_arm9(image[start:start + size]))}
+    arm9 = bytes(ndsimage.decompress_arm9(image[start:start + size]))
+    return {"banner": image[at:at + BANNER_CRC[1]], "arm9": arm9, "arm9_tiles": arm9}
 
 
 def extract():
@@ -73,7 +83,7 @@ def extract():
     table = rows()
     for r in table:
         at = int(r["offset"], 16)
-        r["jp"] = decode(data[r["place"]][at:at + int(r["size"])])
+        r["jp"] = decode(data[r["place"]][at:at + int(r["size"])], r["place"])
     with open(TABLE, "w", encoding="utf-8", newline="\n") as f:
         f.write("\t".join(COLUMNS) + "\n")
         f.writelines("\t".join(r[c] for c in COLUMNS) + "\n" for r in table)

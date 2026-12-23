@@ -36,26 +36,56 @@ Verified by `tests/test_extract.py`: all 1,606 pictures of the 1,397 rows go thr
 the tiles they show wiped first; maps, sprite attributes and palettes too.
 - `script/pictures.tsv` gives the files of every copy of a row's picture (109 rows have 2 to 10 copies). The PNG holds the
   game's colour numbers; the format is described at the top of `gfx.py`.
-- `gfx.encode()` keeps the map and the tile count. It refuses (`DoesNotFit`) a picture where two places that share a tile
-  now differ, where a tile uses another palette row, or with ink where there is no sprite. New lettering will often need new
-  tiles, palette rows or sprites: that writer is still to do. `write_screen` and `write_cells` already store changed
-  entries of the same count.
+- `gfx.encode()` is the strict way back: same map, same tile count. Redraws go through `tools/insert.py` (next section).
 - 126 of the 323 cell banks have overlapping sprites (up to 5 layers). Lettering is nearly always a sprite of its own.
-- Limits: a map entry has 10 bits for the tile number (1,024 tiles); some files hold more, reached only by sprites or never.
 - 56 of the files have a few tiles with ink that no picture shows: filler and scraps of scenery, no text
   (`script/unshown.tsv`, looked at).
 
+## Redraws: `tools/insert.py` and `tools/letter.py`
+Verified by `tests/test_insert.py` (all 1,387 different pictures redrawn completely, read back as drawn, neighbours in the
+same files unchanged) and in the game by the marker build (148 scenes, 1,309 shots) and the pilot (`gfx/letters/pilot.tsv`).
+- `letter.py` draws the operations in `gfx/letters/*.tsv` (clear, fill, text, new sprite boxes) into every copy of a row;
+  `gfx/en/` takes hand-drawn PNGs. `insert.py` makes the tiles, maps and sprites. Sprites may move, grow and multiply.
+- Every map belongs to one tile file, but 30 tile files serve several maps; all of a file's pictures go in together
+  (`script/users.tsv`).
+- Not supported yet: lettering in format 5 (4x4 block) textures. Colours can only be ones the palette rows already have.
+
+### Room (verified)
+Each layer has its fixed place in video memory, in movies and in all other screens (`tools/debug/bglog.lua`, `memlog.lua`
+over all 148 scenes). The loader copies whole tile files and checks nothing: a file too big runs into the next layer.
+
+| Layer | Tiles of 16 colours (half as many of 256) |
+|---|---|
+| sub screen background 0 | 512 |
+| sub screen backgrounds 1, 2, 3 | 1,024 each |
+| main screen background 2 | 512 |
+| main screen background 3 | 1,024 |
+
+- `script/users.tsv` has the limit per file: that of the smallest layer it is ever shown on, or its own size if larger.
+- Sprites: a bank reaches 2,048 tiles; the tool stops at 1,024 or 64 more than the original. Most seen in use at once on the
+  sub screen: 43 KB of 128 KB.
+- **Main memory:** a stage loads the pictures of all its shots at once. Least free during play: 226 KB (stage 15, extra),
+  about 250 KB in stages 1 and 3; versus play and everything outside play over 890 KB. `insert.py` stops at 150 KB of growth per stage. The marker
+  build, where nearly every tile is unique, grew all files together by 155 KB, so normal redraws stay far below.
+- A free-memory reading of one frame can be wrong by megabytes (taken while the game edits its list): use two frames.
+
+### Marker build and measured boxes
+`tools/marker.py build` fills every picture with blocks that hold its number and the block's place in the picture;
+`tools/debug/boxtour.py` plays it and reads the blocks back from screenshots. Result: `docs/boxes.tsv`, one line per picture
+with the part that is on screen, where, for how long, and the tile limit. Start each redraw from that line.
+1,366 of the 1,387 different pictures are used: 1,354 read by script, 12 (turned, shrunk or tiny) measured by eye
+(`script/boxes_seen.tsv`). 11 of the menu backdrops need a second console or a broken save, so they were loaded in place
+of the options screen's own: their size and place on the layer are right, the rest of that screenshot isn't.
+
 ## Movie scripts (`.omv`)
-Verified for the file names: rendering by these pairs unscrambled every picture that pairing by name had garbled. The rest
-of the format is not decoded. About a dozen pictures still come out in wrong colours (for example
+Verified: `tools/omv.py` reads every byte of 1,519 of the 1,520 files the way the game does (layout at its top; the other
+file, `s02/ct06_1`, is cut short and crashes the game). It gives every layer's pictures, times, visibility and scrolling.
+`nitro.script_pairs`, used for the survey, had found the same pairs by searching for names. About a dozen pictures still come out in wrong colours (for example
 `s01/PLD_01_GK/bg0_s`, `s02/01/bg16`, `s13/IN_01/bg0_sb`, `s15/IN_01_a/bg0_s`, `title/bg2_sa`, `title/bg3_sa`), so a palette can also be chosen in a way not understood yet. No lettering but
 costume crests was seen in them.
 - Names are 24-byte NUL-padded fields with junk after the NUL (often `9bd/`): read up to the NUL only.
-- A keyframe list is `u32 count`, then `{u32 time, char name[24]}` per key. The time unit is a guess: 1/60 s frames.
-- A layer has a list of screens (`.NSCR`), then one byte and a list of tiles (`.NCGR`) for the same times.
-- Before the layers come the palette lists: main screen first, then sub screen. A scene that uses one screen keeps a
-  placeholder from another scene in the other list (`mv/s02/19bd/bg1`, `mv/s01/IN_03/bg_s`).
-- Sprites: three names in a row: cells, tiles, palette.
+- A scene that uses one screen keeps a palette placeholder from another scene in the other screen's list
+  (`mv/s02/19bd/bg1`, `mv/s01/IN_03/bg_s`).
 - Suffix `_m` = main engine, `_s` = sub engine.
 - Lines of a bubble often appear one after another as separate layers, and the text can be a sprite over an empty bubble.
   Redraw all pieces of a scene together.
@@ -66,9 +96,12 @@ tutorial's first shot (貴様か！) turns flat, everything else is as before. S
 reads files from another LZ10 encoder. Blanking `2d/title.NCGR_` in the same build changed nothing on the title.
 
 ## Files the game never loads
-Don't redraw these (guess, except `2d/title`: no script and no ARM9 path names them):
+`used` = `no` in `script/graphics.tsv` (21 rows): don't redraw them. Verified with every file opened in 148 scenes logged
+(hooks at 0x0207B424 and 0x0207B454): none of them is, and no program text names them. Five of the 21 are loaded with a
+movie shot, but their layer or sprite is off or off screen all the time; the row's notes say which.
 - 342 movie graphics files: `work/gfx/survey/unreferenced.txt` after a render.
-- `2d/`: `btn`, `logo`, `title`, `bg/d_g_bg`, `menu/rank_lv_m`, `menu/wireless`.
+- `2d/`: `btn`, `logo`, `title`, `bg/d_g_bg`, `menu/rank_lv_m`, `menu/wireless`, `menu/rank_level` (the game opens
+  `3d/menu/rank_level`), and the three `mv/s03/PLD_01_GK/bg2_sb`-`bg4_sb`, which only a stray `s06/PLB_01_GK.omv` names.
 - `3d/`: `bar_yellow`, `btn`, `icon_roll_arrow`, `pen`, `red_a_s`, `start_s`, and in `menu/`: `dlbtn`, `face`, `face_m`,
   `m_name`, `m_s_0`-`m_s_3`, `message1`, `message2`, `moji`, `msg_board`, `triangle`.
 - Pictures used only by the shots that no list plays (`screens.md`, Movie player). Do these last, if at all.

@@ -1,0 +1,1367 @@
+# group	wrap	line_max	shot	note
+2d/bg/budeverr.screen	px	256	work/qa/boxes/0001.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/cfg_bg1l.screen	px	256	work/qa/boxes/0002.png	shows 0,0 256x192 at 0,0 256x192, room 496, swapped into the options screen
+2d/bg/cfg_bg1r.screen	px	256	work/qa/boxes/0003.png	shows 0,0 256x192 at 0,0 256x192, room 496
+2d/bg/cfg_bg2.screen	px	256	work/qa/boxes/0004.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/comerr_bg.screen	px	256	work/qa/boxes/0005.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/danketsu_bg.screen	px	256	work/qa/boxes/0006.png	shows 0,0 256x192 at 0,192 256x192, room 256
+2d/bg/datadl_bg0.screen	px	256	work/qa/boxes/0007.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/datadl_bg1.screen	px	256	work/qa/boxes/0008.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/datadl_bg2.screen	px	256	work/qa/boxes/0009.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/datadl_bg3.screen	px	256	work/qa/boxes/0010.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/dl_bg1.screen	px	256	work/qa/boxes/0011.png	shows 0,0 256x192 at 0,0 256x192, room 512
+2d/bg/format0.screen	px	256	work/qa/boxes/0012.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/format1.screen	px	256	work/qa/boxes/0013.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/format2.screen	px	256	work/qa/boxes/0014.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/gassen_bg.screen	px	256	work/qa/boxes/0015.png	shows 0,0 256x192 at 0,192 256x192, room 256
+2d/bg/guide.screen	px	160	work/qa/boxes/eye/guide.png	by eye: one line at 48,88 160x16 on the upper screen; swapped into the options screen, so in one flat colour, room 512
+2d/bg/l_s_bg_01.screen	px	256	work/qa/boxes/0017.png	shows 0,0 256x192 at 0,0 256x192, room 512
+2d/bg/l_s_bg_02.screen	px	256	work/qa/boxes/0018.png	shows 0,0 256x192 at 0,192 256x192, room 544
+2d/bg/loading.screen	px	256	work/qa/boxes/0019.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/m_c_wait.screen	px	256	work/qa/boxes/0020.png	shows 0,0 256x192 at 0,192 256x192, room 256
+2d/bg/m_l_bg_01.screen	px	192	work/qa/boxes/0021.png	shows 0,0 192x192 at 0,0 192x192, room 512
+2d/bg/m_l_bg_01b.screen	px	192	work/qa/boxes/0022.png	shows 0,0 192x192 at 0,0 192x192, room 512
+2d/bg/m_l_bg_02.screen	px	144	work/qa/boxes/0023.png	shows 0,0 144x192 at 0,192 144x192, room 496
+2d/bg/m_s_2.screen	px	112	work/qa/boxes/0024.png	shows 112,0 112x192 at 132,0 112x192, room 272
+2d/bg/m_stgsel_bc.screen	px	256	work/qa/boxes/0025.png	shows 0,0 256x192 at 0,0 256x192, room 768, swapped into the options screen
+2d/bg/multi_bg_01.screen	px	256	work/qa/boxes/0026.png	shows 0,0 256x192 at 0,0 256x192, room 720
+2d/bg/multi_bg_02.screen	px	256	work/qa/boxes/0027.png	shows 0,0 256x192 at 0,192 256x192, room 576
+2d/bg/multi_bg_t.screen	px	256	work/qa/boxes/0028.png	shows 0,0 256x192 at 0,192 256x192, room 544
+2d/bg/no_bg.screen	px	256	work/qa/boxes/0029.png	shows 0,0 256x192 at 0,192 256x192, room 624
+2d/bg/opt_bg1.screen	px	256	work/qa/boxes/0030.png	shows 0,0 256x192 at 0,0 256x192, room 512
+2d/bg/rank_bg1.screen	px	256	work/qa/boxes/0031.png	shows 0,0 256x192 at 0,0 256x192, room 512
+2d/bg/rank_bg2.screen	px	256	work/qa/boxes/0032.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/rank_bg2_max.screen	px	256	work/qa/boxes/0033.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/record_bg1_a.screen	px	256	work/qa/boxes/0034.png	shows 0,0 256x80 at 0,0 256x80, room 512
+2d/bg/record_bg1_b.screen	px	256	work/qa/boxes/0035.png	shows 0,80 256x112 at 0,80 256x112, room 512
+2d/bg/record_bg2.screen	px	256	work/qa/boxes/0036.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/scan.screen	px	256	work/qa/boxes/0037.png	shows 0,0 256x192 at 0,192 256x192, room 576
+2d/bg/sleep/bg0_s_a.screen	px	48	work/qa/boxes/0038.png	shows 0,0 48x96 at 51,60 48x96, room 512
+2d/bg/sleep/bg0_s_b.screen	px	32	work/qa/boxes/0039.png	shows 0,0 32x104 at 58,54 32x104, room 512
+2d/bg/sleep/bg0_s_c.screen	px	48	work/qa/boxes/0040.png	shows 0,0 48x88 at 48,60 48x88, room 512
+2d/bg/stgsel_bg.screen	px	256	work/qa/boxes/0041.png	shows 0,0 256x192 at 0,0 256x192, room 512
+2d/bg/stgsel_bg_bc.screen	px	256	work/qa/boxes/0042.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/stgsel_bg_bp.screen	px	192	work/qa/boxes/0043.png	shows 0,0 192x192 at 0,0 192x192, room 512
+2d/bg/stgsel_bg_cc.screen	px	256	work/qa/boxes/0044.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
+2d/bg/stgsel_bg_cp.screen	px	192	work/qa/boxes/0045.png	shows 0,0 192x192 at 0,0 192x192, room 512
+2d/bg/titleDL_02.screen	px	256	work/qa/boxes/0046.png	shows 0,0 256x192 at 0,0 256x192, room 544, swapped into the options screen
+2d/btl/m_attack.cells	px	56	work/qa/boxes/0047.png	at 108,152 56x32, room 1024
+2d/hk/num.cells	px	221	work/qa/boxes/0049.png	at 3,104 221x84, room 1024
+2d/hk/rank.cells	px	187	work/qa/boxes/0050.png	at 37,8 187x88, room 1024
+2d/if/glow.cells	px	66	work/qa/boxes/eye/glow.png	by eye: hit mark that flies to the upper screen: 激300 at 94,122 66x60; any place, grows while it appears, room 1024
+2d/if/score_num.cells	px	95	work/qa/boxes/0052.png	at 71,0 95x16, room 1024
+2d/menu/cfg_btn.cells	px	91	work/qa/boxes/0053.png	at 139,220 91x107, room 1024
+2d/menu/clear.cells	px	240	work/qa/boxes/0054.png	at 6,15 240x170, room 1024
+2d/menu/dl_g.cells	px	48	work/qa/boxes/0055.png	at 104,264 48x16, room 1024
+2d/menu/kettei.cells	px	161	work/qa/boxes/0056.png	at 38,207 161x105, room 1024
+2d/menu/level_select.cells	px	184	work/qa/boxes/0057.png	at 39,213 184x147, room 1024
+2d/menu/m_newgame.cells	px	195	work/qa/boxes/0058.png	at 32,291 195x48, room 1024
+2d/menu/m_tag_battle.cells	px	160	work/qa/boxes/0059.png	at 44,208 160x125, room 1024
+2d/menu/m_title.cells	px	32	work/qa/boxes/0060.png	at 45,60 32x122, room 1024
+2d/menu/menu_s.cells	px	240	work/qa/boxes/0061.png	at 6,207 240x170, room 1024
+2d/menu/rank_name.cells	px	229	work/qa/boxes/0064.png	at 10,57 229x121, room 1024
+2d/menu/record_btn.cells	px	160	work/qa/boxes/0065.png	at 48,222 160x147, room 1024
+2d/menu/record_icon.cells	px	157	work/qa/boxes/0066.png	at 44,102 157x89, room 1024
+2d/mv/block/b01_1/bg0_m.screen	px	256	work/qa/boxes/0068.png	shows 0,8 256x184 at 0,200 256x184, 303 frames, room 1024
+2d/mv/block/b01_1/bg0_s.screen	px	256	work/qa/boxes/0069.png	shows 0,0 256x184 at 0,0 256x184, 303 frames, room 1024
+2d/mv/block/b02_1/bg0_m.screen	px	256	work/qa/boxes/0070.png	shows 0,0 256x192 at 0,192 256x192, 450 frames, room 1024
+2d/mv/block/b03_1/bg0_m.screen	px	256	work/qa/boxes/0072.png	shows 0,0 256x192 at 0,192 256x192, 450 frames, room 1024
+2d/mv/block/b07_1/bg0_m.screen	px	256	work/qa/boxes/0074.png	shows 0,0 256x192 at 0,192 256x192, 408 frames, room 1024
+2d/mv/cm/cm2_s/cm2_s.screen	px	256	work/qa/boxes/0075.png	shows 0,0 256x56 at 0,10 256x56, 183 frames, room 512
+2d/mv/cm/ct01_1/bg3_s.screen	px	96	work/qa/boxes/0084.png	shows 0,0 96x192 at 0,0 96x192, 168 frames, room 1024
+2d/mv/cm/ct01_1/bg4_s.screen	px	96	work/qa/boxes/0085.png	shows 0,0 96x192 at 159,0 96x192, 168 frames, room 512
+2d/mv/cm/ct01_1/bg5_s.screen	px	128	work/qa/boxes/0086.png	shows 0,0 128x192 at 59,0 128x192, 168 frames, room 1024
+2d/mv/cm/ct01_1/bg6_s.screen	px	112	work/qa/boxes/0087.png	shows 16,0 112x192 at 75,0 112x192, 168 frames, room 1024
+2d/mv/cm/ct01_1/bg7_s.screen	px	128	work/qa/boxes/0088.png	shows 0,0 128x192 at 60,0 128x192, 168 frames, room 1024
+2d/mv/cm/ct01_1/obj_s.cells	px	224	work/qa/boxes/0089.png	at 23,81 224x64, 168 frames, room 1024
+2d/mv/cm/ct04_1/obj_s.cells	px	128	work/qa/boxes/0095.png	at 116,15 128x64, 210 frames, room 1024
+2d/mv/cm/ct07_1_a/bg2_s.screen	px	96	work/qa/boxes/0096.png	shows 0,0 96x192 at 0,0 96x192, 198 frames, room 512
+2d/mv/cm/ct07_1_a/bg3_s.screen	px	128	work/qa/boxes/0097.png	shows 16,0 128x192 at 73,0 128x192, 198 frames, room 1024
+2d/mv/cm/ct07_1_a/bg4_s.screen	px	96	work/qa/boxes/0098.png	shows 0,0 96x192 at 159,0 96x192, 198 frames, room 512
+2d/mv/cm/ct07_1_a/bg5_s.screen	px	128	work/qa/boxes/0099.png	shows 16,0 128x192 at 73,0 128x192, 198 frames, room 1024
+2d/mv/cm/ct07_1_a/bg6_s.screen	px	128	work/qa/boxes/0100.png	shows 16,0 128x192 at 73,0 128x192, 198 frames, room 1024
+2d/mv/cm/ct07_1_a/bg7_s.screen	px	96	work/qa/boxes/0101.png	shows 0,0 96x192 at 0,0 96x192, 198 frames, room 512
+2d/mv/cm/ct07_1_a/bg8_s.screen	px	128	work/qa/boxes/0102.png	shows 16,0 128x192 at 73,0 128x192, 198 frames, room 1024
+2d/mv/cm/ct07_1_a/bg9_s.screen	px	96	work/qa/boxes/0103.png	shows 0,0 96x192 at 160,0 96x192, 198 frames, room 512
+2d/mv/cm/ct07_1_a/obj_s.cells	px	176	work/qa/boxes/0104.png	at 37,58 176x80, 174 frames, room 1024
+2d/mv/end/endroll/bg00_s.screen	px	256	work/qa/boxes/0105.png	shows 0,0 256x192 at 0,0 256x192, 450 frames, room 1024
+2d/mv/end/endroll/bg01_s.screen	px	256	work/qa/boxes/0107.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg02_s.screen	px	256	work/qa/boxes/0108.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg03_s.screen	px	256	work/qa/boxes/0109.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg04_s.screen	px	256	work/qa/boxes/0110.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg05_s.screen	px	256	work/qa/boxes/0111.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg06_s.screen	px	256	work/qa/boxes/0112.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg07_s.screen	px	256	work/qa/boxes/0113.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg08_s.screen	px	256	work/qa/boxes/0114.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg09_s.screen	px	256	work/qa/boxes/0115.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg10_s.screen	px	256	work/qa/boxes/0116.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg11_s.screen	px	256	work/qa/boxes/0117.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg12_s.screen	px	256	work/qa/boxes/0118.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg13_s.screen	px	256	work/qa/boxes/0119.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg14_s.screen	px	256	work/qa/boxes/0120.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/endroll/bg15_s.screen	px	256	work/qa/boxes/0121.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 1024
+2d/mv/end/endroll/bg16_s.screen	px	256	work/qa/boxes/0122.png	shows 0,16 256x192 at 0,0 256x192, 843 frames, room 512
+2d/mv/end/fin/obj_m.cells	px	48	work/qa/boxes/0123.png	at 196,321 48x56, 639 frames, room 1024
+2d/mv/end/next/obj_s.cells	px	48	work/qa/boxes/0124.png	at 195,354 48x24, 891 frames, room 1024
+2d/mv/m01/IN_01/bg2_s.screen	px	240	work/qa/boxes/0125.png	shows 0,0 240x56 at 12,72 240x56, 300 frames, room 1024
+2d/mv/m01/IN_02_a/bg2_s.screen	px	224	work/qa/boxes/0126.png	shows 0,0 224x112 at 9,53 224x112, 690 frames, room 1024
+2d/mv/m01/IN_02_b/bg1_s.screen	px	224	work/qa/boxes/0127.png	shows 0,0 224x112 at 8,53 224x112, 690 frames, room 1024
+2d/mv/m01/IN_03_a/bg3_s.screen	px	144	work/qa/boxes/0128.png	shows 0,0 144x136 at 45,25 144x136, 183 frames, room 512
+2d/mv/m01/IN_03_b/bg3_s.screen	px	144	work/qa/boxes/0129.png	shows 0,0 144x136 at 67,25 144x136, 183 frames, room 512
+2d/mv/m01/IN_04_a/bg3_s.screen	px	240	work/qa/boxes/0130.png	shows 0,0 240x80 at 2,103 240x80, 393 frames, room 512
+2d/mv/m01/IN_05_a/bg1_s.screen	px	256	work/qa/boxes/0131.png	shows 0,0 256x96 at 0,84 256x96, 180 frames, room 1024
+2d/mv/m01/KNA_01/bg2_s.screen	px	80	work/qa/boxes/0132.png	shows 0,0 80x112 at 157,11 80x112, 174 frames, room 1024
+2d/mv/m01/KNA_02/obj_s.cells	px	32	work/qa/boxes/0134.png	at 21,31 32x136, 180 frames, room 1024
+2d/mv/m01/KNA_03/bg3_s.screen	px	96	work/qa/boxes/0135.png	shows 0,8 96x144 at 155,20 96x144, 180 frames, room 1024
+2d/mv/m01/KNA_06_BDa/obj_s.cells	px	189	work/qa/boxes/0136.png	at 64,70 189x110, 240 frames, room 1024
+2d/mv/m01/KNA_06_GDa/obj_s.cells	px	240	work/qa/boxes/0137.png	at 15,86 240x64, 204 frames, room 1024
+2d/mv/m01/KNB_02/obj_s.cells	px	16	work/qa/boxes/0138.png	at 209,27 16x136, 180 frames, room 1024
+2d/mv/m01/KNB_03/obj_s.cells	px	123	work/qa/boxes/0139.png	at 128,25 123x136, 180 frames, room 1024
+2d/mv/m01/KNB_05/obj_s.cells	px	32	work/qa/boxes/0140.png	at 22,26 32x96, 255 frames, room 1024
+2d/mv/m01/KNB_06_GDa/obj_s.cells	px	116	work/qa/boxes/0141.png	at 5,30 116x133, 240 frames, room 1024
+2d/mv/m01/KNC_04/bg1_s.screen	px	240	work/qa/boxes/0142.png	shows 0,0 240x112 at 10,47 240x112, 210 frames, room 1024
+2d/mv/m01/PLA_01_GKa/bg3_s.screen	px	224	work/qa/boxes/0143.png	shows 0,0 224x88 at 10,0 224x88, 210 frames, room 512
+2d/mv/m01/PLA_01_KT/bg0_m.screen	px	256	work/qa/boxes/0145.png	shows 0,0 256x192 at 0,192 256x192, 270 frames, room 1024
+2d/mv/m01/PLA_01_NLa/bg3_s.screen	px	64	work/qa/boxes/0146.png	shows 0,0 64x128 at 100,2 64x128, 252 frames, room 512
+2d/mv/m02/ED_01/bg0_s.screen	px	240	work/qa/boxes/0147.png	shows 0,8 240x144 at 0,24 240x144, 360 frames, room 1024
+2d/mv/m02/ED_02/bg1_s.screen	px	160	work/qa/boxes/0148.png	shows 0,0 160x128 at 46,31 160x128, 180 frames, room 1024
+2d/mv/m02/ED_04_1/bg2_s.screen	px	48	work/qa/boxes/0149.png	shows 0,0 48x128 at 193,26 48x128, 156 frames, room 512
+2d/mv/m02/ED_04_2/bg0_s.screen	px	48	work/qa/boxes/0150.png	shows 0,0 48x120 at 193,27 48x120, 156 frames, room 512
+2d/mv/m02/IN_01/bg0_s.screen	px	240	work/qa/boxes/0151.png	shows 0,0 240x32 at 7,74 240x32, 240 frames, room 1024
+2d/mv/m02/IN_01/bg1_s.screen	px	160	work/qa/boxes/0152.png	shows 256,0 160x24 at 93,100 160x24, 240 frames, room 1024
+2d/mv/m02/IN_02/bg3_s.screen	px	96	work/qa/boxes/0153.png	shows 0,0 96x144 at 155,24 96x144, 270 frames, room 1024
+2d/mv/m02/IN_02/bg4_s.screen	px	80	work/qa/boxes/0154.png	shows 0,0 80x120 at 2,24 80x120, 162 frames, room 1024
+2d/mv/m02/IN_02/bg5_s.screen	px	96	work/qa/boxes/0155.png	shows 0,8 96x120 at 151,26 96x120, 240 frames, room 1024
+2d/mv/m02/IN_04/bg3_s.screen	px	96	work/qa/boxes/0156.png	shows 0,0 96x128 at 150,24 96x128, 150 frames, room 1024
+2d/mv/m02/IN_04/bg4_s.screen	px	96	work/qa/boxes/0157.png	shows 0,8 96x120 at 3,30 96x120, 150 frames, room 1024
+2d/mv/m02/IN_05/bg1_s.screen	px	96	work/qa/boxes/0158.png	shows 16,0 96x128 at 45,33 96x128, 150 frames, room 1024
+2d/mv/m02/IN_05/bg3_s.screen	px	96	work/qa/boxes/0159.png	shows 0,0 96x112 at 8,24 96x112, 150 frames, room 1024
+2d/mv/m02/IN_05/bg4_s.screen	px	112	work/qa/boxes/0160.png	shows 0,0 112x136 at 139,24 112x136, 150 frames, room 1024
+2d/mv/m02/IN_06/bg3_s.screen	px	80	work/qa/boxes/0161.png	shows 16,0 80x136 at 164,24 80x136, 150 frames, room 1024
+2d/mv/m02/IN_09/bg2_s.screen	px	80	work/qa/boxes/0162.png	shows 16,0 80x128 at 164,24 80x128, 150 frames, room 1024
+2d/mv/m02/IN_09/bg3_s.screen	px	96	work/qa/boxes/0163.png	shows 0,8 96x40 at 3,81 96x40, 150 frames, room 1024
+2d/mv/m02/KNA_01/bg5_s.screen	px	128	work/qa/boxes/0164.png	shows 0,0 128x144 at 119,24 128x144, 180 frames, room 512
+2d/mv/m02/KNA_01/bg6_s.screen	px	128	work/qa/boxes/0165.png	shows 0,0 128x144 at 120,24 128x144, 180 frames, room 512
+2d/mv/m02/KNA_01/bg7_s.screen	px	112	work/qa/boxes/0166.png	shows 0,0 112x144 at 128,24 112x144, 180 frames, room 512
+2d/mv/m02/KNA_02/bg2_s.screen	px	163	work/qa/boxes/0167.png	shows -83,0 163x44 at 43,6 163x44, 150 frames, room 512
+2d/mv/m02/KNA_03/bg2_s.screen	px	128	work/qa/boxes/0169.png	shows 0,0 128x136 at 127,24 128x136, 141 frames, room 1024
+2d/mv/m02/KNA_04/obj_s.cells	px	48	work/qa/boxes/0170.png	at 33,62 48x64, 150 frames, room 1024
+2d/mv/m02/KNA_05_BDa/bg1_s.screen	px	240	work/qa/boxes/0171.png	shows 0,8 240x112 at 0,50 240x112, 111 frames, room 1024
+2d/mv/m02/KNA_05_BDa/bg2_s.screen	px	208	work/qa/boxes/0172.png	shows 0,0 208x104 at 21,8 208x104, 111 frames, room 1024
+2d/mv/m02/KNA_05_GDa/bg2_s.screen	px	128	work/qa/boxes/0173.png	shows 0,0 128x88 at 125,10 128x88, 111 frames, room 1024
+2d/mv/m02/KNB_01/bg3_s.screen	px	128	work/qa/boxes/0174.png	shows 0,0 128x144 at 127,24 128x144, 180 frames, room 512
+2d/mv/m02/KNB_03/bg2_s.screen	px	80	work/qa/boxes/0175.png	shows 0,16 80x128 at 167,27 80x128, 195 frames, room 1024
+2d/mv/m02/KNB_05_GDa/bg1_s.screen	px	224	work/qa/boxes/0176.png	shows 16,8 224x136 at 16,28 224x136, 168 frames, room 1024
+2d/mv/m02/KNB_05_GDa/bg2_s.screen	px	224	work/qa/boxes/0177.png	shows 0,0 224x96 at 11,44 224x96, 168 frames, room 1024
+2d/mv/m02/KNC_02_1/bg8_s.screen	px	144	work/qa/boxes/0179.png	shows 0,0 144x72 at 2,9 144x72, 150 frames, room 512
+2d/mv/m02/KNC_02_1/obj_s.cells	px	96	work/qa/boxes/0180.png	at 152,24 96x123, 150 frames, room 1024
+2d/mv/m02/KNC_03/bg1_s.screen	px	160	work/qa/boxes/0181.png	shows 80,0 160x136 at 93,25 160x136, 3 frames, room 1024
+2d/mv/m02/KNC_03/bg4_s.screen	px	112	work/qa/boxes/0182.png	shows 0,16 112x152 at 0,16 112x152, 93 frames, room 1024
+2d/mv/m02/KNC_05_GDa/bg1_s.screen	px	96	work/qa/boxes/0183.png	shows 80,8 96x136 at 152,28 96x136, 3 frames, room 1024
+2d/mv/m02/KNC_05_GDa/obj_s.cells	px	169	work/qa/boxes/0184.png	at 0,12 169x156, 111 frames, room 1024
+2d/mv/m02/KND_01/bg5_s.screen	px	128	work/qa/boxes/0185.png	shows 0,0 128x144 at 127,24 128x144, 180 frames, room 512
+2d/mv/m02/KND_03/obj_s.cells	px	32	work/qa/boxes/0186.png	at 23,30 32x80, 3 frames, room 1024
+2d/mv/m02/KND_04/bg1_s.screen	px	144	work/qa/boxes/0187.png	shows 0,16 144x128 at 52,39 144x128, 150 frames, room 1024
+2d/mv/m02/KND_05_GDa/bg2_s.screen	px	240	work/qa/boxes/0188.png	shows 0,0 240x80 at 12,13 240x80, 180 frames, room 1024
+2d/mv/m02/KND_05_GDb/bg1_s.screen	px	240	work/qa/boxes/0189.png	shows 0,24 240x120 at 0,48 240x120, 180 frames, room 1024
+2d/mv/m02/KND_05_GDb/bg2_s.screen	px	240	work/qa/boxes/0190.png	shows 0,0 240x80 at 12,13 240x80, 180 frames, room 1024
+2d/mv/m02/PLA_01_GKa/bg1_s.screen	px	16	work/qa/boxes/0191.png	at 166,119 16x8, 24 frames, room 1024
+2d/mv/m02/PLA_01_GKa/bg2_s.screen	px	10	work/qa/boxes/eye/m02_PLA_01_GKa.png	by eye: emblem on the robot's chest at 196,80 10x14, no letter readable; can stay, 33 frames, room 1024
+2d/mv/m02/PLA_01_GKa/bg3_s.screen	px	32	work/qa/boxes/0193.png	shows 64,104 32x16 at 178,124 32x16, 24 frames, room 1024
+2d/mv/m02/PLA_01_GKa/obj_s.cells	px	232	work/qa/boxes/0194.png	at 0,15 232x173, 180 frames, room 1024
+2d/mv/m02/PLA_01_GKb/bg1_s.screen	px	16	work/qa/boxes/0195.png	at 142,132 16x8, 30 frames, room 1024
+2d/mv/m02/PLA_01_GKb/bg2_s.screen	px	16	work/qa/boxes/0196.png	at 146,144 16x8, 33 frames, room 1024
+2d/mv/m02/PLA_01_GKb/bg3_s.screen	px	16	work/qa/boxes/0197.png	shows 64,112 16x8 at 182,134 16x8, 27 frames, room 1024
+2d/mv/m02/PLA_01_KT/bg3_s.screen	px	16	work/qa/boxes/0198.png	at 178,117 16x8, 81 frames, room 1024
+2d/mv/m02/PLA_01_KT/bg4_s.screen	px	32	work/qa/boxes/0199.png	at 167,120 32x40, 33 frames, room 1024
+2d/mv/m03/ED_01/bg0_s.screen	px	240	work/qa/boxes/0200.png	shows 0,0 240x144 at 0,24 240x144, 240 frames, room 1024
+2d/mv/m03/ED_02/bg3_s.screen	px	80	work/qa/boxes/0201.png	shows 0,0 80x104 at 89,24 80x104, 132 frames, room 512
+2d/mv/m03/ED_03/obj_s.cells	px	64	work/qa/boxes/0202.png	at 0,24 64x104, 102 frames, room 1024
+2d/mv/m03/ED_04/bg0_s.screen	px	112	work/qa/boxes/0203.png	shows 0,8 112x56 at 89,26 112x56, 129 frames, room 1024
+2d/mv/m03/ED_04/bg1_s.screen	px	64	work/qa/boxes/0204.png	shows 0,8 64x96 at 27,67 64x96, 105 frames, room 1024
+2d/mv/m03/ED_04/bg2_s.screen	px	96	work/qa/boxes/0205.png	shows 0,0 96x48 at 123,113 96x48, 78 frames, room 512
+2d/mv/m03/ED_05_a/bg1_s.screen	px	240	work/qa/boxes/0206.png	shows 0,16 240x128 at 2,40 240x128, 240 frames, room 1024
+2d/mv/m03/ED_06_c/obj_s.cells	px	109	work/qa/boxes/0207.png	at 99,84 109x60, 342 frames, room 1024
+2d/mv/m03/ED_06_d/bg0_s.screen	px	240	work/qa/boxes/0208.png	shows 0,0 240x144 at 0,24 240x144, 342 frames, room 1024
+2d/mv/m03/IN_01/bg1_s.screen	px	240	work/qa/boxes/0209.png	shows 0,0 240x56 at 9,72 240x56, 360 frames, room 1024
+2d/mv/m03/IN_01/obj_s.cells	px	78	work/qa/boxes/0210.png	at 152,14 78x50, 117 frames, room 1024
+2d/mv/m03/IN_04/bg2_s.screen	px	48	work/qa/boxes/0211.png	shows 0,0 48x88 at 19,31 48x88, 192 frames, room 1024
+2d/mv/m03/IN_04/bg3_s.screen	px	48	work/qa/boxes/0212.png	shows 0,0 48x104 at 29,27 48x104, 252 frames, room 1024
+2d/mv/m03/IN_05/bg1_s.screen	px	80	work/qa/boxes/0213.png	shows 0,0 80x104 at 89,24 80x104, 207 frames, room 512
+2d/mv/m03/IN_07/bg1_s.screen	px	240	work/qa/boxes/0214.png	shows 0,0 240x80 at 8,96 240x80, 300 frames, room 1024
+2d/mv/m03/IN_07/obj_s.cells	px	210	work/qa/boxes/0215.png	at 8,27 210x43, 300 frames, room 1024
+2d/mv/m03/KNA_01/bg2_s.screen	px	32	work/qa/boxes/0216.png	shows 0,8 32x64 at 189,36 32x64, 150 frames, room 512
+2d/mv/m03/KNA_02/bg2_s.screen	px	144	work/qa/boxes/0217.png	shows 0,0 144x64 at 61,24 144x64, 117 frames, room 512
+2d/mv/m03/KNA_03/obj_s.cells	px	112	work/qa/boxes/0218.png	at 67,24 112x56, 111 frames, room 1024
+2d/mv/m03/KNA_04/bg2_s.screen	px	64	work/qa/boxes/0219.png	shows 0,0 64x112 at 7,41 64x112, 90 frames, room 1024
+2d/mv/m03/KNA_05/bg2_s.screen	px	32	work/qa/boxes/0220.png	shows 0,8 32x104 at 212,51 32x104, 90 frames, room 1024
+2d/mv/m03/KNA_06/bg1_s.screen	px	240	work/qa/boxes/0221.png	shows 0,0 240x144 at 0,24 240x144, 240 frames, room 1024
+2d/mv/m03/KNA_08_BD/bg1_s.screen	px	240	work/qa/boxes/0222.png	shows 0,0 240x64 at 10,39 240x64, 360 frames, room 1024
+2d/mv/m03/KNA_08_GDa/bg2_s.screen	px	80	work/qa/boxes/0223.png	shows 0,0 80x96 at 172,24 80x96, 213 frames, room 1024
+2d/mv/m03/KNA_08_GDb/bg2_s.screen	px	80	work/qa/boxes/0224.png	shows 0,0 80x96 at 172,24 80x96, 213 frames, room 1024
+2d/mv/m03/KNC_01/bg1_s.screen	px	64	work/qa/boxes/0225.png	shows 0,0 64x24 at 115,24 64x24, 126 frames, room 1024
+2d/mv/m03/KNC_02/bg1_s.screen	px	144	work/qa/boxes/0226.png	shows 0,0 144x32 at 27,24 144x32, 126 frames, room 1024
+2d/mv/m03/KNC_04_BDa/bg1_s.screen	px	176	work/qa/boxes/0227.png	shows 0,0 176x40 at 34,28 176x40, 360 frames, room 1024
+2d/mv/m03/PLA_01_GKa/bg5_s.screen	px	240	work/qa/boxes/0228.png	shows 0,0 240x88 at 1,96 240x88, 252 frames, room 1024
+2d/mv/m03/PLA_01_GKa/bg7_s.screen	px	184	work/qa/boxes/0230.png	shows 0,0 184x73 at 40,30 184x73, 45 frames, room 512
+2d/mv/m03/PLC_01_GKa/obj_s.cells	px	189	work/qa/boxes/0231.png	at 41,17 189x158, 360 frames, room 1024
+2d/mv/m04/ED_02_a/bg2_s.screen	px	96	work/qa/boxes/0232.png	shows 0,0 96x144 at 0,24 96x144, 195 frames, room 1024
+2d/mv/m04/ED_02_b/bg2_s.screen	px	96	work/qa/boxes/0233.png	shows 0,0 96x144 at 0,24 96x144, 180 frames, room 1024
+2d/mv/m04/ED_03/bg0_s.screen	px	240	work/qa/boxes/0234.png	shows 0,0 240x144 at 3,24 240x144, 150 frames, room 1024
+2d/mv/m04/ED_04/bg1_s.screen	px	96	work/qa/boxes/0235.png	shows 0,0 96x128 at 0,24 96x128, 126 frames, room 512
+2d/mv/m04/ED_07/bg1_s.screen	px	64	work/qa/boxes/0236.png	shows 0,0 64x144 at 12,21 64x144, 156 frames, room 512
+2d/mv/m04/ED_10_a/bg2_s.screen	px	96	work/qa/boxes/0237.png	shows 0,0 96x144 at 0,24 96x144, 207 frames, room 1024
+2d/mv/m04/ED_10_b/bg2_s.screen	px	96	work/qa/boxes/0238.png	shows 0,0 96x144 at 0,24 96x144, 207 frames, room 1024
+2d/mv/m04/IN_01/bg1_s.screen	px	144	work/qa/boxes/0239.png	shows 0,0 144x32 at 53,35 144x32, 558 frames, room 1024
+2d/mv/m04/IN_01/bg2_s.screen	px	240	work/qa/boxes/0240.png	shows 0,0 240x32 at 4,64 240x32, 546 frames, room 1024
+2d/mv/m04/IN_02_a/bg0_m.screen	px	256	work/qa/boxes/0241.png	shows 0,0 256x192 at 0,192 256x192, 285 frames, room 1024
+2d/mv/m04/IN_02_a/bg2_s.screen	px	144	work/qa/boxes/0242.png	shows 0,0 144x24 at 52,137 144x24, 258 frames, room 1024
+2d/mv/m04/IN_02_b/bg0_m.screen	px	256	work/qa/boxes/0243.png	shows 0,0 256x192 at 0,192 256x192, 390 frames, room 1024
+2d/mv/m04/IN_02_b/bg2_s.screen	px	112	work/qa/boxes/0244.png	shows 0,0 112x24 at 69,140 112x24, 366 frames, room 1024
+2d/mv/m04/IN_03/bg2_s.screen	px	96	work/qa/boxes/0245.png	shows 0,0 96x144 at 0,24 96x144, 240 frames, room 1024
+2d/mv/m04/IN_04/bg1_s.screen	px	128	work/qa/boxes/0246.png	shows 0,0 128x72 at 8,24 128x72, 183 frames, room 512
+2d/mv/m04/KNA_01/bg2_s.screen	px	96	work/qa/boxes/0247.png	shows 0,0 96x144 at 0,24 96x144, 180 frames, room 1024
+2d/mv/m04/KNA_02/bg2_s.screen	px	64	work/qa/boxes/0248.png	shows 16,8 64x128 at 178,26 64x128, 177 frames, room 1024
+2d/mv/m04/KNA_03/bg3_s.screen	px	96	work/qa/boxes/0249.png	shows 0,0 96x96 at 157,24 96x96, 159 frames, room 512
+2d/mv/m04/KNA_04/bg2_s.screen	px	64	work/qa/boxes/0250.png	shows 0,8 64x80 at 161,30 64x80, 180 frames, room 1024
+2d/mv/m04/KNA_04/obj_s.cells	px	96	work/qa/boxes/0251.png	at 7,43 96x144, 180 frames, room 1024
+2d/mv/m04/KNA_05_BDa/obj_s.cells	px	48	work/qa/boxes/0252.png	at 196,78 48x48, 216 frames, room 1024
+2d/mv/m04/KNA_05_GDa/obj_s.cells	px	172	work/qa/boxes/0253.png	at 60,55 172x98, 216 frames, room 1024
+2d/mv/m04/KNA_06_BDa/bg2_s.screen	px	80	work/qa/boxes/0255.png	shows 0,0 80x120 at 163,24 80x120, 216 frames, room 1024
+2d/mv/m04/KNA_06_BDa/obj_s.cells	px	256	work/qa/boxes/0256.png	at 0,35 256x157, 480 frames, room 1024
+2d/mv/m04/KNA_06_GDa/bg1_s.screen	px	80	work/qa/boxes/0257.png	shows 0,0 80x120 at 171,24 80x120, 216 frames, room 1024
+2d/mv/m04/KNB_01/bg0_s.screen	px	240	work/qa/boxes/0258.png	shows 16,0 240x144 at 15,24 240x144, 180 frames, room 1024
+2d/mv/m04/KNB_02/bg2_s.screen	px	96	work/qa/boxes/0259.png	shows 0,0 96x144 at 0,24 96x144, 180 frames, room 1024
+2d/mv/m04/KNB_03/bg1_s.screen	px	224	work/qa/boxes/0260.png	shows 0,0 224x136 at 10,29 224x136, 162 frames, room 1024
+2d/mv/m04/KNB_04/obj_s.cells	px	96	work/qa/boxes/0261.png	at 160,24 96x120, 240 frames, room 1024
+2d/mv/m04/KNB_05_BDa/obj_s.cells	px	88	work/qa/boxes/0262.png	at 158,29 88x128, 216 frames, room 1024
+2d/mv/m04/KNB_05_GDa/obj_s.cells	px	123	work/qa/boxes/0263.png	at 62,33 123x119, 216 frames, room 1024
+2d/mv/m04/KNB_06_GDa/bg2_s.screen	px	80	work/qa/boxes/0264.png	shows 0,0 80x112 at 173,24 80x112, 336 frames, room 1024
+2d/mv/m04/KNB_06_GDa/bg3_s.screen	px	32	work/qa/boxes/0265.png	shows 0,0 32x80 at 28,39 32x80, 36 frames, room 512
+2d/mv/m04/KNB_06_GDb/bg2_s.screen	px	96	work/qa/boxes/0266.png	shows 0,0 96x120 at 0,24 96x120, 336 frames, room 1024
+2d/mv/m04/KNC_04_BDa/obj_s.cells	px	152	work/qa/boxes/0267.png	at 10,40 152x101, 285 frames, room 1024
+2d/mv/m04/KNC_04_GDa/obj_s.cells	px	117	work/qa/boxes/0268.png	at 0,30 117x123, 285 frames, room 1024
+2d/mv/m04/PLA_01_GKa/bg4_s.screen	px	96	work/qa/boxes/0269.png	shows 0,0 96x64 at 75,121 96x64, 21 frames, room 512
+2d/mv/m04/PLA_01_GKb/bg4_s.screen	px	144	work/qa/boxes/0271.png	shows 0,0 144x64 at 75,5 144x64, 21 frames, room 512
+2d/mv/m04/PLA_01_KT/obj_s.cells	px	224	work/qa/boxes/0273.png	at 22,21 224x171, 432 frames, room 1150
+2d/mv/m04/PLB_01_KT/obj_s.cells	px	233	work/qa/boxes/0274.png	at 12,28 233x163, 498 frames, room 1464
+2d/mv/m05/ED_03_a/obj_s.cells	px	248	work/qa/boxes/0275.png	at 3,8 248x96, 165 frames, room 1024
+2d/mv/m05/ED_04/obj_s.cells	px	236	work/qa/boxes/0276.png	at 6,4 236x185, 111 frames, room 1024
+2d/mv/m05/ED_05_a1/obj_s.cells	px	243	work/qa/boxes/0277.png	at 9,65 243x80, 468 frames, room 1024
+2d/mv/m05/IN_01/bg1_s.screen	px	224	work/qa/boxes/0278.png	shows 0,0 224x32 at 11,69 224x32, 261 frames, room 1024
+2d/mv/m05/IN_01/bg2_s.screen	px	240	work/qa/boxes/0279.png	shows 0,0 240x24 at 9,104 240x24, 261 frames, room 1024
+2d/mv/m05/IN_02_a/bg3_s.screen	px	64	work/qa/boxes/0280.png	shows 0,0 64x112 at 178,30 64x112, 165 frames, room 512
+2d/mv/m05/IN_02_b/bg4_s.screen	px	64	work/qa/boxes/0281.png	shows 0,0 64x112 at 176,30 64x112, 165 frames, room 512
+2d/mv/m05/IN_03_a/obj_s.cells	px	208	work/qa/boxes/0282.png	at 3,15 208x148, 252 frames, room 1024
+2d/mv/m05/IN_03_b/obj_s.cells	px	207	work/qa/boxes/0283.png	at 43,15 207x144, 252 frames, room 1024
+2d/mv/m05/IN_06/obj_s.cells	px	64	work/qa/boxes/0284.png	at 5,29 64x144, 75 frames, room 1024
+2d/mv/m05/KNA_02/bg2_s.screen	px	80	work/qa/boxes/0285.png	shows 0,0 80x136 at 7,24 80x136, 192 frames, room 1024
+2d/mv/m05/KNA_02/obj_s.cells	px	256	work/qa/boxes/0286.png	at 0,24 256x168, 231 frames, room 1024
+2d/mv/m05/KNA_03/bg1_s.screen	px	128	work/qa/boxes/0287.png	shows 0,0 128x136 at 0,24 128x136, 120 frames, room 512
+2d/mv/m05/KNA_04/bg1_s.screen	px	80	work/qa/boxes/0288.png	shows 0,16 80x112 at 161,29 80x112, 177 frames, room 512
+2d/mv/m05/KNA_06_GDa/obj_s.cells	px	184	work/qa/boxes/0289.png	at 5,21 184x104, 72 frames, room 1024
+2d/mv/m05/KNB_01/bg2_s.screen	px	144	work/qa/boxes/0290.png	shows 0,0 144x104 at 63,24 144x104, 120 frames, room 1024
+2d/mv/m05/KNB_01/bg4_s.screen	px	80	work/qa/boxes/0291.png	shows 0,8 80x80 at 86,32 80x80, 126 frames, room 1024
+2d/mv/m05/KNB_03/bg3_s.screen	px	224	work/qa/boxes/0292.png	shows 0,0 224x56 at 21,21 224x56, 195 frames, room 512
+2d/mv/m05/KNB_04_a/bg1_s.screen	px	144	work/qa/boxes/0293.png	shows 0,0 144x96 at 87,24 144x96, 198 frames, room 1024
+2d/mv/m05/KNB_04_a/bg3_s.screen	px	80	work/qa/boxes/0294.png	shows 0,24 80x88 at 74,30 80x88, 96 frames, room 1024
+2d/mv/m05/KNB_04_a/bg4_s.screen	px	224	work/qa/boxes/0295.png	shows 0,0 224x104 at 17,84 224x104, 210 frames, room 512
+2d/mv/m05/KNB_05/bg1_s.screen	px	112	work/qa/boxes/0296.png	shows 0,0 112x112 at 0,24 112x112, 156 frames, room 512
+2d/mv/m05/KNB_06/bg2_s.screen	px	240	work/qa/boxes/0297.png	shows 0,0 240x144 at 5,24 240x144, 270 frames, room 512
+2d/mv/m05/KNB_08_GDa/bg3_s.screen	px	224	work/qa/boxes/0298.png	shows 0,8 224x104 at 9,8 224x104, 39 frames, room 512
+2d/mv/m05/KNB_08_GDb/bg4_s.screen	px	160	work/qa/boxes/0299.png	shows 0,8 160x96 at 7,73 160x96, 72 frames, room 512
+2d/mv/m05/KNB_08_GDb/obj_s.cells	px	80	work/qa/boxes/0300.png	at 167,24 80x96, 315 frames, room 1024
+2d/mv/m05/PLA_01_KT/bg7_s.screen	px	240	work/qa/boxes/0301.png	shows 0,0 240x64 at 4,123 240x64, 105 frames, room 512
+2d/mv/m05/PLA_01_KT/obj_s.cells	px	48	work/qa/boxes/0302.png	at 195,61 48x72, 21 frames, room 1024
+2d/mv/preview/m01/bg0_s.screen	px	256	work/qa/boxes/0303.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 640
+2d/mv/preview/m02/bg0_s.screen	px	256	work/qa/boxes/0304.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 672
+2d/mv/preview/m03/bg0_s.screen	px	256	work/qa/boxes/0305.png	shows 0,0 256x152 at 0,0 256x152, 90 frames, room 672
+2d/mv/preview/m04/bg0_s.screen	px	256	work/qa/boxes/0306.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 672
+2d/mv/preview/m05/bg0_s.screen	px	256	work/qa/boxes/0307.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 704
+2d/mv/preview/s01/bg0_s.screen	px	256	work/qa/boxes/0308.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s02/bg0_s.screen	px	256	work/qa/boxes/0309.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s03/bg0_s.screen	px	256	work/qa/boxes/0310.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s04/bg0_s.screen	px	256	work/qa/boxes/0311.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s05/bg0_s.screen	px	256	work/qa/boxes/0312.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s06/bg0_s.screen	px	256	work/qa/boxes/0313.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s07/bg0_s.screen	px	256	work/qa/boxes/0314.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s08/bg0_s.screen	px	256	work/qa/boxes/0315.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s09/bg0_s.screen	px	256	work/qa/boxes/0316.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s10/bg0_s.screen	px	256	work/qa/boxes/0317.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s11/bg0_s.screen	px	256	work/qa/boxes/0318.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s12/bg0_s.screen	px	256	work/qa/boxes/0319.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s13/bg0_s.screen	px	256	work/qa/boxes/0320.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s14/bg0_s.screen	px	256	work/qa/boxes/0321.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/preview/s15/bg0_s.screen	px	256	work/qa/boxes/0322.png	shows 0,0 256x192 at 0,0 256x192, 90 frames, room 1024
+2d/mv/rnk/LV_01/bg0_s.screen	px	256	work/qa/boxes/0323.png	shows 0,0 256x192 at 0,0 256x192, 360 frames, room 1024
+2d/mv/rnk/LV_01/bg1_m.screen	px	128	work/qa/boxes/0324.png	shows 0,8 128x80 at 68,251 128x80, 153 frames, room 512
+2d/mv/rnk/LV_01/bg1_s.screen	px	256	work/qa/boxes/0325.png	shows 0,8 256x184 at 0,8 256x184, 3 frames, room 1024
+2d/mv/rnk/LV_01/bg2_m.screen	px	256	work/qa/boxes/0326.png	shows 0,0 256x192 at 0,192 256x192, 399 frames, room 1024
+2d/mv/rnk/LV_01/obj_m.cells	px	240	work/qa/boxes/0327.png	at 8,197 240x32, 219 frames, room 1024
+2d/mv/rnk/LV_01/obj_s.cells	px	225	work/qa/boxes/0328.png	at 8,0 225x175, 528 frames, room 1024
+2d/mv/s00/ED_01/bg0_s.screen	px	48	work/qa/boxes/0329.png	shows 0,0 48x104 at 50,57 48x104, 183 frames, room 512
+2d/mv/s00/ED_01/obj_s.cells	px	128	work/qa/boxes/0330.png	at 104,9 128x49, 252 frames, room 1024
+2d/mv/s00/HR1_01/obj_s.cells	px	128	work/qa/boxes/0331.png	at 106,96 128x32, 825 frames, room 1024
+2d/mv/s00/HT1_01/bg2_s.screen	px	128	work/qa/boxes/0332.png	shows 0,0 128x24 at 107,21 128x24, 93 frames, room 512
+2d/mv/s00/HT1_01/bg3_s.screen	px	128	work/qa/boxes/0333.png	shows 0,0 128x24 at 119,13 128x24, 129 frames, room 512
+2d/mv/s00/HT1_01/obj_s.cells	px	144	work/qa/boxes/0335.png	at 99,10 144x157, 852 frames, room 1024
+2d/mv/s00/HT2_01/obj_s.cells	px	117	work/qa/boxes/0336.png	at 120,8 117x164, 603 frames, room 1024
+2d/mv/s00/KI_01/bg10_sa.screen	px	128	work/qa/boxes/0337.png	shows 0,0 128x80 at 64,67 128x80, 156 frames, room 1024
+2d/mv/s00/KI_01/bg10_sb.screen	px	128	work/qa/boxes/0338.png	shows 0,0 128x80 at 64,67 128x80, 174 frames, room 608
+2d/mv/s00/KI_01/bg10_sc.screen	px	128	work/qa/boxes/0339.png	shows 0,0 128x80 at 64,67 128x80, 204 frames, room 1024
+2d/mv/s00/KI_01/bg10_sd.screen	px	128	work/qa/boxes/0340.png	shows 0,0 128x80 at 64,67 128x80, 174 frames, room 1024
+2d/mv/s00/KI_01/bg10_se.screen	px	128	work/qa/boxes/0341.png	shows 0,0 128x80 at 64,67 128x80, 156 frames, room 1024
+2d/mv/s00/KI_01/bg10_sf.screen	px	128	work/qa/boxes/0342.png	shows 0,0 128x80 at 64,67 128x80, 153 frames, room 1024
+2d/mv/s00/KI_01/bg10_sg.screen	px	112	work/qa/boxes/0343.png	shows 0,0 112x40 at 74,86 112x40, 195 frames, room 1024
+2d/mv/s00/KI_01/bg10_sh.screen	px	128	work/qa/boxes/0344.png	shows 0,0 128x32 at 67,89 128x32, 144 frames, room 608
+2d/mv/s00/KI_01/bg10_si.screen	px	144	work/qa/boxes/0345.png	shows 0,0 144x56 at 73,77 144x56, 165 frames, room 608
+2d/mv/s00/KI_01/bg10_sj.screen	px	144	work/qa/boxes/0346.png	shows 0,0 144x56 at 74,77 144x56, 195 frames, room 1024
+2d/mv/s00/KI_01/bg10_sk.screen	px	224	work/qa/boxes/0347.png	shows 0,0 224x56 at 13,76 224x56, 174 frames, room 1024
+2d/mv/s00/KI_01/bg10_sl.screen	px	224	work/qa/boxes/0348.png	shows 0,0 224x56 at 13,76 224x56, 150 frames, room 1024
+2d/mv/s00/KI_01/bg10_sm.screen	px	208	work/qa/boxes/0349.png	shows 0,0 208x24 at 23,93 208x24, 147 frames, room 1024
+2d/mv/s00/KI_01/bg11_s.screen	px	48	work/qa/boxes/0350.png	shows 0,0 48x32 at 10,77 48x32, 195 frames, room 1024
+2d/mv/s00/KI_01/obj_s.cells	px	120	work/qa/boxes/0351.png	at 112,19 120x24, 762 frames, room 1024
+2d/mv/s00/PB_01/obj_s.cells	px	144	work/qa/boxes/0352.png	at 98,11 144x38, 234 frames, room 1024
+2d/mv/s00/PL_01_GK/bg0_s.screen	px	240	work/qa/boxes/0353.png	shows 0,16 240x88 at 3,100 240x88, 150 frames, room 1024
+2d/mv/s00/PL_01_GK/bg2_s.screen	px	64	work/qa/boxes/0355.png	shows 0,8 64x88 at 77,14 64x88, 6 frames, room 512
+2d/mv/s00/PL_01_GK/bg3_s.screen	px	80	work/qa/boxes/0357.png	shows 0,0 80x104 at 70,1 80x104, 120 frames, room 1024
+2d/mv/s00/PL_01_GK/bg4_s.screen	px	256	work/qa/boxes/0358.png	shows 0,0 256x96 at 0,95 256x96, 150 frames, room 512
+2d/mv/s00/PL_01_GK/obj_s.cells	px	96	work/qa/boxes/0359.png	at 155,0 96x104, 129 frames, room 1024
+2d/mv/s00/PL_01_KT/bg1_s.screen	px	96	work/qa/boxes/0360.png	shows 0,8 96x88 at 77,12 96x88, 150 frames, room 1024
+2d/mv/s00/PL_01_NL/bg1_s.screen	px	240	work/qa/boxes/0361.png	shows 0,0 240x184 at 3,7 240x184, 96 frames, room 512
+2d/mv/s00/RL_01/obj_s.cells	px	112	work/qa/boxes/0362.png	at 133,78 112x104, 498 frames, room 1024
+2d/mv/s00/ST_01/bg0_m.screen	px	256	work/qa/boxes/0363.png	shows 0,0 256x192 at 0,192 256x192, 2178 frames, room 1024
+2d/mv/s00/ST_01/bg0_s.screen	px	256	work/qa/boxes/0364.png	shows 0,0 256x192 at 0,0 256x192, 2178 frames, room 1024
+2d/mv/s00/ST_01/bg10_s.screen	px	32	work/qa/boxes/0367.png	shows 0,0 32x96 at 53,60 32x96, 246 frames, room 1024
+2d/mv/s00/ST_01/bg1_s.screen	px	128	work/qa/boxes/0368.png	shows 0,8 128x136 at 0,54 128x136, 33 frames, room 1024
+2d/mv/s00/ST_01/bg2_s.screen	px	128	work/qa/boxes/0371.png	shows 0,8 128x136 at 0,54 128x136, 381 frames, room 512
+2d/mv/s00/ST_01/bg4_s.screen	px	240	work/qa/boxes/0374.png	shows 0,32 240x152 at 0,35 240x152, 198 frames, room 1024
+2d/mv/s00/ST_01/bg7_s.screen	px	112	work/qa/boxes/0377.png	shows 0,0 112x32 at 125,4 112x32, 138 frames, room 512
+2d/mv/s00/ST_01/bg9_s.screen	px	256	work/qa/boxes/0378.png	shows 0,0 256x192 at 0,0 256x192, 333 frames, room 1024
+2d/mv/s00/ST_01/obj_s.cells	px	128	work/qa/boxes/0381.png	at 117,16 128x33, 249 frames, room 1024
+2d/mv/s01/ED_01/bg1_s.screen	px	32	work/qa/boxes/0382.png	shows 0,0 32x64 at 71,104 32x64, 168 frames, room 1024
+2d/mv/s01/ED_01/obj_s.cells	px	16	work/qa/boxes/0383.png	at 215,47 16x56, 114 frames, room 1024
+2d/mv/s01/ED_02_a/bg0_s.screen	px	240	work/qa/boxes/0384.png	shows 0,8 240x136 at 0,30 240x136, 270 frames, room 1024
+2d/mv/s01/ED_02_a/bg1_s.screen	px	80	work/qa/boxes/0385.png	shows 0,0 80x80 at 158,87 80x80, 270 frames, room 1024
+2d/mv/s01/IN_01/bg0_s.screen	px	256	work/qa/boxes/0386.png	shows 0,0 256x192 at 0,0 256x192, 300 frames, room 1024
+2d/mv/s01/IN_01/bg4_s.screen	px	256	work/qa/boxes/0389.png	shows 256,64 256x192 at 0,0 256x192, 183 frames, room 1024
+2d/mv/s01/IN_02_a/bg1_sa.screen	px	256	work/qa/boxes/0394.png	shows 0,24 256x136 at 0,51 256x136, 300 frames, room 1024
+2d/mv/s01/IN_02_a/bg2_ma.screen	px	240	work/qa/boxes/0398.png	shows 0,0 240x192 at 0,192 240x192, 300 frames, room 1024
+2d/mv/s01/IN_02_a/bg2_sa.screen	px	256	work/qa/boxes/0402.png	shows 0,0 256x160 at 0,32 256x160, 300 frames, room 1024
+2d/mv/s01/IN_02_a/bg4_s.screen	px	176	work/qa/boxes/0406.png	shows 0,0 176x40 at 38,74 176x40, 150 frames, room 512
+2d/mv/s01/IN_02_a/bg5_s.screen	px	192	work/qa/boxes/0409.png	shows 0,0 192x40 at 34,74 192x40, 12 frames, room 512
+2d/mv/s01/IN_02_a/obj_s.cells	px	136	work/qa/boxes/0412.png	at 2,15 136x88, 117 frames, room 1024
+2d/mv/s01/IN_03/bg_s_2.screen	px	240	work/qa/boxes/0413.png	shows 16,8 240x152 at 15,13 240x152, 180 frames, room 1024
+2d/mv/s01/IN_03/obj_s.cells	px	48	work/qa/boxes/0414.png	at 200,25 48x120, 156 frames, room 1024
+2d/mv/s01/IN_04/obj_m.cells	px	168	work/qa/boxes/0415.png	at 43,62 168x64, 153 frames, room 1024
+2d/mv/s01/IN_04/obj_s.cells	px	64	work/qa/boxes/0416.png	at 11,33 64x128, 153 frames, room 1024
+2d/mv/s01/IN_05/bg0_s.screen	px	208	work/qa/boxes/0417.png	shows 0,0 208x88 at 26,12 208x88, 420 frames, room 1024
+2d/mv/s01/KNA_01/obj_s.cells	px	235	work/qa/boxes/0418.png	at 6,30 235x88, 180 frames, room 1024
+2d/mv/s01/KNA_02/obj_s.cells	px	32	work/qa/boxes/0419.png	at 216,31 32x96, 105 frames, room 1024
+2d/mv/s01/KNA_02_BD/obj_s.cells	px	119	work/qa/boxes/0420.png	at 113,44 119x148, 105 frames, room 1024
+2d/mv/s01/KNA_03_GD/bg1_s.screen	px	160	work/qa/boxes/0421.png	shows 0,8 160x136 at 46,30 160x136, 108 frames, room 1024
+2d/mv/s01/KNA_04_BD/obj_s.cells	px	32	work/qa/boxes/0422.png	at 170,41 32x80, 225 frames, room 1024
+2d/mv/s01/KNA_05_BD/bg01_s.screen	px	80	work/qa/boxes/0423.png	shows 0,8 80x136 at 169,30 80x136, 180 frames, room 1024
+2d/mv/s01/KNA_05_BD/obj_s.cells	px	96	work/qa/boxes/0424.png	at 0,35 96x112, 180 frames, room 1024
+2d/mv/s01/KNA_05_GD/obj_s.cells	px	80	work/qa/boxes/0425.png	at 170,24 80x144, 180 frames, room 1024
+2d/mv/s01/KNB_01_a/bg1_s.screen	px	240	work/qa/boxes/0426.png	shows 0,0 240x120 at 0,46 240x120, 180 frames, room 1024
+2d/mv/s01/KNB_02_GD/obj_s.cells	px	217	work/qa/boxes/0428.png	at 13,23 217x100, 390 frames, room 1024
+2d/mv/s01/KNB_03_BD/obj_s.cells	px	80	work/qa/boxes/0429.png	at 33,29 80x136, 159 frames, room 1024
+2d/mv/s01/KNB_03_GD/obj_s.cells	px	64	work/qa/boxes/0430.png	at 47,40 64x112, 222 frames, room 1024
+2d/mv/s01/KNC_01/bg1_s.screen	px	32	work/qa/boxes/0431.png	shows 0,0 32x64 at 71,104 32x64, 150 frames, room 1024
+2d/mv/s01/KNC_01/obj_s.cells	px	16	work/qa/boxes/0432.png	at 215,47 16x56, 150 frames, room 1024
+2d/mv/s01/KNC_02_BD/bg0_s.screen	px	208	work/qa/boxes/0433.png	shows 0,0 208x144 at 0,24 208x144, 240 frames, room 1024
+2d/mv/s01/KNC_02_GD/obj_s.cells	px	228	work/qa/boxes/0434.png	at 18,25 228x167, 240 frames, room 1024
+2d/mv/s01/KND_01_BD/obj_s.cells	px	102	work/qa/boxes/0435.png	at 0,24 102x152, 180 frames, room 1024
+2d/mv/s01/KND_02_BD/obj_s.cells	px	127	work/qa/boxes/0436.png	at 21,53 127x112, 180 frames, room 1024
+2d/mv/s01/KND_02_GD/obj_s.cells	px	80	work/qa/boxes/0437.png	at 5,28 80x96, 207 frames, room 1024
+2d/mv/s01/OP_01/bg0_s.screen	px	160	work/qa/boxes/0438.png	shows 0,0 160x80 at 0,0 160x80, 456 frames, room 1024
+2d/mv/s01/OP_01/bg1_s.screen	px	160	work/qa/boxes/0439.png	shows 0,0 160x80 at 0,0 160x80, 1032 frames, room 1024
+2d/mv/s01/OP_01/bg2_m.screen	px	256	work/qa/boxes/0440.png	shows 0,0 256x192 at 0,192 256x192, 270 frames, room 1024
+2d/mv/s01/OP_01/obj_m.cells	px	64	work/qa/boxes/0442.png	at 187,200 64x64, 255 frames, room 1024
+2d/mv/s01/OP_01/obj_s.cells	px	213	work/qa/boxes/0443.png	at 37,0 213x104, 1710 frames, room 1024
+2d/mv/s01/OP_02/bg0_s.screen	px	224	work/qa/boxes/0444.png	shows 16,16 224x168 at 16,16 224x168, 750 frames, room 1024
+2d/mv/s01/OP_02/bg1_m.screen	px	144	work/qa/boxes/0445.png	shows 0,0 144x152 at 20,229 144x152, 54 frames, room 1024
+2d/mv/s01/OP_02/bg1_s.screen	px	176	work/qa/boxes/0446.png	shows 0,0 176x40 at 35,14 176x40, 723 frames, room 1024
+2d/mv/s01/OP_02/bg2_m.screen	px	208	work/qa/boxes/0447.png	shows 0,0 208x184 at 29,200 208x184, 54 frames, room 1024
+2d/mv/s01/OP_02/bg3_m.screen	px	240	work/qa/boxes/0448.png	shows 0,0 240x184 at 9,195 240x184, 51 frames, room 1024
+2d/mv/s01/OP_02/bg5_m.screen	px	256	work/qa/boxes/0449.png	shows 0,0 256x184 at 0,196 256x184, 171 frames, room 1024
+2d/mv/s01/OP_02/obj_s.cells	px	173	work/qa/boxes/0450.png	at 65,57 173x56, 552 frames, room 1024
+2d/mv/s01/OV_01/bg0_s.screen	px	240	work/qa/boxes/0451.png	shows 0,24 240x144 at 0,24 240x144, 480 frames, room 1024
+2d/mv/s01/OV_02/obj_s.cells	px	86	work/qa/boxes/0452.png	at 95,61 86x38, 408 frames, room 1024
+2d/mv/s01/OV_03/obj_s.cells	px	123	work/qa/boxes/0453.png	at 71,49 123x32, 405 frames, room 1024
+2d/mv/s01/PLA_01_GK/bg0_s.screen	px	256	work/qa/boxes/0454.png	shows 0,16 256x160 at 0,31 256x160, 87 frames, room 1024
+2d/mv/s01/PLA_01_GK/obj_s.cells	px	152	work/qa/boxes/0456.png	at 2,9 152x56, 87 frames, room 1024
+2d/mv/s01/PLA_01_KT/obj_s.cells	px	32	work/qa/boxes/0457.png	at 54,26 32x24, 12 frames, room 1024
+2d/mv/s01/PLA_01_NL/bg0_m.screen	px	256	work/qa/boxes/0458.png	shows 0,0 256x192 at 0,192 256x192, 237 frames, room 1024
+2d/mv/s01/PLB_01_NL/obj_s.cells	px	241	work/qa/boxes/0459.png	at 0,0 241x191, 162 frames, room 1024
+2d/mv/s01/PLC_01_GK/bg3_s.screen	px	240	work/qa/boxes/0460.png	shows 0,0 240x104 at 4,0 240x104, 87 frames, room 1024
+2d/mv/s01/PLC_01_NL/bg3_s.screen	px	256	work/qa/boxes/0461.png	shows 16,0 256x112 at 0,0 256x112, 177 frames, room 1024
+2d/mv/s01/PLD_01_GK/bg0_m.screen	px	256	work/qa/boxes/0462.png	shows 0,0 256x192 at 0,192 256x192, 60 frames, room 1024
+2d/mv/s01/PLD_01_GK/obj_s.cells	px	16	work/qa/boxes/0463.png	at 223,7 16x56, 60 frames, room 1024
+2d/mv/s02/01/bg1.screen	px	256	work/qa/boxes/0464.png	shows 0,0 256x120 at 0,0 256x120, 933 frames, room 512
+2d/mv/s02/01/bg10.screen	px	112	work/qa/boxes/0465.png	shows 0,0 112x176 at 138,8 112x176, 1293 frames, room 1024
+2d/mv/s02/01/bg11.screen	px	144	work/qa/boxes/0466.png	shows 0,0 144x88 at 0,0 144x88, 1245 frames, room 512
+2d/mv/s02/01/bg12_1.screen	px	128	work/qa/boxes/0467.png	shows 0,0 128x96 at 0,93 128x96, 87 frames, room 1024
+2d/mv/s02/01/bg12_2.screen	px	128	work/qa/boxes/0468.png	shows 0,0 128x96 at 0,93 128x96, 1008 frames, room 1024
+2d/mv/s02/01/bg13.screen	px	256	work/qa/boxes/0469.png	shows 0,0 256x192 at 0,192 256x192, 375 frames, room 1024
+2d/mv/s02/01/bg14.screen	px	208	work/qa/boxes/0471.png	shows 0,0 208x112 at 0,272 208x112, 189 frames, room 512
+2d/mv/s02/01/bg2.screen	px	144	work/qa/boxes/0472.png	shows 0,0 144x176 at 111,14 144x176, 843 frames, room 1024
+2d/mv/s02/01/bg3.screen	px	112	work/qa/boxes/0473.png	shows 0,8 112x112 at 5,80 112x112, 723 frames, room 1024
+2d/mv/s02/01/bg5.screen	px	240	work/qa/boxes/0474.png	shows 0,0 240x160 at 8,200 240x160, 216 frames, room 512
+2d/mv/s02/01/bg6.screen	px	240	work/qa/boxes/0475.png	shows 0,0 240x160 at 8,200 240x160, 306 frames, room 512
+2d/mv/s02/01/bg7.screen	px	208	work/qa/boxes/0476.png	shows 0,0 208x104 at 0,0 208x104, 45 frames, room 1024
+2d/mv/s02/01/bg8.screen	px	112	work/qa/boxes/0477.png	shows 0,0 112x184 at 134,7 112x184, 237 frames, room 1024
+2d/mv/s02/01/bg9.screen	px	256	work/qa/boxes/0478.png	shows 0,0 256x192 at 0,0 256x192, 1293 frames, room 1024
+2d/mv/s02/01/obj0_tu.cells	px	174	work/qa/boxes/0479.png	at 35,278 174x104, 624 frames, room 1024
+2d/mv/s02/01/obj0_u1.cells	px	80	work/qa/boxes/0480.png	at 5,198 80x80, 375 frames, room 1024
+2d/mv/s02/01/obj1_u.cells	px	64	work/qa/boxes/0481.png	at 4,28 64x80, 264 frames, room 1024
+2d/mv/s02/08a_1/bg0_s.screen	px	256	work/qa/boxes/0482.png	shows 0,0 256x192 at 0,0 256x192, 153 frames, room 1024
+2d/mv/s02/08a_1/bg1_s.screen	px	144	work/qa/boxes/0485.png	shows 32,56 144x96 at 32,58 144x96, 54 frames, room 1024
+2d/mv/s02/08b_1/bg0_s.screen	px	192	work/qa/boxes/0488.png	shows 0,0 192x40 at 36,77 192x40, 171 frames, room 1024
+2d/mv/s02/08b_1/bg1_s.screen	px	242	work/qa/boxes/0491.png	shows -66,0 242x40 at 11,76 242x40, 12 frames, room 512
+2d/mv/s02/08c_1/bg2_c.screen	px	160	work/qa/boxes/0494.png	shows 0,0 160x144 at 30,24 160x144, 144 frames, room 1024
+2d/mv/s02/08c_1/bg4_c.screen	px	32	work/qa/boxes/0496.png	shows 0,0 32x64 at 221,30 32x64, 204 frames, room 1024
+2d/mv/s02/08c_1/bg5_c.screen	px	160	work/qa/boxes/0498.png	shows 0,0 160x128 at 29,39 160x128, 144 frames, room 1024
+2d/mv/s02/08c_1/bg6_c.screen	px	208	work/qa/boxes/0499.png	shows 16,8 208x136 at 25,32 208x136, 144 frames, room 1024
+2d/mv/s02/11/bg1_u.screen	px	256	work/qa/boxes/0500.png	shows 0,0 256x192 at 0,192 256x192, 60 frames, room 1024
+2d/mv/s02/11/bg8_t.screen	px	128	work/qa/boxes/0501.png	shows 0,0 128x104 at 81,78 128x104, 57 frames, room 512
+2d/mv/s02/11/obj.cells	px	226	work/qa/boxes/0502.png	at 11,7 226x88, 60 frames, room 1376
+2d/mv/s02/14bd/obj1.cells	px	213	work/qa/boxes/0503.png	at 43,0 213x49, 51 frames, room 1024
+2d/mv/s02/14gd/bg3.screen	px	160	work/qa/boxes/0504.png	shows 0,0 160x144 at 85,24 160x144, 105 frames, room 1024
+2d/mv/s02/15a/bg2_4.screen	px	224	work/qa/boxes/0505.png	shows 0,0 224x88 at 18,9 224x88, 420 frames, room 1024
+2d/mv/s02/15a/bg2_4.screen@2	px	224	work/qa/boxes/0506.png	shows 0,0 224x88 at 9,96 224x88, 150 frames, room 1024
+2d/mv/s02/15bd/obj0_t.cells	px	213	work/qa/boxes/0507.png	at 17,10 213x56, 12 frames, room 1024
+2d/mv/s02/15gd/obj.cells	px	121	work/qa/boxes/0508.png	at 117,34 121x104, 240 frames, room 1024
+2d/mv/s02/16/obj0_t.cells	px	199	work/qa/boxes/0509.png	at 14,11 199x121, 120 frames, room 1024
+2d/mv/s02/22/bg2.screen	px	144	work/qa/boxes/0510.png	shows 0,0 144x80 at 48,87 144x80, 27 frames, room 512
+2d/mv/s02/22/bg3.screen	px	240	work/qa/boxes/0511.png	shows 0,0 240x72 at 3,51 240x72, 90 frames, room 512
+2d/mv/s02/25bd/bg1.screen	px	96	work/qa/boxes/0512.png	shows 0,0 96x112 at 138,7 96x112, 48 frames, room 512
+2d/mv/s02/28/obj1.cells	px	97	work/qa/boxes/0514.png	at 121,24 97x32, 56 frames, room 1024
+2d/mv/s02/29a/obj1.cells	px	74	work/qa/boxes/0515.png	at 58,69 74x61, 450 frames, room 1024
+2d/mv/s02/31/bg3.screen	px	240	work/qa/boxes/0516.png	shows 16,0 240x144 at 1,24 240x144, 320 frames, room 1024
+2d/mv/s03/ED_01/bg4_s.screen	px	112	work/qa/boxes/0517.png	shows 0,0 112x80 at 0,8 112x80, 180 frames, room 512
+2d/mv/s03/ED_02/obj_s.cells	px	67	work/qa/boxes/0518.png	at 152,26 67x41, 180 frames, room 1024
+2d/mv/s03/ED_03/bg2_s.screen	px	64	work/qa/boxes/0519.png	shows 0,0 64x104 at 0,11 64x104, 90 frames, room 1024
+2d/mv/s03/ED_05/bg2_s.screen	px	96	work/qa/boxes/0520.png	shows 0,0 96x128 at 154,10 96x128, 90 frames, room 1024
+2d/mv/s03/ED_07/bg1_s.screen	px	128	work/qa/boxes/0521.png	shows 16,0 128x96 at 117,72 128x96, 150 frames, room 1024
+2d/mv/s03/ED_07/bg3_s.screen	px	80	work/qa/boxes/0522.png	shows 0,0 80x72 at 166,15 80x72, 150 frames, room 512
+2d/mv/s03/ED_08/bg2_s.screen	px	176	work/qa/boxes/0523.png	shows 0,0 176x112 at 26,8 176x112, 180 frames, room 512
+2d/mv/s03/ED_09/bg2_s.screen	px	96	work/qa/boxes/0524.png	shows 0,0 96x112 at 2,8 96x112, 108 frames, room 1024
+2d/mv/s03/ED_10/bg1_s.screen	px	210	work/qa/boxes/0525.png	shows -82,-38 210x102 at 7,11 210x102, 180 frames, room 512
+2d/mv/s03/ED_10/obj_s.cells	px	16	work/qa/boxes/0526.png	at 227,28 16x56, 180 frames, room 1024
+2d/mv/s03/ED_11/bg1_s.screen	px	224	work/qa/boxes/0527.png	shows 0,8 224x120 at 21,48 224x120, 150 frames, room 1024
+2d/mv/s03/ED_12/bg0_s.screen	px	224	work/qa/boxes/0528.png	shows 0,0 224x144 at 0,24 224x144, 240 frames, room 1024
+2d/mv/s03/IN_01/bg3_s.screen	px	240	work/qa/boxes/0529.png	shows 0,0 240x56 at 15,121 240x56, 105 frames, room 512
+2d/mv/s03/IN_02_a/bg0_m.screen	px	256	work/qa/boxes/0530.png	shows 0,0 256x192 at 0,192 256x192, 186 frames, room 1024
+2d/mv/s03/IN_02_a/bg1_s.screen	px	256	work/qa/boxes/0532.png	shows 0,0 256x192 at 0,0 256x192, 186 frames, room 1024
+2d/mv/s03/IN_02_a/bg2_m.screen	px	256	work/qa/boxes/0534.png	shows 0,0 256x192 at 0,192 256x192, 186 frames, room 1024
+2d/mv/s03/IN_02_a/bg2_s.screen	px	256	work/qa/boxes/0536.png	shows 0,0 256x192 at 0,0 256x192, 186 frames, room 1024
+2d/mv/s03/IN_02_a/bg3_m.screen	px	256	work/qa/boxes/0538.png	shows 0,0 256x192 at 0,192 256x192, 186 frames, room 1024
+2d/mv/s03/IN_02_b/bg2_s.screen	px	144	work/qa/boxes/0540.png	shows 0,0 144x40 at 62,74 144x40, 135 frames, room 512
+2d/mv/s03/IN_02_b/bg3_s.screen	px	228	work/qa/boxes/0541.png	shows 64,0 228x40 at 15,74 228x40, 9 frames, room 1024
+2d/mv/s03/IN_03/bg1_s.screen	px	208	work/qa/boxes/0542.png	shows 16,8 208x136 at 3,30 208x136, 180 frames, room 1024
+2d/mv/s03/IN_03/obj_s.cells	px	64	work/qa/boxes/0543.png	at 186,42 64x80, 117 frames, room 1024
+2d/mv/s03/IN_04/bg3_sa.screen	px	64	work/qa/boxes/0544.png	shows 0,0 64x88 at 22,56 64x88, 96 frames, room 512
+2d/mv/s03/IN_04/bg3_sb.screen	px	64	work/qa/boxes/0545.png	shows 0,0 64x88 at 22,53 64x88, 90 frames, room 512
+2d/mv/s03/IN_04/bg3_sc.screen	px	32	work/qa/boxes/0546.png	shows 0,0 32x104 at 39,41 32x104, 93 frames, room 512
+2d/mv/s03/IN_04/bg3_sd.screen	px	48	work/qa/boxes/0547.png	shows 0,0 48x96 at 35,52 48x96, 87 frames, room 512
+2d/mv/s03/IN_04/bg3_se.screen	px	16	work/qa/boxes/0548.png	shows 0,0 16x88 at 44,50 16x88, 96 frames, room 512
+2d/mv/s03/IN_05/bg0_s.screen	px	240	work/qa/boxes/0549.png	shows 0,0 240x80 at 1,16 240x80, 420 frames, room 1024
+2d/mv/s03/IN_05/obj_s.cells	px	201	work/qa/boxes/0550.png	at 36,67 201x101, 420 frames, room 1024
+2d/mv/s03/KNA_02/bg1_sa.screen	px	80	work/qa/boxes/0551.png	shows 0,0 80x48 at 7,101 80x48, 6 frames, room 1024
+2d/mv/s03/KNA_02/bg1_sb.screen	px	64	work/qa/boxes/0552.png	shows 0,0 64x32 at 57,101 64x32, 6 frames, room 1024
+2d/mv/s03/KNA_02/bg1_sc.screen	px	80	work/qa/boxes/0553.png	shows 0,0 80x48 at 30,101 80x48, 78 frames, room 1024
+2d/mv/s03/KNA_02/bg1_sd.screen	px	80	work/qa/boxes/0554.png	shows 16,8 80x40 at 43,109 80x40, 6 frames, room 1024
+2d/mv/s03/KNA_02/bg3_s.screen	px	256	work/qa/boxes/0555.png	shows 0,0 256x88 at 0,103 256x88, 84 frames, room 512
+2d/mv/s03/KNA_02/bg4_s.screen	px	256	work/qa/boxes/0556.png	shows 0,0 256x88 at 0,101 256x88, 186 frames, room 512
+2d/mv/s03/KNA_03_BD/bg0_sa.screen	px	48	work/qa/boxes/0557.png	shows 80,56 48x40 at 80,108 48x40, 180 frames, room 1024
+2d/mv/s03/KNA_03_BD/bg0_sb.screen	px	48	work/qa/boxes/0558.png	shows 80,56 48x40 at 80,108 48x40, 180 frames, room 1024
+2d/mv/s03/KNA_03_BD/bg1_sa.screen	px	256	work/qa/boxes/0559.png	shows 0,0 256x144 at 0,24 256x144, 180 frames, room 1024
+2d/mv/s03/KNA_03_BD/bg1_sb.screen	px	256	work/qa/boxes/0560.png	shows 0,0 256x144 at 0,24 256x144, 180 frames, room 1024
+2d/mv/s03/KNA_04/bg2_s.screen	px	144	work/qa/boxes/0561.png	shows 0,16 144x136 at 101,29 144x136, 180 frames, room 1024
+2d/mv/s03/KNA_05/bg2_s.screen	px	48	work/qa/boxes/0562.png	shows 0,0 48x96 at 196,24 48x96, 180 frames, room 1024
+2d/mv/s03/KNA_07/obj_s.cells	px	193	work/qa/boxes/0563.png	at 25,73 193x75, 300 frames, room 1024
+2d/mv/s03/KNB_01/bg2_s.screen	px	112	work/qa/boxes/0564.png	shows 0,0 112x32 at 17,156 112x32, 93 frames, room 512
+2d/mv/s03/KNB_02/bg2_s.screen	px	144	work/qa/boxes/0565.png	shows 0,0 144x104 at 93,37 144x104, 198 frames, room 1024
+2d/mv/s03/KNB_02/obj_s.cells	px	120	work/qa/boxes/0566.png	at 17,157 120x32, 180 frames, room 1024
+2d/mv/s03/KNB_03_BD/bg2_s.screen	px	112	work/qa/boxes/0567.png	shows 0,8 112x88 at 33,31 112x88, 198 frames, room 1024
+2d/mv/s03/KNB_03_BD/obj_s.cells	px	231	work/qa/boxes/0568.png	at 17,0 231x179, 198 frames, room 1024
+2d/mv/s03/KNC_01_BD/bg2_s.screen	px	112	work/qa/boxes/0569.png	shows 0,0 112x32 at 17,158 112x32, 93 frames, room 512
+2d/mv/s03/KNC_01_GD/obj_s.cells	px	182	work/qa/boxes/0570.png	at 19,58 182x131, 93 frames, room 1024
+2d/mv/s03/KNC_02_BD/obj_s.cells	px	80	work/qa/boxes/0571.png	at 17,157 80x32, 156 frames, room 1024
+2d/mv/s03/KNC_02_GD/obj_s.cells	px	167	work/qa/boxes/0572.png	at 10,69 167x120, 180 frames, room 1024
+2d/mv/s03/OP_01/bg0_s.screen	px	128	work/qa/boxes/0573.png	shows 0,0 128x192 at 120,0 128x192, 1365 frames, room 1024
+2d/mv/s03/OP_01/bg1_m.screen	px	256	work/qa/boxes/0574.png	shows 0,0 256x96 at 0,285 256x96, 276 frames, room 512
+2d/mv/s03/OP_01/bg1_s.screen	px	176	work/qa/boxes/0575.png	shows 0,8 176x184 at 0,7 176x184, 1008 frames, room 1024
+2d/mv/s03/OP_01/bg2_m.screen	px	256	work/qa/boxes/0576.png	shows 0,0 256x128 at 0,192 256x128, 159 frames, room 1024
+2d/mv/s03/OP_01/bg2_s.screen	px	16	work/qa/boxes/0577.png	shows 0,0 16x120 at 230,12 16x120, 1248 frames, room 1024
+2d/mv/s03/OP_01/bg3_m.screen	px	256	work/qa/boxes/0578.png	shows 0,0 256x88 at 0,295 256x88, 159 frames, room 512
+2d/mv/s03/OP_01/bg3_s.screen	px	64	work/qa/boxes/0579.png	shows 0,0 64x104 at 14,14 64x104, 888 frames, room 512
+2d/mv/s03/OP_01/obj_m.cells	px	80	work/qa/boxes/0580.png	at 160,204 80x88, 66 frames, room 1024
+2d/mv/s03/OP_01/obj_s.cells	px	48	work/qa/boxes/0581.png	at 100,57 48x48, 678 frames, room 1024
+2d/mv/s03/OP_02/bg0_m.screen	px	256	work/qa/boxes/0582.png	shows 0,0 256x184 at 0,194 256x184, 123 frames, room 1024
+2d/mv/s03/OP_02/bg1_m.screen	px	256	work/qa/boxes/0583.png	shows 0,0 256x192 at 0,192 256x192, 387 frames, room 1024
+2d/mv/s03/OP_02/bg1_s.screen	px	256	work/qa/boxes/0584.png	shows 0,0 256x184 at 0,1 256x184, 1008 frames, room 1024
+2d/mv/s03/OP_02/obj_m.cells	px	80	work/qa/boxes/0585.png	at 29,237 80x72, 147 frames, room 1024
+2d/mv/s03/OP_02/obj_s.cells	px	251	work/qa/boxes/0586.png	at 5,1 251x172, 1170 frames, room 1024
+2d/mv/s03/OV_02/bg1_s.screen	px	112	work/qa/boxes/0587.png	shows 0,0 112x80 at 59,83 112x80, 480 frames, room 512
+2d/mv/s03/OV_02/obj_s.cells	px	17	work/qa/boxes/0588.png	at 60,27 17x74, 354 frames, room 1024
+2d/mv/s03/PLA_01_GK/bg2_s.screen	px	240	work/qa/boxes/0589.png	shows 0,8 240x96 at 0,41 240x96, 6 frames, room 1024
+2d/mv/s03/PLA_01_GK/bg3_s.screen	px	208	work/qa/boxes/0590.png	shows 32,16 208x88 at 32,47 208x88, 3 frames, room 1024
+2d/mv/s03/PLA_01_GK/bg4_s.screen	px	160	work/qa/boxes/0591.png	shows 32,16 160x136 at 32,55 160x136, 3 frames, room 1024
+2d/mv/s03/PLA_01_GK/bg6_s.screen	px	240	work/qa/boxes/0592.png	shows 0,0 240x104 at 7,11 240x104, 24 frames, room 512
+2d/mv/s03/PLA_01_GK/obj_s.cells	px	240	work/qa/boxes/0595.png	at 12,44 240x147, 180 frames, room 1024
+2d/mv/s03/PLA_01_KT/bg7_s.screen	px	80	work/qa/boxes/0596.png	shows 0,0 80x80 at 14,0 80x80, 6 frames, room 1024
+2d/mv/s03/PLA_01_KT/bg8_s.screen	px	80	work/qa/boxes/0597.png	shows 0,0 80x72 at 12,0 80x72, 6 frames, room 1024
+2d/mv/s03/PLA_01_KT/bg9_s.screen	px	80	work/qa/boxes/0598.png	shows 0,0 80x80 at 5,0 80x80, 6 frames, room 1024
+2d/mv/s03/PLA_01_NL/bg10_s.screen	px	32	work/qa/boxes/0599.png	shows 48,0 32x56 at 1,1 32x56, 6 frames, room 1024
+2d/mv/s03/PLA_01_NL/bg11_s.screen	px	32	work/qa/boxes/0600.png	shows 48,0 32x80 at 6,0 32x80, 6 frames, room 1024
+2d/mv/s03/PLA_01_NL/bg12_s.screen	px	32	work/qa/boxes/0601.png	shows 48,0 32x72 at 2,3 32x72, 6 frames, room 1024
+2d/mv/s03/PLB_01_GK/bg0_s.screen	px	144	work/qa/boxes/0602.png	shows 0,24 144x136 at 7,55 144x136, 180 frames, room 1024
+2d/mv/s03/PLC_01_GK/obj_s.cells	px	51	work/qa/boxes/0605.png	at 36,3 51x182, 24 frames, room 1024
+2d/mv/s03/PLC_01_NL/obj_s.cells	px	64	work/qa/boxes/0606.png	at 125,129 64x48, 90 frames, room 1024
+2d/mv/s03/PLD_01_GK/bg5_s.screen	px	192	work/qa/boxes/0610.png	shows 16,16 192x128 at 17,59 192x128, 6 frames, room 1024
+2d/mv/s03/PLD_01_GK/bg6_s.screen	px	224	work/qa/boxes/0612.png	shows 16,8 224x136 at 24,49 224x136, 3 frames, room 1024
+2d/mv/s03/PLD_01_GK/bg7_s.screen	px	192	work/qa/boxes/0614.png	shows 0,48 192x88 at 19,97 192x88, 3 frames, room 1024
+2d/mv/s03/PLD_01_KT/bg7_sb.screen	px	80	work/qa/boxes/0616.png	shows 0,0 80x72 at 153,24 80x72, 180 frames, room 1024
+2d/mv/s03/PLD_01_KT/bg8_sb.screen	px	64	work/qa/boxes/0618.png	shows 16,0 64x80 at 168,0 64x80, 6 frames, room 1024
+2d/mv/s03/PLD_01_KT/bg9_sb.screen	px	80	work/qa/boxes/0620.png	shows 16,0 80x80 at 170,0 80x80, 6 frames, room 1024
+2d/mv/s03/PLD_01_NL/bg10_b.screen	px	32	work/qa/boxes/0622.png	shows 0,8 32x72 at 210,19 32x72, 6 frames, room 1024
+2d/mv/s03/PLD_01_NL/bg11_b.screen	px	32	work/qa/boxes/0624.png	shows 0,8 32x88 at 218,18 32x88, 6 frames, room 1024
+2d/mv/s03/PLD_01_NL/bg12_b.screen	px	32	work/qa/boxes/0626.png	shows 16,8 32x48 at 217,31 32x48, 180 frames, room 1024
+2d/mv/s04/ED_01/bg0_s.screen	px	80	work/qa/boxes/0628.png	shows 16,8 80x80 at 162,29 80x80, 180 frames, room 1024
+2d/mv/s04/ED_01/bg1_s.screen	px	192	work/qa/boxes/0629.png	shows 0,8 192x136 at 26,28 192x136, 180 frames, room 1024
+2d/mv/s04/ED_02/bg3_s.screen	px	80	work/qa/boxes/0630.png	shows 32,0 80x128 at 109,24 80x128, 156 frames, room 1024
+2d/mv/s04/ED_03/bg0_sa.screen	px	240	work/qa/boxes/0631.png	shows 0,24 240x136 at 0,27 240x136, 420 frames, room 1024
+2d/mv/s04/ED_03/bg0_sb.screen	px	240	work/qa/boxes/0632.png	shows 0,0 240x144 at 0,24 240x144, 420 frames, room 1024
+2d/mv/s04/ED_03/obj_s.cells	px	64	work/qa/boxes/0633.png	at 192,24 64x112, 273 frames, room 1024
+2d/mv/s04/ED_04/bg0_s.screen	px	160	work/qa/boxes/0634.png	shows 16,0 160x72 at 16,24 160x72, 210 frames, room 1024
+2d/mv/s04/ED_04/bg2_s.screen	px	208	work/qa/boxes/0635.png	shows 0,8 208x136 at 47,27 208x136, 210 frames, room 512
+2d/mv/s04/ED_04/bg3_s.screen	px	64	work/qa/boxes/0636.png	shows 16,0 64x80 at 178,24 64x80, 210 frames, room 1024
+2d/mv/s04/ED_04/obj_s.cells	px	32	work/qa/boxes/0637.png	at 17,52 32x48, 39 frames, room 1024
+2d/mv/s04/ED_05/bg0_s.screen	px	160	work/qa/boxes/0638.png	shows 16,0 160x40 at 16,24 160x40, 504 frames, room 1024
+2d/mv/s04/ED_05/bg1_s.screen	px	240	work/qa/boxes/0639.png	shows 0,0 240x144 at 0,24 240x144, 504 frames, room 1024
+2d/mv/s04/ED_05/bg2_s.screen	px	64	work/qa/boxes/0640.png	shows 16,0 64x88 at 185,24 64x88, 480 frames, room 1024
+2d/mv/s04/IN_01_a/bg0_s.screen	px	256	work/qa/boxes/0641.png	shows 0,0 256x168 at 0,0 256x168, 285 frames, room 1024
+2d/mv/s04/IN_01_a/obj_s.cells	px	256	work/qa/boxes/0642.png	at 0,52 256x140, 285 frames, room 1024
+2d/mv/s04/IN_01_b/bg0_s.screen	px	256	work/qa/boxes/0643.png	shows 0,0 256x192 at 0,0 256x192, 240 frames, room 1024
+2d/mv/s04/IN_02_b/bg0_s.screen	px	128	work/qa/boxes/0646.png	shows 0,0 128x64 at 62,65 128x64, 177 frames, room 512
+2d/mv/s04/IN_02_b/bg1_s.screen	px	232	work/qa/boxes/0649.png	shows -120,0 232x64 at 15,65 232x64, 12 frames, room 512
+2d/mv/s04/IN_03/bg0_s.screen	px	208	work/qa/boxes/0652.png	shows 0,0 208x144 at 0,24 208x144, 180 frames, room 1024
+2d/mv/s04/IN_03/bg2_s.screen	px	32	work/qa/boxes/0653.png	shows 0,0 32x96 at 213,32 32x96, 162 frames, room 512
+2d/mv/s04/IN_04/obj_s.cells	px	164	work/qa/boxes/0654.png	at 49,86 164x81, 420 frames, room 1024
+2d/mv/s04/KNA_01/bg0_s.screen	px	240	work/qa/boxes/0655.png	shows 0,0 240x144 at 0,24 240x144, 150 frames, room 1024
+2d/mv/s04/KNA_01/bg3_s.screen	px	64	work/qa/boxes/0656.png	shows 0,8 64x80 at 0,28 64x80, 150 frames, room 1024
+2d/mv/s04/KNA_01/obj_s.cells	px	240	work/qa/boxes/0657.png	at 8,25 240x32, 150 frames, room 1024
+2d/mv/s04/KNA_02/bg2_s.screen	px	240	work/qa/boxes/0658.png	shows 0,8 240x32 at 5,35 240x32, 168 frames, room 512
+2d/mv/s04/KNA_03_GD/bg1_s.screen	px	240	work/qa/boxes/0659.png	shows 0,0 240x144 at 7,24 240x144, 240 frames, room 1024
+2d/mv/s04/KNA_04_BD/bg0_s.screen	px	112	work/qa/boxes/0660.png	shows 272,24 112x120 at 140,44 112x120, 210 frames, room 1024
+2d/mv/s04/KNA_04_BD/bg2_s.screen	px	144	work/qa/boxes/0661.png	shows 0,0 144x80 at 32,57 144x80, 72 frames, room 512
+2d/mv/s04/KNA_04_GD/bg3_s.screen	px	144	work/qa/boxes/0662.png	shows 0,0 144x80 at 3,21 144x80, 63 frames, room 512
+2d/mv/s04/KNA_05_BD/bg1_s.screen	px	160	work/qa/boxes/0663.png	shows 0,16 160x136 at 86,28 160x136, 252 frames, room 512
+2d/mv/s04/KNA_05_BD/bg2_s.screen	px	80	work/qa/boxes/0664.png	shows 0,8 80x96 at 0,67 80x96, 252 frames, room 1024
+2d/mv/s04/KNA_05_BD/bg3_s.screen	px	64	work/qa/boxes/0665.png	shows 0,0 64x96 at 65,24 64x96, 228 frames, room 1024
+2d/mv/s04/KNA_05_BD/bg4_s.screen	px	64	work/qa/boxes/0666.png	shows 0,0 64x96 at 65,24 64x96, 228 frames, room 1024
+2d/mv/s04/KNA_05_BD/bg5_s.screen	px	64	work/qa/boxes/0667.png	shows 0,0 64x96 at 65,24 64x96, 228 frames, room 1024
+2d/mv/s04/KNA_05_BD/bg6_s.screen	px	112	work/qa/boxes/0668.png	shows 0,0 112x112 at 20,24 112x112, 228 frames, room 1024
+2d/mv/s04/KNA_05_BD/obj_s.cells	px	67	work/qa/boxes/0669.png	at 177,62 67x99, 252 frames, room 1024
+2d/mv/s04/KNA_05_GD/bg1_s.screen	px	128	work/qa/boxes/0670.png	shows 0,16 128x144 at 0,24 128x144, 180 frames, room 512
+2d/mv/s04/KNA_05_GD/bg2_s.screen	px	80	work/qa/boxes/0672.png	shows 16,24 80x64 at 165,99 80x64, 180 frames, room 1024
+2d/mv/s04/KNA_05_GD/bg3_s.screen	px	112	work/qa/boxes/0674.png	shows 0,0 112x112 at 122,24 112x112, 156 frames, room 1024
+2d/mv/s04/KNA_06/bg0_s.screen	px	192	work/qa/boxes/0675.png	shows 0,0 192x144 at 49,24 192x144, 180 frames, room 1024
+2d/mv/s04/KNA_06/bg1_s.screen	px	48	work/qa/boxes/0676.png	shows 0,0 48x80 at 96,24 48x80, 180 frames, room 512
+2d/mv/s04/KNA_06/bg2_s.screen	px	144	work/qa/boxes/0678.png	shows 0,0 144x144 at 33,24 144x144, 180 frames, room 1024
+2d/mv/s04/KNA_06/bg3_s.screen	px	64	work/qa/boxes/0679.png	shows 0,0 64x128 at 186,32 64x128, 162 frames, room 1024
+2d/mv/s04/KNB_01/bg0_s.screen	px	208	work/qa/boxes/0680.png	shows 0,0 208x144 at 0,24 208x144, 300 frames, room 1024
+2d/mv/s04/KNB_01/bg1_s.screen	px	112	work/qa/boxes/0682.png	shows 0,8 112x128 at 131,39 112x128, 300 frames, room 1024
+2d/mv/s04/KNB_01/bg2_s.screen	px	128	work/qa/boxes/0683.png	shows 0,0 128x136 at 24,27 128x136, 300 frames, room 512
+2d/mv/s04/KNB_01/bg3_s.screen	px	64	work/qa/boxes/0684.png	shows 0,0 64x72 at 2,24 64x72, 255 frames, room 1024
+2d/mv/s04/KNB_02/bg1_s.screen	px	240	work/qa/boxes/0685.png	shows 0,0 240x32 at 9,28 240x32, 168 frames, room 512
+2d/mv/s04/KNB_03_BD/bg0_s.screen	px	240	work/qa/boxes/0686.png	shows 0,0 240x136 at 0,25 240x136, 300 frames, room 1024
+2d/mv/s04/KNB_03_BD/bg1_s.screen	px	16	work/qa/boxes/0687.png	shows 0,16 16x72 at 226,47 16x72, 282 frames, room 1024
+2d/mv/s04/KNB_03_BD/obj_s.cells	px	32	work/qa/boxes/0688.png	at 53,29 32x64, 288 frames, room 1024
+2d/mv/s04/KNB_03_GD/bg1_s.screen	px	256	work/qa/boxes/0689.png	shows 0,0 256x168 at 0,17 256x168, 180 frames, room 1024
+2d/mv/s04/KNB_03_GD/bg2_s.screen	px	240	work/qa/boxes/0690.png	shows 0,0 240x176 at 1,15 240x176, 180 frames, room 1024
+2d/mv/s04/KNB_05_GD/bg1_s.screen	px	192	work/qa/boxes/0691.png	shows 0,0 192x144 at 28,24 192x144, 180 frames, room 1024
+2d/mv/s04/KNB_05_GD/bg2_s.screen	px	64	work/qa/boxes/0692.png	shows 32,8 64x80 at 189,81 64x80, 180 frames, room 1024
+2d/mv/s04/KNB_05_GD/bg3_s.screen	px	64	work/qa/boxes/0693.png	shows 0,0 64x128 at 0,24 64x128, 156 frames, room 512
+2d/mv/s04/KNB_05_GD/bg4_s.screen	px	64	work/qa/boxes/0694.png	shows 0,0 64x128 at 0,24 64x128, 156 frames, room 512
+2d/mv/s04/KNC_01/bg0_s.screen	px	240	work/qa/boxes/0695.png	shows 0,0 240x136 at 0,24 240x136, 150 frames, room 1024
+2d/mv/s04/KNC_01/bg1_s.screen	px	240	work/qa/boxes/0696.png	shows 0,8 240x120 at 2,42 240x120, 150 frames, room 1024
+2d/mv/s04/KNC_01/bg2_s.screen	px	240	work/qa/boxes/0697.png	shows 0,0 240x128 at 0,34 240x128, 150 frames, room 1024
+2d/mv/s04/OP_01/bg0_m.screen	px	112	work/qa/boxes/0698.png	shows 0,0 112x192 at 133,192 112x192, 333 frames, room 512
+2d/mv/s04/OP_01/bg0_s.screen	px	256	work/qa/boxes/0699.png	shows 0,0 256x112 at 0,0 256x112, 810 frames, room 1024
+2d/mv/s04/OP_01/bg1_m.screen	px	144	work/qa/boxes/0700.png	shows 16,8 144x184 at 16,200 144x184, 180 frames, room 1024
+2d/mv/s04/OP_01/bg1_s.screen	px	112	work/qa/boxes/0701.png	shows 0,0 112x176 at 136,14 112x176, 663 frames, room 1024
+2d/mv/s04/OP_01/bg2_s.screen	px	128	work/qa/boxes/0702.png	shows 0,0 128x96 at 0,92 128x96, 498 frames, room 1024
+2d/mv/s04/OP_01/obj_m.cells	px	48	work/qa/boxes/0703.png	at 17,192 48x64, 153 frames, room 1024
+2d/mv/s04/OP_02/bg0_m.screen	px	80	work/qa/boxes/0704.png	shows 0,0 80x192 at 167,192 80x192, 453 frames, room 512
+2d/mv/s04/OP_02/bg1_m.screen	px	192	work/qa/boxes/0705.png	shows 0,0 192x192 at 0,192 192x192, 198 frames, room 1024
+2d/mv/s04/OP_02/bg1_s.screen	px	240	work/qa/boxes/0706.png	shows 0,0 240x96 at 4,3 240x96, 330 frames, room 1024
+2d/mv/s04/OP_02/bg2_s.screen	px	256	work/qa/boxes/0707.png	shows 0,8 256x88 at 0,7 256x88, 618 frames, room 1024
+2d/mv/s04/OP_02/obj_m.cells	px	48	work/qa/boxes/0708.png	at 64,197 48x16, 135 frames, room 1024
+2d/mv/s04/OP_02/obj_s.cells	px	48	work/qa/boxes/0709.png	at 200,99 48x72, 750 frames, room 1024
+2d/mv/s04/OP_03/bg0_m.screen	px	96	work/qa/boxes/0710.png	shows 0,0 96x192 at 151,192 96x192, 453 frames, room 1024
+2d/mv/s04/OP_03/bg0_s.screen	px	96	work/qa/boxes/0711.png	shows 0,0 96x96 at 148,0 96x96, 753 frames, room 1024
+2d/mv/s04/OP_03/bg1_m.screen	px	144	work/qa/boxes/0712.png	shows 0,0 144x192 at 0,192 144x192, 303 frames, room 512
+2d/mv/s04/OP_03/bg1_s.screen	px	80	work/qa/boxes/0713.png	shows 0,0 80x88 at 165,101 80x88, 753 frames, room 512
+2d/mv/s04/OP_03/bg2_m.screen	px	256	work/qa/boxes/0714.png	shows 0,0 256x192 at 0,192 256x192, 150 frames, room 1024
+2d/mv/s04/OP_03/bg2_s.screen	px	144	work/qa/boxes/0715.png	shows 16,0 144x192 at 16,0 144x192, 753 frames, room 1024
+2d/mv/s04/OP_03/bg3_s.screen	px	64	work/qa/boxes/0716.png	shows 0,0 64x56 at 21,11 64x56, 738 frames, room 512
+2d/mv/s04/OP_03/obj_m.cells	px	87	work/qa/boxes/0717.png	at 83,248 87x89, 153 frames, room 1024
+2d/mv/s04/OP_03/obj_s.cells	px	21	work/qa/boxes/0718.png	at 231,5 21x146, 1164 frames, room 1024
+2d/mv/s04/OV_01/bg1_s.screen	px	240	work/qa/boxes/0719.png	shows 0,0 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s04/OV_02/bg1_s.screen	px	128	work/qa/boxes/0720.png	shows 16,16 128x88 at 25,31 128x88, 150 frames, room 1024
+2d/mv/s04/OV_02/bg3_s.screen	px	80	work/qa/boxes/0721.png	shows 0,0 80x112 at 168,24 80x112, 138 frames, room 512
+2d/mv/s04/OV_03/bg1_s.screen	px	240	work/qa/boxes/0722.png	shows 0,24 240x144 at 0,24 240x144, 540 frames, room 1024
+2d/mv/s04/OV_03/obj_s.cells	px	19	work/qa/boxes/0723.png	at 62,31 19x68, 540 frames, room 1024
+2d/mv/s04/PLA_01_GK/bg0_s.screen	px	256	work/qa/boxes/0724.png	shows 0,0 256x192 at 0,192 256x192, 432 frames, room 1024
+2d/mv/s04/PLA_01_GK/bg1_s.screen	px	144	work/qa/boxes/0726.png	shows 0,0 144x160 at 13,31 144x160, 360 frames, room 1024
+2d/mv/s04/PLA_01_GK/bg2_s.screen	px	208	work/qa/boxes/0729.png	shows 0,0 208x144 at 25,45 208x144, 360 frames, room 1024
+2d/mv/s04/PLA_01_GK/obj_s.cells	px	223	work/qa/boxes/0730.png	at 0,21 223x165, 360 frames, room 1024
+2d/mv/s04/PLA_01_NL/bg1_2s.screen	px	208	work/qa/boxes/0731.png	shows 32,8 208x88 at 32,97 208x88, 432 frames, room 1024
+2d/mv/s04/PLA_01_NL/bg1_s.screen	px	240	work/qa/boxes/0732.png	shows 0,16 240x80 at 0,105 240x80, 432 frames, room 1024
+2d/mv/s04/PLA_01_NL/bg2_s.screen	px	80	work/qa/boxes/0734.png	shows 0,0 80x32 at 116,66 80x32, 432 frames, room 1024
+2d/mv/s04/PLA_01_NL/bg3_s.screen	px	192	work/qa/boxes/0735.png	shows 0,8 192x72 at 62,85 192x72, 432 frames, room 512
+2d/mv/s04/PLA_01_NL/obj_s.cells	px	231	work/qa/boxes/0736.png	at 15,6 231x179, 432 frames, room 1024
+2d/mv/s04/PLB_01_GK/bg0_s.screen	px	256	work/qa/boxes/0737.png	shows -64,0 256x192 at 0,0 256x192, 432 frames, room 1056
+2d/mv/s04/PLB_01_GK/bg1_s.screen	px	240	work/qa/boxes/0739.png	shows 0,16 240x160 at 10,29 240x160, 360 frames, room 1024
+2d/mv/s04/PLB_01_GK/bg2_s.screen	px	256	work/qa/boxes/0741.png	shows 0,0 256x192 at 0,192 256x192, 432 frames, room 1056
+2d/mv/s04/PLC_01_GK/bg0_s.screen	px	256	work/qa/boxes/0743.png	shows 128,0 256x192 at 0,0 256x192, 432 frames, room 1024
+2d/mv/s04/PLC_01_GK/bg1_s.screen	px	256	work/qa/boxes/0745.png	shows 0,0 256x192 at 0,192 256x192, 432 frames, room 1024
+2d/mv/s05/ED_01/bg4_s.screen	px	240	work/qa/boxes/0747.png	shows 0,8 240x48 at 10,31 240x48, 84 frames, room 1024
+2d/mv/s05/ED_01/obj_s.cells	px	188	work/qa/boxes/0748.png	at 1,102 188x55, 186 frames, room 1024
+2d/mv/s05/ED_02/bg0_s.screen	px	240	work/qa/boxes/0749.png	shows 0,0 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s05/ED_03/bg1_s.screen	px	208	work/qa/boxes/0750.png	shows 16,8 208x136 at 46,32 208x136, 105 frames, room 1024
+2d/mv/s05/ED_03/bg2_s.screen	px	96	work/qa/boxes/0751.png	shows 0,0 96x104 at 0,24 96x104, 87 frames, room 1024
+2d/mv/s05/ED_03/bg3_s.screen	px	16	work/qa/boxes/0752.png	shows 0,0 16x24 at 218,58 16x24, 105 frames, room 512
+2d/mv/s05/ED_04/obj_s.cells	px	48	work/qa/boxes/0753.png	at 200,40 48x120, 252 frames, room 1024
+2d/mv/s05/IN_01/bg0_s.screen	px	256	work/qa/boxes/0754.png	shows 256,0 256x192 at 0,0 256x192, 495 frames, room 1024
+2d/mv/s05/IN_01/bg2_s.screen	px	96	work/qa/boxes/0758.png	shows 0,8 96x104 at 1,45 96x104, 495 frames, room 1024
+2d/mv/s05/IN_01/bg3_s.screen	px	96	work/qa/boxes/0759.png	shows 0,8 96x64 at 1,77 96x64, 495 frames, room 1024
+2d/mv/s05/IN_01/bg4_s.screen	px	128	work/qa/boxes/0760.png	shows 0,0 128x96 at 1,54 128x96, 495 frames, room 1024
+2d/mv/s05/IN_01/obj_s.cells	px	56	work/qa/boxes/0761.png	at 143,38 56x106, 495 frames, room 1024
+2d/mv/s05/IN_02_a/bg0_s.screen	px	224	work/qa/boxes/0762.png	shows 0,0 224x192 at 16,0 224x192, 150 frames, room 1024
+2d/mv/s05/IN_02_a/bg1_m.screen	px	256	work/qa/boxes/0763.png	shows 0,0 256x192 at 0,192 256x192, 150 frames, room 1024
+2d/mv/s05/IN_02_a/bg1_s.screen	px	224	work/qa/boxes/0764.png	shows 0,0 224x192 at 16,0 224x192, 150 frames, room 1024
+2d/mv/s05/IN_02_a/bg2_s.screen	px	256	work/qa/boxes/0765.png	shows 0,0 256x192 at 0,0 256x192, 150 frames, room 1024
+2d/mv/s05/IN_02_a/bg4_s.screen	px	176	work/qa/boxes/0766.png	shows 0,0 176x40 at 47,74 176x40, 117 frames, room 512
+2d/mv/s05/IN_02_a/bg5_s.screen	px	238	work/qa/boxes/0769.png	shows 80,0 238x40 at 13,74 238x40, 9 frames, room 512
+2d/mv/s05/IN_02_a/obj_s.cells	px	160	work/qa/boxes/0772.png	at 48,113 160x64, 117 frames, room 1024
+2d/mv/s05/IN_03/bg0_s.screen	px	240	work/qa/boxes/0773.png	shows 0,0 240x144 at 0,24 240x144, 210 frames, room 1024
+2d/mv/s05/IN_03/bg7_s.screen	px	176	work/qa/boxes/0774.png	shows 0,8 176x96 at 50,40 176x96, 180 frames, room 1024
+2d/mv/s05/IN_03/obj_s.cells	px	229	work/qa/boxes/0775.png	at 7,27 229x144, 210 frames, room 1024
+2d/mv/s05/IN_04/bg1_s.screen	px	96	work/qa/boxes/0776.png	shows 0,0 96x144 at 0,24 96x144, 195 frames, room 1024
+2d/mv/s05/IN_05/obj_s.cells	px	247	work/qa/boxes/0777.png	at 9,0 247x192, 270 frames, room 1024
+2d/mv/s05/KNA_01/bg0_s.screen	px	208	work/qa/boxes/0778.png	shows 0,24 208x136 at 24,31 208x136, 36 frames, room 1024
+2d/mv/s05/KNA_01/obj_s.cells	px	241	work/qa/boxes/0779.png	at 8,28 241x136, 186 frames, room 1024
+2d/mv/s05/KNA_02/bg3_s.screen	px	80	work/qa/boxes/0780.png	shows 0,0 80x88 at 1,36 80x88, 96 frames, room 512
+2d/mv/s05/KNA_03_BD/bg4_s.screen	px	64	work/qa/boxes/0781.png	shows 0,8 64x80 at 27,50 64x80, 150 frames, room 512
+2d/mv/s05/KNA_03_GD/bg3_s.screen	px	32	work/qa/boxes/0782.png	shows 0,0 32x104 at 211,45 32x104, 126 frames, room 1024
+2d/mv/s05/KNA_04_BD/bg1_s.screen	px	96	work/qa/boxes/0783.png	shows 0,32 96x136 at 0,30 96x136, 141 frames, room 1024
+2d/mv/s05/KNA_04_GD/bg2_s.screen	px	80	work/qa/boxes/0784.png	shows 0,24 80x144 at 0,24 80x144, 180 frames, room 1024
+2d/mv/s05/KNA_04_GD/obj_s.cells	px	48	work/qa/boxes/0785.png	at 198,20 48x96, 129 frames, room 1024
+2d/mv/s05/KNA_06/bg2_s.screen	px	64	work/qa/boxes/0786.png	shows 0,0 64x120 at 185,32 64x120, 180 frames, room 1024
+2d/mv/s05/KNB_01/bg0_s.screen	px	224	work/qa/boxes/0787.png	shows 16,24 224x136 at 16,26 224x136, 105 frames, room 1024
+2d/mv/s05/KNB_02/bg2_s.screen	px	224	work/qa/boxes/0788.png	shows 16,0 224x144 at 16,24 224x144, 180 frames, room 1024
+2d/mv/s05/KNB_02/bg3_s.screen	px	128	work/qa/boxes/0789.png	shows 0,24 128x96 at 0,24 128x96, 156 frames, room 1024
+2d/mv/s05/KNB_03/obj_s.cells	px	236	work/qa/boxes/0790.png	at 6,31 236x72, 150 frames, room 1024
+2d/mv/s05/KNB_04_BD/bg2_s.screen	px	80	work/qa/boxes/0791.png	shows 0,24 80x128 at 168,24 80x128, 126 frames, room 512
+2d/mv/s05/KNB_04_GD/bg1_s.screen	px	80	work/qa/boxes/0792.png	shows 0,24 80x128 at 168,24 80x128, 126 frames, room 512
+2d/mv/s05/KNB_04_GD/obj_s.cells	px	81	work/qa/boxes/0793.png	at 30,69 81x55, 150 frames, room 1024
+2d/mv/s05/KNB_05_BD/obj_s.cells	px	64	work/qa/boxes/0794.png	at 10,33 64x88, 240 frames, room 1024
+2d/mv/s05/KNB_06/bg2_s.screen	px	64	work/qa/boxes/0795.png	shows 0,0 64x112 at 185,32 64x112, 180 frames, room 1024
+2d/mv/s05/KNC_02/obj_s.cells	px	232	work/qa/boxes/0796.png	at 23,29 232x119, 21 frames, room 1024
+2d/mv/s05/KNC_03_BD/bg2_s.screen	px	64	work/qa/boxes/0797.png	shows 0,24 64x104 at 181,31 64x104, 69 frames, room 512
+2d/mv/s05/KNC_03_BD/obj_s.cells	px	88	work/qa/boxes/0798.png	at 10,12 88x112, 105 frames, room 1024
+2d/mv/s05/KNC_03_GD/bg1_s.screen	px	80	work/qa/boxes/0799.png	shows 0,24 80x112 at 173,24 80x112, 69 frames, room 512
+2d/mv/s05/KNC_04_BD/bg2_s.screen	px	48	work/qa/boxes/0800.png	shows 0,0 48x104 at 3,43 48x104, 150 frames, room 1024
+2d/mv/s05/OP_01/bg0_m.screen	px	112	work/qa/boxes/0801.png	shows 0,0 112x192 at 132,192 112x192, 303 frames, room 1024
+2d/mv/s05/OP_01/bg0_s.screen	px	112	work/qa/boxes/0802.png	shows 0,0 112x96 at 130,0 112x96, 1050 frames, room 1024
+2d/mv/s05/OP_01/bg1_m.screen	px	160	work/qa/boxes/0803.png	shows 0,0 160x192 at 0,192 160x192, 213 frames, room 512
+2d/mv/s05/OP_01/bg2_s.screen	px	96	work/qa/boxes/0804.png	shows 0,0 96x24 at 101,103 96x24, 918 frames, room 1024
+2d/mv/s05/OP_01/bg3_s.screen	px	128	work/qa/boxes/0805.png	shows 0,0 128x192 at 0,0 128x192, 753 frames, room 512
+2d/mv/s05/OP_01/obj_m.cells	px	16	work/qa/boxes/0806.png	at 20,202 16x88, 177 frames, room 1024
+2d/mv/s05/OP_01/obj_s.cells	px	32	work/qa/boxes/0807.png	at 32,45 32x48, 423 frames, room 1024
+2d/mv/s05/OP_02/bg0_m.screen	px	256	work/qa/boxes/0808.png	shows 0,0 256x192 at 0,192 256x192, 192 frames, room 1024
+2d/mv/s05/OP_02/bg1_m.screen	px	256	work/qa/boxes/0809.png	shows 0,0 256x192 at 0,192 256x192, 3 frames, room 1024
+2d/mv/s05/OP_02/bg1_s.screen	px	128	work/qa/boxes/0810.png	shows 0,0 128x96 at 0,0 128x96, 525 frames, room 1024
+2d/mv/s05/OP_02/obj_m.cells	px	36	work/qa/boxes/0811.png	at 108,207 36x170, 192 frames, room 1024
+2d/mv/s05/OP_02/obj_s.cells	px	204	work/qa/boxes/0812.png	at 40,8 204x164, 603 frames, room 1024
+2d/mv/s05/OV_01/bg0_s.screen	px	240	work/qa/boxes/0813.png	shows 0,32 240x136 at 0,31 240x136, 450 frames, room 1024
+2d/mv/s05/OV_01/obj_s.cells	px	18	work/qa/boxes/0815.png	at 56,31 18x90, 300 frames, room 1024
+2d/mv/s05/PLA_01_GK/bg0_m.screen	px	256	work/qa/boxes/0816.png	shows 0,0 256x192 at 0,192 256x192, 285 frames, room 1024
+2d/mv/s05/PLA_01_GK/bg0_s.screen	px	240	work/qa/boxes/0817.png	shows 0,0 240x64 at 4,17 240x64, 96 frames, room 512
+2d/mv/s05/PLA_01_GK/bg4_s.screen	px	256	work/qa/boxes/0820.png	shows 0,0 256x192 at 0,0 256x192, 285 frames, room 1024
+2d/mv/s05/PLA_01_NL/bg0_s.screen	px	144	work/qa/boxes/0829.png	shows 0,0 144x88 at 67,89 144x88, 153 frames, room 1024
+2d/mv/s05/PLA_01_NL/obj_s.cells	px	203	work/qa/boxes/0830.png	at 39,36 203x154, 153 frames, room 1024
+2d/mv/s05/PLB_01_GK/bg1_s.screen	px	64	work/qa/boxes/0831.png	shows 16,32 64x96 at 114,61 64x96, 150 frames, room 1024
+2d/mv/s05/PLB_01_GK/obj_s.cells	px	177	work/qa/boxes/0832.png	at 66,6 177x182, 171 frames, room 1024
+2d/mv/s05/PLB_01_KT/bg0_s.screen	px	80	work/qa/boxes/0833.png	shows 0,0 80x128 at 103,32 80x128, 171 frames, room 1024
+2d/mv/s05/PLB_01_NL/bg2_s.screen	px	48	work/qa/boxes/0834.png	shows 0,0 48x120 at 18,12 48x120, 171 frames, room 512
+2d/mv/s05/PLC_01_GK/obj_s.cells	px	206	work/qa/boxes/0835.png	at 15,29 206x147, 285 frames, room 1024
+2d/mv/s05/PLC_01_KT/bg0_s.screen	px	144	work/qa/boxes/0836.png	shows 0,16 144x152 at 61,40 144x152, 276 frames, room 1024
+2d/mv/s05/PLC_01_NL/bg0_s.screen	px	240	work/qa/boxes/0837.png	shows 16,8 240x184 at 16,8 240x184, 210 frames, room 512
+2d/mv/s05/PLC_01_NL/bg1_s.screen	px	176	work/qa/boxes/0838.png	shows 0,16 176x88 at 43,44 176x88, 210 frames, room 1024
+2d/mv/s06/ED_01/bg0_s.screen	px	240	work/qa/boxes/0839.png	shows 0,0 240x144 at 0,24 240x144, 93 frames, room 1024
+2d/mv/s06/ED_01/bg1_s.screen	px	48	work/qa/boxes/0840.png	shows 0,0 48x88 at 205,32 48x88, 93 frames, room 1024
+2d/mv/s06/ED_01/bg2_s.screen	px	176	work/qa/boxes/0841.png	shows 0,0 176x56 at 25,129 176x56, 93 frames, room 512
+2d/mv/s06/ED_02/bg0_s.screen	px	240	work/qa/boxes/0842.png	shows 0,0 240x144 at 0,24 240x144, 153 frames, room 1024
+2d/mv/s06/ED_02/bg1_s.screen	px	240	work/qa/boxes/0843.png	shows 0,0 240x72 at 9,109 240x72, 153 frames, room 1024
+2d/mv/s06/ED_03/bg1_s.screen	px	80	work/qa/boxes/0844.png	shows 0,0 80x104 at 0,24 80x104, 90 frames, room 1024
+2d/mv/s06/ED_03/obj_s.cells	px	14	work/qa/boxes/eye/s06_ED_03.png	by eye: tilted ワー between two burst lines at 114,26 14x24, 15 frames at a time in two places, 15 frames, room 1024
+2d/mv/s06/ED_04/bg2_s.screen	px	80	work/qa/boxes/0846.png	shows 0,0 80x136 at 170,24 80x136, 177 frames, room 1024
+2d/mv/s06/ED_05/obj_s.cells	px	164	work/qa/boxes/0847.png	at 71,42 164x88, 183 frames, room 1024
+2d/mv/s06/IN_01/bg0_s.screen	px	240	work/qa/boxes/0848.png	shows 64,0 240x192 at 15,0 240x192, 300 frames, room 1024
+2d/mv/s06/IN_02_a/bg0_s.screen	px	176	work/qa/boxes/0850.png	shows 0,0 176x192 at 65,0 176x192, 159 frames, room 1024
+2d/mv/s06/IN_02_a/bg4_s.screen	px	160	work/qa/boxes/0851.png	shows 0,0 160x48 at 48,74 160x48, 105 frames, room 512
+2d/mv/s06/IN_02_a/bg5_s.screen	px	238	work/qa/boxes/0855.png	shows -142,0 238x40 at 13,74 238x40, 9 frames, room 512
+2d/mv/s06/IN_04/bg2_s.screen	px	16	work/qa/boxes/0859.png	shows 0,0 16x120 at 211,29 16x120, 147 frames, room 1024
+2d/mv/s06/IN_05/bg0_s.screen	px	240	work/qa/boxes/0860.png	shows 0,0 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s06/IN_05/bg1_s.screen	px	80	work/qa/boxes/0861.png	shows 0,0 80x96 at 22,40 80x96, 180 frames, room 1024
+2d/mv/s06/IN_05/bg2_s.screen	px	80	work/qa/boxes/0862.png	shows 0,0 80x104 at 22,35 80x104, 180 frames, room 1024
+2d/mv/s06/IN_05/bg3_s.screen	px	80	work/qa/boxes/0863.png	shows 0,0 80x96 at 22,35 80x96, 180 frames, room 1024
+2d/mv/s06/KNA_01/bg2_s.screen	px	112	work/qa/boxes/0864.png	shows 0,0 112x112 at 13,46 112x112, 105 frames, room 1024
+2d/mv/s06/KNA_01/bg5_s.screen	px	64	work/qa/boxes/0865.png	shows 0,0 64x136 at 188,25 64x136, 180 frames, room 512
+2d/mv/s06/KNA_01/bg6_s.screen	px	64	work/qa/boxes/0866.png	shows 0,0 64x120 at 190,27 64x120, 180 frames, room 512
+2d/mv/s06/KNA_03/obj_s.cells	px	16	work/qa/boxes/0867.png	at 223,43 16x104, 111 frames, room 1024
+2d/mv/s06/KNA_04/obj_s.cells	px	96	work/qa/boxes/0868.png	at 119,44 96x126, 111 frames, room 1024
+2d/mv/s06/KNA_05_BD/bg1_s.screen	px	240	work/qa/boxes/0869.png	shows 0,0 240x64 at 0,66 240x64, 102 frames, room 1024
+2d/mv/s06/KNA_05_BD/obj_s.cells	px	58	work/qa/boxes/0870.png	at 9,38 58x80, 150 frames, room 1024
+2d/mv/s06/KNA_05_GD/bg1_s.screen	px	64	work/qa/boxes/0871.png	shows 0,0 64x144 at 5,24 64x144, 102 frames, room 1024
+2d/mv/s06/KNA_05_GD/bg3_s.screen	px	176	work/qa/boxes/0872.png	shows 0,8 176x48 at 67,120 176x48, 105 frames, room 512
+2d/mv/s06/KNA_05_GD/obj_s.cells	px	43	work/qa/boxes/0875.png	at 7,31 43x91, 153 frames, room 1024
+2d/mv/s06/KNA_07/bg0_s.screen	px	240	work/qa/boxes/0876.png	shows 0,0 240x144 at 0,24 240x144, 93 frames, room 1024
+2d/mv/s06/KNA_07/bg1_s.screen	px	32	work/qa/boxes/0877.png	shows 0,8 32x32 at 218,43 32x32, 93 frames, room 1024
+2d/mv/s06/KNB_01/obj_s.cells	px	236	work/qa/boxes/0878.png	at 20,35 236x128, 300 frames, room 1024
+2d/mv/s06/KNB_02/bg0_s.screen	px	240	work/qa/boxes/0879.png	shows 0,0 240x144 at 0,24 240x144, 156 frames, room 1024
+2d/mv/s06/KNB_05_GD/bg1_s.screen	px	64	work/qa/boxes/0880.png	shows 0,0 64x128 at 14,25 64x128, 90 frames, room 1024
+2d/mv/s06/KNC_01/bg3_s.screen	px	240	work/qa/boxes/0881.png	shows 0,0 240x128 at 10,31 240x128, 150 frames, room 512
+2d/mv/s06/KNC_03/bg3_s.screen	px	240	work/qa/boxes/0882.png	shows 0,8 240x40 at 0,30 240x40, 180 frames, room 512
+2d/mv/s06/KNC_04_GD/bg1_s.screen	px	64	work/qa/boxes/0883.png	shows 0,0 64x136 at 8,27 64x136, 105 frames, room 1024
+2d/mv/s06/OP_01/bg0_m.screen	px	64	work/qa/boxes/0884.png	shows 0,0 64x176 at 175,200 64x176, 399 frames, room 512
+2d/mv/s06/OP_01/bg0_s.screen	px	256	work/qa/boxes/0885.png	shows 0,0 256x72 at 0,0 256x72, 1140 frames, room 1024
+2d/mv/s06/OP_01/bg1_m.screen	px	176	work/qa/boxes/0886.png	shows 0,0 176x128 at 0,251 176x128, 123 frames, room 1024
+2d/mv/s06/OP_01/bg1_s.screen	px	256	work/qa/boxes/0887.png	shows 0,0 256x120 at 0,72 256x120, 963 frames, room 1024
+2d/mv/s06/OP_01/obj_m.cells	px	160	work/qa/boxes/0888.png	at 0,192 160x88, 273 frames, room 1024
+2d/mv/s06/OP_01/obj_s.cells	px	100	work/qa/boxes/0889.png	at 148,76 100x109, 963 frames, room 1024
+2d/mv/s06/OP_02/bg0_m.screen	px	256	work/qa/boxes/0890.png	shows 0,0 256x192 at 0,192 256x192, 228 frames, room 1024
+2d/mv/s06/OP_02/bg0_s.screen	px	112	work/qa/boxes/0891.png	shows 0,0 112x192 at 139,0 112x192, 1095 frames, room 1024
+2d/mv/s06/OP_02/bg1_m.screen	px	256	work/qa/boxes/0892.png	shows 0,0 256x192 at 0,192 256x192, 153 frames, room 1024
+2d/mv/s06/OP_02/bg1_s.screen	px	160	work/qa/boxes/0893.png	shows 0,0 160x104 at 0,0 160x104, 858 frames, room 1024
+2d/mv/s06/OP_02/obj_s.cells	px	69	work/qa/boxes/0894.png	at 6,2 69x143, 828 frames, room 1024
+2d/mv/s06/OV_01/bg0_s.screen	px	240	work/qa/boxes/0895.png	shows 0,0 240x144 at 0,24 240x144, 300 frames, room 1024
+2d/mv/s06/OV_01/obj_s.cells	px	19	work/qa/boxes/0896.png	at 57,29 19x100, 330 frames, room 1024
+2d/mv/s06/PLA_01_GK/bg0_m.screen	px	256	work/qa/boxes/0897.png	shows 0,0 256x192 at 0,192 256x192, 177 frames, room 1024
+2d/mv/s06/PLA_01_GK/bg0_s.screen	px	256	work/qa/boxes/0898.png	shows 0,0 256x192 at 0,0 256x192, 177 frames, room 1024
+2d/mv/s06/PLA_01_GK/bg10_s.screen	px	240	work/qa/boxes/0899.png	shows 16,0 240x64 at 14,91 240x64, 174 frames, room 512
+2d/mv/s06/PLA_01_GK/obj_s.cells	px	160	work/qa/boxes/0900.png	at 1,21 160x64, 177 frames, room 1024
+2d/mv/s06/PLB_01_GK/obj_s.cells	px	160	work/qa/boxes/0901.png	at 6,19 160x129, 144 frames, room 1024
+2d/mv/s06/PLB_01_NL/bg3_s.screen	px	144	work/qa/boxes/0902.png	shows 0,0 144x96 at 7,31 144x96, 30 frames, room 512
+2d/mv/s06/PLC_01_GK/obj_s.cells	px	241	work/qa/boxes/0903.png	at 14,48 241x137, 222 frames, room 1024
+2d/mv/s07/ED_01/bg0_s.screen	px	240	work/qa/boxes/0904.png	shows 0,0 240x144 at 0,24 240x144, 120 frames, room 1024
+2d/mv/s07/ED_02/bg3_s.screen	px	96	work/qa/boxes/0905.png	shows 0,0 96x128 at 144,24 96x128, 90 frames, room 1024
+2d/mv/s07/ED_03/bg3_s.screen	px	96	work/qa/boxes/0906.png	shows 0,0 96x72 at 148,24 96x72, 240 frames, room 512
+2d/mv/s07/ED_04/bg1_s.screen	px	96	work/qa/boxes/0907.png	shows 0,0 96x104 at 0,24 96x104, 108 frames, room 1024
+2d/mv/s07/ED_05/bg1_s.screen	px	96	work/qa/boxes/0908.png	shows 0,0 96x136 at 0,24 96x136, 180 frames, room 512
+2d/mv/s07/IN_02_a/bg4_s.screen	px	160	work/qa/boxes/0909.png	shows 0,0 160x64 at 52,74 160x64, 93 frames, room 512
+2d/mv/s07/IN_02_a/bg5_s.screen	px	233	work/qa/boxes/0912.png	shows -105,0 233x64 at 13,74 233x64, 9 frames, room 512
+2d/mv/s07/IN_03/obj_s.cells	px	48	work/qa/boxes/0915.png	at 15,37 48x120, 150 frames, room 1024
+2d/mv/s07/IN_04/bg1_s.screen	px	176	work/qa/boxes/0916.png	shows 0,16 176x48 at 39,25 176x48, 189 frames, room 1024
+2d/mv/s07/IN_04_b/bg0_s.screen	px	240	work/qa/boxes/0917.png	shows 0,0 240x144 at 0,24 240x144, 126 frames, room 1024
+2d/mv/s07/KNA_01_BD/obj_s.cells	px	232	work/qa/boxes/0918.png	at 14,31 232x124, 150 frames, room 1024
+2d/mv/s07/KNA_01_GD/bg1_s.screen	px	96	work/qa/boxes/0919.png	shows 0,8 96x88 at 146,31 96x88, 240 frames, room 1024
+2d/mv/s07/KNA_02_BD/bg2_s.screen	px	240	work/qa/boxes/0920.png	shows 0,8 240x40 at 1,31 240x40, 132 frames, room 1024
+2d/mv/s07/KNA_02_GD/obj_s.cells	px	48	work/qa/boxes/0921.png	at 15,24 48x80, 150 frames, room 1024
+2d/mv/s07/KNA_03_BD/obj_s.cells	px	146	work/qa/boxes/0922.png	at 15,32 146x116, 90 frames, room 1024
+2d/mv/s07/KNB_02/bg2_s.screen	px	48	work/qa/boxes/0923.png	shows 0,0 48x64 at 0,24 48x64, 240 frames, room 512
+2d/mv/s07/KNB_02/obj_s.cells	px	64	work/qa/boxes/0924.png	at 0,24 64x72, 129 frames, room 1024
+2d/mv/s07/KNB_03/bg4_s.screen	px	64	work/qa/boxes/0925.png	shows 0,0 64x112 at 0,24 64x112, 165 frames, room 512
+2d/mv/s07/KNB_04_BD/bg1_s.screen	px	208	work/qa/boxes/0926.png	shows 0,0 208x48 at 13,136 208x48, 129 frames, room 1024
+2d/mv/s07/KNC_01/bg3_s.screen	px	80	work/qa/boxes/0927.png	shows 0,0 80x112 at 164,24 80x112, 108 frames, room 1024
+2d/mv/s07/KNC_02_GD/bg1_s.screen	px	80	work/qa/boxes/0928.png	shows 0,8 80x72 at 166,31 80x72, 240 frames, room 1024
+2d/mv/s07/KNC_02_GD/bg2_s.screen	px	48	work/qa/boxes/0930.png	shows 0,8 48x80 at 48,16 48x80, 240 frames, room 512
+2d/mv/s07/KNC_03_BD/bg1_s.screen	px	240	work/qa/boxes/0932.png	shows 0,0 240x144 at 6,24 240x144, 138 frames, room 1024
+2d/mv/s07/KNC_03_BD/obj_s.cells	px	32	work/qa/boxes/0933.png	at 8,90 32x40, 138 frames, room 1024
+2d/mv/s07/OP_01/bg0_m.screen	px	112	work/qa/boxes/0934.png	shows 0,0 112x184 at 143,192 112x184, 552 frames, room 1024
+2d/mv/s07/OP_01/bg0_s.screen	px	128	work/qa/boxes/0935.png	shows 0,0 128x120 at 119,4 128x120, 1272 frames, room 1024
+2d/mv/s07/OP_01/bg1_m.screen	px	160	work/qa/boxes/0936.png	shows 0,0 160x88 at 0,192 160x88, 165 frames, room 512
+2d/mv/s07/OP_01/bg1_s.screen	px	112	work/qa/boxes/0937.png	shows 0,0 112x176 at 89,16 112x176, 1182 frames, room 1024
+2d/mv/s07/OP_01/bg2_m.screen	px	160	work/qa/boxes/0938.png	shows 0,0 160x88 at 0,192 160x88, 300 frames, room 512
+2d/mv/s07/OP_01/bg4_s.screen	px	112	work/qa/boxes/0939.png	shows 0,16 112x152 at 0,40 112x152, 795 frames, room 1024
+2d/mv/s07/OP_01/obj_m.cells	px	32	work/qa/boxes/0940.png	at 100,250 32x24, 189 frames, room 1024
+2d/mv/s07/OP_01/obj_s.cells	px	32	work/qa/boxes/0941.png	at 216,128 32x64, 1065 frames, room 1024
+2d/mv/s07/OP_02/bg0_m.screen	px	160	work/qa/boxes/0942.png	shows 16,0 160x192 at 86,192 160x192, 225 frames, room 512
+2d/mv/s07/OP_02/bg0_s.screen	px	256	work/qa/boxes/0943.png	shows 0,0 256x192 at 0,0 256x192, 855 frames, room 1024
+2d/mv/s07/OP_02/bg1_s.screen	px	80	work/qa/boxes/0944.png	shows 0,0 80x112 at 174,2 80x112, 33 frames, room 1024
+2d/mv/s07/OP_02/bg2_m.screen	px	176	work/qa/boxes/0945.png	shows 0,0 176x192 at 70,192 176x192, 435 frames, room 512
+2d/mv/s07/OP_02/bg2_s.screen	px	80	work/qa/boxes/0946.png	shows 0,8 80x64 at 0,8 80x64, 765 frames, room 1024
+2d/mv/s07/OP_02/bg3_m.screen	px	112	work/qa/boxes/0947.png	shows 16,0 112x192 at 16,192 112x192, 165 frames, room 1024
+2d/mv/s07/OP_02/bg3_s.screen	px	64	work/qa/boxes/0948.png	shows 0,0 64x64 at 81,0 64x64, 681 frames, room 1024
+2d/mv/s07/OP_02/bg4_m.screen	px	112	work/qa/boxes/0949.png	shows 16,0 112x192 at 16,192 112x192, 180 frames, room 1024
+2d/mv/s07/OP_02/obj_m.cells	px	100	work/qa/boxes/0950.png	at 0,213 100x114, 240 frames, room 1024
+2d/mv/s07/OP_02/obj_s.cells	px	212	work/qa/boxes/0951.png	at 14,14 212x152, 705 frames, room 1024
+2d/mv/s07/OP_03/bg0_m.screen	px	144	work/qa/boxes/0952.png	shows 0,0 144x192 at 85,192 144x192, 210 frames, room 1024
+2d/mv/s07/OP_03/bg0_s.screen	px	256	work/qa/boxes/0953.png	shows 0,0 256x192 at 0,0 256x192, 738 frames, room 1024
+2d/mv/s07/OP_03/bg1_m.screen	px	112	work/qa/boxes/0954.png	shows 0,0 112x192 at 0,192 112x192, 135 frames, room 512
+2d/mv/s07/OP_03/bg1_s.screen	px	112	work/qa/boxes/0955.png	shows 0,0 112x80 at 30,108 112x80, 30 frames, room 1024
+2d/mv/s07/OP_03/bg2_m.screen	px	256	work/qa/boxes/0956.png	shows 0,0 256x192 at 0,192 256x192, 258 frames, room 1024
+2d/mv/s07/OP_03/bg2_s.screen	px	96	work/qa/boxes/0957.png	shows 0,8 96x80 at 3,58 96x80, 30 frames, room 1024
+2d/mv/s07/OP_03/obj_m.cells	px	80	work/qa/boxes/0958.png	at 171,192 80x184, 285 frames, room 1024
+2d/mv/s07/OV_01/bg0_s.screen	px	240	work/qa/boxes/0959.png	shows 176,0 240x144 at 3,24 240x144, 417 frames, room 1024
+2d/mv/s07/OV_02/bg0_s.screen	px	240	work/qa/boxes/0960.png	shows 0,0 240x144 at 0,24 240x144, 384 frames, room 1024
+2d/mv/s07/OV_03/obj_s.cells	px	16	work/qa/boxes/0961.png	at 62,39 16x56, 360 frames, room 1024
+2d/mv/s07/PLA_01_GK/bg6_s.screen	px	224	work/qa/boxes/0962.png	shows 0,8 224x88 at 11,35 224x88, 144 frames, room 512
+2d/mv/s07/PLA_01_GK/obj_s.cells	px	64	work/qa/boxes/0963.png	at 0,0 64x48, 45 frames, room 1024
+2d/mv/s07/PLA_01_NL/bg6_s.screen	px	208	work/qa/boxes/0964.png	shows 0,0 208x48 at 17,129 208x48, 216 frames, room 512
+2d/mv/s07/PLA_01_NL/obj_s.cells	px	96	work/qa/boxes/0965.png	at 42,4 96x54, 216 frames, room 1024
+2d/mv/s07/PLB_01_GK/bg3_s.screen	px	64	work/qa/boxes/0966.png	shows 0,8 64x80 at 6,108 64x80, 84 frames, room 1024
+2d/mv/s07/PLB_01_GK/bg4_s.screen	px	208	work/qa/boxes/0967.png	shows 0,0 208x56 at 19,19 208x56, 84 frames, room 512
+2d/mv/s07/PLB_01_NL/bg1_s.screen	px	64	work/qa/boxes/0968.png	shows 0,0 64x104 at 15,81 64x104, 156 frames, room 1024
+2d/mv/s07/PLB_01_NL/obj_s.cells	px	193	work/qa/boxes/0969.png	at 32,25 193x107, 156 frames, room 1024
+2d/mv/s07/PLC_01_GK/obj_s.cells	px	208	work/qa/boxes/0970.png	at 23,0 208x189, 135 frames, room 1024
+2d/mv/s07/PLC_01_NL/bg2_s.screen	px	224	work/qa/boxes/0971.png	shows 0,0 224x80 at 14,18 224x80, 60 frames, room 512
+2d/mv/s08/ED_04/bg2_s.screen	px	112	work/qa/boxes/0972.png	shows 0,0 112x48 at 77,73 112x48, 93 frames, room 1024
+2d/mv/s08/ED_04/bg3_s.screen	px	240	work/qa/boxes/0973.png	shows 0,0 240x56 at 6,101 240x56, 87 frames, room 1024
+2d/mv/s08/ED_05/bg1_s.screen	px	64	work/qa/boxes/0974.png	shows 0,0 64x136 at 0,24 64x136, 108 frames, room 1024
+2d/mv/s08/ED_06/bg2_s.screen	px	48	work/qa/boxes/0975.png	shows 0,0 48x104 at 194,24 48x104, 225 frames, room 512
+2d/mv/s08/IN_02_b/bg0_s.screen	px	192	work/qa/boxes/0976.png	shows 0,0 192x40 at 32,84 192x40, 192 frames, room 512
+2d/mv/s08/IN_02_b/bg1_s.screen	px	248	work/qa/boxes/0979.png	shows 96,0 248x40 at 8,84 248x40, 9 frames, room 512
+2d/mv/s08/IN_03/bg1_s.screen	px	80	work/qa/boxes/0982.png	shows 16,0 80x144 at 15,24 80x144, 120 frames, room 512
+2d/mv/s08/KNA_01/obj_s.cells	px	61	work/qa/boxes/0983.png	at 194,30 61x82, 177 frames, room 1024
+2d/mv/s08/KNA_02/obj_s.cells	px	256	work/qa/boxes/0984.png	at 0,43 256x135, 87 frames, room 1024
+2d/mv/s08/KNA_03/bg3_s.screen	px	240	work/qa/boxes/0985.png	shows 0,8 240x136 at 5,28 240x136, 180 frames, room 512
+2d/mv/s08/KNA_07/obj_s.cells	px	64	work/qa/boxes/0986.png	at 46,31 64x136, 126 frames, room 1024
+2d/mv/s08/KNB_01/obj_s.cells	px	155	work/qa/boxes/0987.png	at 90,34 155x132, 120 frames, room 1024
+2d/mv/s08/KNB_03/bg0_s.screen	px	240	work/qa/boxes/0988.png	shows 0,0 240x104 at 0,24 240x104, 150 frames, room 1024
+2d/mv/s08/KNB_03/bg1_s.screen	px	240	work/qa/boxes/0989.png	shows 0,0 240x64 at 12,122 240x64, 150 frames, room 512
+2d/mv/s08/KNB_04/obj_s.cells	px	64	work/qa/boxes/0990.png	at 192,35 64x120, 150 frames, room 1024
+2d/mv/s08/KNB_05/bg2_s.screen	px	224	work/qa/boxes/0991.png	shows 0,0 224x88 at 14,96 224x88, 150 frames, room 1024
+2d/mv/s08/KNB_06_BD/bg1_s.screen	px	224	work/qa/boxes/0992.png	shows 16,0 224x144 at 17,24 224x144, 150 frames, room 1024
+2d/mv/s08/KNB_06_GD/bg1_s.screen	px	96	work/qa/boxes/0993.png	shows 0,0 96x112 at 156,24 96x112, 120 frames, room 512
+2d/mv/s08/KNB_07_BD/obj_s.cells	px	64	work/qa/boxes/0994.png	at 184,24 64x104, 108 frames, room 1024
+2d/mv/s08/KNB_07_GD/obj_s.cells	px	145	work/qa/boxes/0995.png	at 103,24 145x160, 150 frames, room 1024
+2d/mv/s08/KNB_08_BD/bg1_s.screen	px	80	work/qa/boxes/0996.png	shows 0,0 80x128 at 0,24 80x128, 60 frames, room 1024
+2d/mv/s08/KNC_02/bg1_s.screen	px	96	work/qa/boxes/0997.png	shows 0,0 96x176 at 85,8 96x176, 159 frames, room 512
+2d/mv/s08/KNC_02/bg2_s.screen	px	48	work/qa/boxes/0998.png	shows 0,0 48x56 at 192,24 48x56, 129 frames, room 1024
+2d/mv/s08/KNC_03/bg2_s.screen	px	112	work/qa/boxes/0999.png	shows 0,0 112x144 at 136,24 112x144, 102 frames, room 512
+2d/mv/s08/KNC_04_BD/bg1_s.screen	px	64	work/qa/boxes/1000.png	shows 0,0 64x144 at 189,24 64x144, 78 frames, room 1024
+2d/mv/s08/KNC_05_BD/obj_s.cells	px	176	work/qa/boxes/1001.png	at 65,14 176x48, 150 frames, room 1024
+2d/mv/s08/KNC_05_GD/bg2_s.screen	px	176	work/qa/boxes/1002.png	shows 0,0 176x40 at 40,23 176x40, 150 frames, room 1024
+2d/mv/s08/KND_01/bg1_s.screen	px	96	work/qa/boxes/1003.png	shows 0,0 96x88 at 0,24 96x88, 96 frames, room 1024
+2d/mv/s08/KND_01/bg3_s.screen	px	256	work/qa/boxes/1004.png	shows 0,0 256x64 at 0,119 256x64, 96 frames, room 512
+2d/mv/s08/KND_02/bg0_s.screen	px	144	work/qa/boxes/1005.png	shows 0,0 144x112 at 0,24 144x112, 105 frames, room 1024
+2d/mv/s08/KND_03/obj_s.cells	px	240	work/qa/boxes/1006.png	at 4,112 240x72, 240 frames, room 1024
+2d/mv/s08/KND_04_GD/bg1_s.screen	px	96	work/qa/boxes/1007.png	shows 0,8 96x104 at 145,62 96x104, 108 frames, room 1024
+2d/mv/s08/KND_05_BD/obj_s.cells	px	64	work/qa/boxes/1008.png	at 184,24 64x104, 108 frames, room 1024
+2d/mv/s08/KND_05_GD/obj_s.cells	px	145	work/qa/boxes/1009.png	at 103,24 145x168, 450 frames, room 1024
+2d/mv/s08/OP_01/bg0_m.screen	px	128	work/qa/boxes/1010.png	shows 0,0 128x192 at 115,192 128x192, 465 frames, room 512
+2d/mv/s08/OP_01/bg0_s.screen	px	256	work/qa/boxes/1011.png	shows 0,0 256x88 at 0,0 256x88, 1137 frames, room 1024
+2d/mv/s08/OP_01/bg1_m.screen	px	112	work/qa/boxes/1012.png	shows 16,0 112x192 at 16,192 112x192, 285 frames, room 1024
+2d/mv/s08/OP_01/bg3_s.screen	px	64	work/qa/boxes/1013.png	shows 0,0 64x96 at 0,92 64x96, 756 frames, room 512
+2d/mv/s08/OP_01/obj_m.cells	px	96	work/qa/boxes/1014.png	at 84,228 96x144, 150 frames, room 1024
+2d/mv/s08/OP_01/obj_s.cells	px	165	work/qa/boxes/1015.png	at 25,30 165x159, 1005 frames, room 1024
+2d/mv/s08/OP_02/bg0_m.screen	px	144	work/qa/boxes/1016.png	shows 0,0 144x192 at 100,192 144x192, 495 frames, room 512
+2d/mv/s08/OP_02/bg0_s.screen	px	256	work/qa/boxes/1017.png	shows 0,0 256x192 at 0,0 256x192, 198 frames, room 1024
+2d/mv/s08/OP_02/bg1_m.screen	px	112	work/qa/boxes/1018.png	shows 16,0 112x192 at 16,192 112x192, 201 frames, room 1024
+2d/mv/s08/OP_02/bg2_s.screen	px	128	work/qa/boxes/1019.png	shows 0,8 128x112 at 123,75 128x112, 600 frames, room 1024
+2d/mv/s08/OP_02/obj_m.cells	px	32	work/qa/boxes/1020.png	at 137,246 32x48, 495 frames, room 1024
+2d/mv/s08/OP_02/obj_s.cells	px	249	work/qa/boxes/1021.png	at 0,0 249x104, 1014 frames, room 1024
+2d/mv/s08/OP_03/bg0_s.screen	px	128	work/qa/boxes/1022.png	shows 0,0 128x192 at 121,0 128x192, 1020 frames, room 1024
+2d/mv/s08/OP_03/bg1_m.screen	px	240	work/qa/boxes/1023.png	shows 0,0 240x184 at 1,197 240x184, 183 frames, room 1024
+2d/mv/s08/OP_03/bg1_s.screen	px	128	work/qa/boxes/1024.png	shows 0,0 128x48 at 2,0 128x48, 750 frames, room 1024
+2d/mv/s08/OP_03/bg2_s.screen	px	144	work/qa/boxes/1025.png	shows 0,0 144x80 at 1,41 144x80, 618 frames, room 1024
+2d/mv/s08/OP_03/obj_s.cells	px	114	work/qa/boxes/1026.png	at 8,5 114x185, 693 frames, room 1024
+2d/mv/s08/OV_01/bg2_s.screen	px	64	work/qa/boxes/1027.png	shows 0,0 64x120 at 0,24 64x120, 162 frames, room 1024
+2d/mv/s08/OV_04/obj_s.cells	px	17	work/qa/boxes/1028.png	at 54,32 17x96, 333 frames, room 1024
+2d/mv/s08/PLA_01_KT/bg26_s.screen	px	240	work/qa/boxes/1029.png	shows 0,8 240x72 at 7,94 240x72, 72 frames, room 512
+2d/mv/s08/PLA_01_KT/bg27_s.screen	px	224	work/qa/boxes/1030.png	shows 0,8 224x64 at 17,117 224x64, 93 frames, room 512
+2d/mv/s08/PLA_01_KT/obj_s.cells	px	142	work/qa/boxes/1031.png	at 74,57 142x66, 108 frames, room 1024
+2d/mv/s09/ED_01/bg1_s.screen	px	240	work/qa/boxes/1032.png	shows 0,0 240x120 at 0,24 240x120, 210 frames, room 1024
+2d/mv/s09/ED_03/bg0_s.screen	px	112	work/qa/boxes/1033.png	shows 128,0 112x72 at 128,24 112x72, 240 frames, room 1024
+2d/mv/s09/ED_04/bg1_s.screen	px	224	work/qa/boxes/1035.png	shows 0,32 224x88 at 0,77 224x88, 240 frames, room 1024
+2d/mv/s09/ED_04/obj_s.cells	px	147	work/qa/boxes/1037.png	at 104,24 147x113, 36 frames, room 1024
+2d/mv/s09/ED_05/bg3_s.screen	px	80	work/qa/boxes/1038.png	shows 0,8 80x96 at 1,46 80x96, 72 frames, room 1024
+2d/mv/s09/ED_06/bg0_s.screen	px	240	work/qa/boxes/1039.png	shows 0,0 240x24 at 0,24 240x24, 180 frames, room 1024
+2d/mv/s09/ED_06/bg2_s.screen	px	128	work/qa/boxes/1040.png	shows 0,0 128x136 at 117,15 128x136, 180 frames, room 512
+2d/mv/s09/ED_07/bg4_s.screen	px	96	work/qa/boxes/1041.png	shows 0,0 96x144 at 0,24 96x144, 222 frames, room 512
+2d/mv/s09/IN_01/bg0_s.screen	px	256	work/qa/boxes/1042.png	shows 0,16 256x192 at 0,0 256x192, 96 frames, room 1024
+2d/mv/s09/IN_01/bg1_s.screen	px	256	work/qa/boxes/1045.png	shows 0,0 256x136 at 0,0 256x136, 144 frames, room 1024
+2d/mv/s09/IN_01/bg2_s.screen	px	256	work/qa/boxes/1048.png	shows 0,0 256x40 at 0,148 256x40, 144 frames, room 512
+2d/mv/s09/IN_01/obj_s.cells	px	150	work/qa/boxes/1051.png	at 53,71 150x120, 138 frames, room 1024
+2d/mv/s09/IN_02_a/bg1_s.screen	px	256	work/qa/boxes/1052.png	shows 0,16 256x176 at 0,16 256x176, 240 frames, room 1024
+2d/mv/s09/IN_02_a/bg2_m.screen	px	256	work/qa/boxes/1058.png	shows 0,0 256x192 at 0,192 256x192, 240 frames, room 1024
+2d/mv/s09/IN_02_a/bg2_s.screen	px	256	work/qa/boxes/1064.png	shows 0,16 256x176 at 0,16 256x176, 240 frames, room 1024
+2d/mv/s09/IN_02_a/obj_s.cells	px	168	work/qa/boxes/1070.png	at 48,125 168x64, 123 frames, room 1024
+2d/mv/s09/IN_02_b/bg0_s.screen	px	160	work/qa/boxes/1071.png	shows 0,0 160x40 at 32,84 160x40, 72 frames, room 512
+2d/mv/s09/IN_02_b/bg1_s.screen	px	240	work/qa/boxes/1074.png	shows -128,0 240x40 at 12,84 240x40, 12 frames, room 512
+2d/mv/s09/IN_03/bg2_s.screen	px	160	work/qa/boxes/1077.png	shows 16,0 160x144 at 81,24 160x144, 180 frames, room 1024
+2d/mv/s09/IN_03/bg3_s.screen	px	112	work/qa/boxes/1078.png	shows 0,0 112x144 at 0,24 112x144, 180 frames, room 512
+2d/mv/s09/IN_04/obj_s.cells	px	189	work/qa/boxes/1079.png	at 49,39 189x153, 270 frames, room 1024
+2d/mv/s09/KNA_01/bg1_s.screen	px	240	work/qa/boxes/1080.png	shows 0,0 240x32 at 9,25 240x32, 150 frames, room 1024
+2d/mv/s09/KNA_01/bg2_s.screen	px	224	work/qa/boxes/1081.png	shows 0,8 224x16 at 9,33 224x16, 150 frames, room 1024
+2d/mv/s09/KNA_02/bg0_s.screen	px	240	work/qa/boxes/1082.png	shows 0,0 240x144 at 0,24 240x144, 150 frames, room 1024
+2d/mv/s09/KNA_02/bg1_s.screen	px	192	work/qa/boxes/1084.png	shows 16,16 192x128 at 31,59 192x128, 120 frames, room 1024
+2d/mv/s09/KNA_02/bg2_s.screen	px	224	work/qa/boxes/1085.png	shows 0,0 224x40 at 17,25 224x40, 120 frames, room 512
+2d/mv/s09/KNA_05_BD/bg1_s.screen	px	64	work/qa/boxes/1086.png	shows 16,0 64x144 at 177,24 64x144, 150 frames, room 1024
+2d/mv/s09/KNA_05_BD/bg2_s.screen	px	32	work/qa/boxes/1087.png	shows 16,8 32x136 at 6,32 32x136, 150 frames, room 1024
+2d/mv/s09/KNA_05_BD/obj_s.cells	px	80	work/qa/boxes/1088.png	at 3,24 80x144, 81 frames, room 1024
+2d/mv/s09/KNA_06_BD/bg2_s.screen	px	208	work/qa/boxes/1089.png	shows 0,0 208x40 at 18,25 208x40, 210 frames, room 1024
+2d/mv/s09/KNA_06_GD/bg2_s.screen	px	208	work/qa/boxes/1090.png	shows 0,0 208x24 at 21,24 208x24, 150 frames, room 1024
+2d/mv/s09/KNA_07/bg3_s.screen	px	64	work/qa/boxes/1091.png	shows 0,0 64x96 at 186,25 64x96, 126 frames, room 512
+2d/mv/s09/KNA_08/bg0_s.screen	px	240	work/qa/boxes/1092.png	shows 0,0 240x144 at 0,24 240x144, 150 frames, room 1024
+2d/mv/s09/KNA_08/bg1_s.screen	px	64	work/qa/boxes/1093.png	shows 0,0 64x88 at 0,24 64x88, 126 frames, room 1024
+2d/mv/s09/KNA_08/bg2_s.screen	px	80	work/qa/boxes/1094.png	shows 0,0 80x96 at 174,24 80x96, 123 frames, room 1024
+2d/mv/s09/KNB_01/bg0_s.screen	px	240	work/qa/boxes/1095.png	shows 0,8 240x136 at 0,28 240x136, 180 frames, room 1024
+2d/mv/s09/KNB_01/bg4_s.screen	px	80	work/qa/boxes/1098.png	shows 0,16 80x88 at 161,30 80x88, 144 frames, room 512
+2d/mv/s09/KNB_01/obj_s.cells	px	256	work/qa/boxes/1099.png	at 0,129 256x63, 180 frames, room 1024
+2d/mv/s09/KNB_02/bg0_s.screen	px	96	work/qa/boxes/1100.png	shows 0,8 96x72 at 148,44 96x72, 75 frames, room 1024
+2d/mv/s09/KNB_03/bg2_s.screen	px	192	work/qa/boxes/1101.png	shows 256,0 192x128 at 4,36 192x128, 135 frames, room 1024
+2d/mv/s09/KNB_03/bg3_s.screen	px	128	work/qa/boxes/1103.png	shows 256,0 128x112 at 100,51 128x112, 135 frames, room 1024
+2d/mv/s09/KNB_04/bg1_s.screen	px	176	work/qa/boxes/1105.png	shows 272,24 176x136 at 76,27 176x136, 198 frames, room 1024
+2d/mv/s09/KNB_05_BD/obj_s.cells	px	126	work/qa/boxes/1106.png	at 127,18 126x152, 105 frames, room 1024
+2d/mv/s09/KNB_06_BD/bg1_s.screen	px	64	work/qa/boxes/1107.png	shows 0,16 64x88 at 183,30 64x88, 204 frames, room 1024
+2d/mv/s09/KNB_06_BD/obj_s.cells	px	32	work/qa/boxes/1108.png	at 1,46 32x48, 240 frames, room 1024
+2d/mv/s09/KNB_06_GD/bg1_s.screen	px	128	work/qa/boxes/1109.png	shows 0,8 128x128 at 125,24 128x128, 129 frames, room 1024
+2d/mv/s09/KNC_01/bg1_s.screen	px	160	work/qa/boxes/1110.png	shows 16,0 160x104 at 53,38 160x104, 69 frames, room 1024
+2d/mv/s09/KNC_01/bg2_s.screen	px	240	work/qa/boxes/1111.png	shows 0,0 240x112 at 0,24 240x112, 69 frames, room 1024
+2d/mv/s09/KNC_01/bg4_s.screen	px	80	work/qa/boxes/1112.png	shows 0,0 80x136 at 0,24 80x136, 69 frames, room 1024
+2d/mv/s09/KNC_01/bg5_s.screen	px	64	work/qa/boxes/1113.png	shows 0,0 64x96 at 178,24 64x96, 177 frames, room 1024
+2d/mv/s09/KNC_01/obj_s.cells	px	112	work/qa/boxes/1114.png	at 117,40 112x106, 246 frames, room 1024
+2d/mv/s09/KNC_03_BD/bg0_s.screen	px	240	work/qa/boxes/1115.png	shows 0,0 240x144 at 0,24 240x144, 246 frames, room 1024
+2d/mv/s09/KNC_03_BD/obj_s.cells	px	132	work/qa/boxes/1116.png	at 23,41 132x51, 246 frames, room 1024
+2d/mv/s09/OP_01/bg0_m.screen	px	112	work/qa/boxes/1117.png	shows 0,0 112x192 at 129,192 112x192, 363 frames, room 512
+2d/mv/s09/OP_01/bg0_s.screen	px	80	work/qa/boxes/1118.png	shows 0,0 80x192 at 169,0 80x192, 1230 frames, room 1024
+2d/mv/s09/OP_01/bg1_s.screen	px	160	work/qa/boxes/1119.png	shows 0,0 160x104 at 0,0 160x104, 813 frames, room 1024
+2d/mv/s09/OP_01/bg2_s.screen	px	160	work/qa/boxes/1120.png	shows 0,0 160x128 at 0,62 160x128, 603 frames, room 1024
+2d/mv/s09/OP_01/bg3_s.screen	px	144	work/qa/boxes/1121.png	shows 0,0 144x32 at 17,84 144x32, 528 frames, room 512
+2d/mv/s09/OP_01/obj_m.cells	px	144	work/qa/boxes/1122.png	at 0,192 144x56, 207 frames, room 1024
+2d/mv/s09/OP_01/obj_s.cells	px	85	work/qa/boxes/1123.png	at 171,49 85x137, 999 frames, room 1024
+2d/mv/s09/OP_02/bg0_m.screen	px	144	work/qa/boxes/1124.png	shows 16,0 144x128 at 107,192 144x128, 123 frames, room 512
+2d/mv/s09/OP_02/bg1_s.screen	px	144	work/qa/boxes/1125.png	shows 0,0 144x192 at 97,0 144x192, 708 frames, room 1024
+2d/mv/s09/OP_02/bg2_m.screen	px	256	work/qa/boxes/1126.png	shows 0,0 256x192 at 0,192 256x192, 183 frames, room 1024
+2d/mv/s09/OP_02/bg2_s.screen	px	32	work/qa/boxes/1127.png	shows 0,0 32x88 at 213,54 32x88, 648 frames, room 1024
+2d/mv/s09/OP_02/bg3_m.screen	px	256	work/qa/boxes/1128.png	shows 0,0 256x192 at 0,192 256x192, 66 frames, room 1024
+2d/mv/s09/OP_02/obj_s.cells	px	234	work/qa/boxes/1129.png	at 5,2 234x83, 852 frames, room 1024
+2d/mv/s09/OP_03/bg0_m.screen	px	256	work/qa/boxes/1130.png	shows 0,0 256x192 at 0,192 256x192, 255 frames, room 1024
+2d/mv/s09/OP_03/bg1_m.screen	px	256	work/qa/boxes/1131.png	shows 0,0 256x192 at 0,192 256x192, 3 frames, room 1024
+2d/mv/s09/OP_03/bg1_s.screen	px	256	work/qa/boxes/1132.png	shows 0,0 256x192 at 0,0 256x192, 855 frames, room 1024
+2d/mv/s09/OP_03/bg2_s.screen	px	144	work/qa/boxes/1133.png	shows 0,0 144x160 at 0,30 144x160, 588 frames, room 512
+2d/mv/s09/OP_03/bg3_s.screen	px	80	work/qa/boxes/1134.png	shows 0,0 80x88 at 0,0 80x88, 756 frames, room 1024
+2d/mv/s09/OP_03/bg4_s.screen	px	80	work/qa/boxes/1135.png	shows 0,0 80x104 at 174,0 80x104, 708 frames, room 1024
+2d/mv/s09/OP_03/obj_m.cells	px	101	work/qa/boxes/1136.png	at 12,249 101x71, 180 frames, room 1024
+2d/mv/s09/OP_03/obj_s.cells	px	64	work/qa/boxes/1137.png	at 103,10 64x120, 588 frames, room 1024
+2d/mv/s09/OV_01/bg2_s.screen	px	192	work/qa/boxes/1138.png	shows 0,0 192x32 at 28,146 192x32, 210 frames, room 1024
+2d/mv/s09/OV_02/bg0_s.screen	px	240	work/qa/boxes/1139.png	shows 0,0 240x144 at 1,24 240x144, 450 frames, room 1024
+2d/mv/s09/OV_02/obj_s.cells	px	18	work/qa/boxes/1140.png	at 67,39 18x85, 450 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg0_m.screen	px	256	work/qa/boxes/1141.png	shows 0,0 256x192 at 0,192 256x192, 354 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg11_s.screen	px	160	work/qa/boxes/1142.png	shows 0,0 160x56 at 1,14 160x56, 213 frames, room 512
+2d/mv/s09/PLA_01_GK/bg1_s.screen	px	256	work/qa/boxes/1143.png	shows 0,0 256x192 at 0,0 256x192, 282 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg2_s.screen	px	48	work/qa/boxes/1146.png	shows 0,0 48x32 at 165,16 48x32, 33 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg3_s.screen	px	64	work/qa/boxes/1147.png	shows 0,8 64x32 at 174,14 64x32, 9 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg4_s.screen	px	16	work/qa/boxes/1148.png	shows 16,8 16x24 at 140,27 16x24, 282 frames, room 1024
+2d/mv/s09/PLA_01_GK/bg5_s.screen	px	64	work/qa/boxes/1149.png	shows 0,0 64x48 at 124,13 64x48, 300 frames, room 1024
+2d/mv/s09/PLA_01_GK/obj_s.cells	px	251	work/qa/boxes/1150.png	at 5,53 251x70, 300 frames, room 1024
+2d/mv/s09/PLB_01_GK/bg0_s.screen	px	256	work/qa/boxes/1151.png	shows 0,8 256x104 at 0,88 256x104, 177 frames, room 1024
+2d/mv/s09/PLB_01_GK/obj_s.cells	px	248	work/qa/boxes/1152.png	at 2,10 248x176, 78 frames, room 1024
+2d/mv/s09/PLB_01_KT/bg1_s.screen	px	256	work/qa/boxes/1153.png	shows 0,32 256x88 at 0,101 256x88, 354 frames, room 1024
+2d/mv/s09/PLB_01_KT/bg4_s.screen	px	144	work/qa/boxes/1154.png	shows 0,0 144x80 at 0,0 144x80, 51 frames, room 512
+2d/mv/s09/PLB_01_KT/bg5_s.screen	px	144	work/qa/boxes/1155.png	shows 0,8 144x72 at 103,8 144x72, 48 frames, room 512
+2d/mv/s09/PLB_01_KT/obj_s.cells	px	64	work/qa/boxes/1156.png	at 189,14 64x24, 63 frames, room 1024
+2d/mv/s09/PLB_01_NL/bg0_s.screen	px	256	work/qa/boxes/1157.png	shows 0,56 256x56 at 0,136 256x56, 177 frames, room 1024
+2d/mv/s09/PLB_01_NL/obj_s.cells	px	244	work/qa/boxes/1158.png	at 0,15 244x177, 78 frames, room 1024
+2d/mv/s10/ED_01/bg3_s.screen	px	240	work/qa/boxes/1159.png	shows 0,0 240x48 at 12,106 240x48, 105 frames, room 1024
+2d/mv/s10/ED_01/obj_s.cells	px	32	work/qa/boxes/1160.png	at 205,31 32x112, 105 frames, room 1024
+2d/mv/s10/ED_03/obj_s.cells	px	16	work/qa/boxes/1161.png	at 213,27 16x104, 153 frames, room 1024
+2d/mv/s10/ED_04/obj_s.cells	px	221	work/qa/boxes/1162.png	at 17,29 221x130, 123 frames, room 1024
+2d/mv/s10/ED_06/bg2_s.screen	px	48	work/qa/boxes/1163.png	shows 0,0 48x120 at 187,28 48x120, 111 frames, room 1024
+2d/mv/s10/ED_06/obj_s.cells	px	16	work/qa/boxes/1164.png	at 30,40 16x88, 111 frames, room 1024
+2d/mv/s10/ED_07/obj_s.cells	px	16	work/qa/boxes/1165.png	at 203,39 16x120, 111 frames, room 1024
+2d/mv/s10/ED_08/bg3_s.screen	px	32	work/qa/boxes/1166.png	shows 0,0 32x64 at 194,29 32x64, 18 frames, room 1024
+2d/mv/s10/IN_01_a/bg1_s.screen	px	80	work/qa/boxes/1167.png	shows 0,0 80x168 at 101,19 80x168, 225 frames, room 1024
+2d/mv/s10/IN_02_b/bg0_s.screen	px	208	work/qa/boxes/1168.png	shows 0,0 208x40 at 27,74 208x40, 117 frames, room 512
+2d/mv/s10/IN_02_b/bg1_s.screen	px	240	work/qa/boxes/1171.png	shows 64,0 240x40 at 9,74 240x40, 12 frames, room 512
+2d/mv/s10/IN_03/bg1_s.screen	px	240	work/qa/boxes/1174.png	shows 0,0 240x168 at 2,3 240x168, 129 frames, room 512
+2d/mv/s10/IN_03/bg2_s.screen	px	112	work/qa/boxes/1175.png	shows 0,8 112x168 at 141,14 112x168, 117 frames, room 512
+2d/mv/s10/IN_04/bg0_s.screen	px	208	work/qa/boxes/1176.png	shows 0,0 208x104 at 20,86 208x104, 129 frames, room 1024
+2d/mv/s10/KNA_01/bg3_s.screen	px	128	work/qa/boxes/1177.png	shows 0,0 128x48 at 120,24 128x48, 108 frames, room 1024
+2d/mv/s10/KNA_01/obj_s.cells	px	80	work/qa/boxes/1179.png	at 14,27 80x24, 90 frames, room 1024
+2d/mv/s10/KNA_02/bg2_s.screen	px	240	work/qa/boxes/1180.png	shows 0,8 240x96 at 3,92 240x96, 144 frames, room 1024
+2d/mv/s10/KNA_02/bg3_s.screen	px	208	work/qa/boxes/1181.png	shows 0,0 208x112 at 38,0 208x112, 144 frames, room 1024
+2d/mv/s10/KNA_03_BD/bg3_s.screen	px	240	work/qa/boxes/1182.png	shows 0,0 240x56 at 12,84 240x56, 255 frames, room 1024
+2d/mv/s10/KNA_03_GD/obj_s.cells	px	198	work/qa/boxes/1183.png	at 23,64 198x89, 105 frames, room 1024
+2d/mv/s10/KNA_04_BD/bg3_s.screen	px	144	work/qa/boxes/1184.png	shows 0,0 144x168 at 5,12 144x168, 180 frames, room 1024
+2d/mv/s10/KNA_04_GD/obj_s.cells	px	216	work/qa/boxes/1185.png	at 6,11 216x163, 180 frames, room 1024
+2d/mv/s10/KNB_03_BD/bg2_s.screen	px	240	work/qa/boxes/1186.png	shows 0,0 240x88 at 2,46 240x88, 255 frames, room 512
+2d/mv/s10/KNB_03_GD/bg3_s.screen	px	224	work/qa/boxes/1187.png	shows 0,8 224x136 at 19,30 224x136, 255 frames, room 512
+2d/mv/s10/KNB_04_BD/bg3_s.screen	px	176	work/qa/boxes/1188.png	shows 0,0 176x152 at 2,22 176x152, 180 frames, room 1024
+2d/mv/s10/KNB_04_GD/bg1_s.screen	px	224	work/qa/boxes/1189.png	shows 0,0 224x48 at 15,26 224x48, 180 frames, room 1024
+2d/mv/s10/KNC_01/bg1_s.screen	px	112	work/qa/boxes/1190.png	shows 0,0 112x32 at 135,28 112x32, 108 frames, room 512
+2d/mv/s10/KNC_01/obj_s.cells	px	110	work/qa/boxes/1191.png	at 6,27 110x99, 108 frames, room 1024
+2d/mv/s10/KNC_02_BD/bg0_s.screen	px	208	work/qa/boxes/1192.png	shows 0,0 208x80 at 19,84 208x80, 255 frames, room 512
+2d/mv/s10/KNC_02_GD/bg1_s.screen	px	240	work/qa/boxes/1193.png	shows 0,0 240x160 at 14,11 240x160, 255 frames, room 1024
+2d/mv/s10/KNC_03_BD/bg3_s.screen	px	208	work/qa/boxes/1194.png	shows 0,0 208x152 at 2,22 208x152, 168 frames, room 1024
+2d/mv/s10/KNC_03_GD/bg1_s.screen	px	224	work/qa/boxes/1195.png	shows 0,8 224x48 at 15,31 224x48, 180 frames, room 1024
+2d/mv/s10/OP_01/bg0_m.screen	px	144	work/qa/boxes/1196.png	shows 0,0 144x192 at 106,192 144x192, 531 frames, room 1024
+2d/mv/s10/OP_01/bg0_s.screen	px	144	work/qa/boxes/1197.png	shows 0,0 144x104 at 106,0 144x104, 1233 frames, room 1024
+2d/mv/s10/OP_01/bg1_m.screen	px	112	work/qa/boxes/1198.png	shows 0,0 112x192 at 0,192 112x192, 381 frames, room 512
+2d/mv/s10/OP_01/bg1_s.screen	px	128	work/qa/boxes/1199.png	shows 0,0 128x88 at 127,101 128x88, 1056 frames, room 1024
+2d/mv/s10/OP_01/bg2_s.screen	px	144	work/qa/boxes/1200.png	shows 0,0 144x192 at 0,0 144x192, 906 frames, room 1024
+2d/mv/s10/OP_01/obj_m.cells	px	128	work/qa/boxes/1201.png	at 114,301 128x71, 531 frames, room 1024
+2d/mv/s10/OP_01/obj_s.cells	px	80	work/qa/boxes/1202.png	at 0,0 80x96, 756 frames, room 1024
+2d/mv/s10/OP_02/bg0_m.screen	px	128	work/qa/boxes/1203.png	shows 0,0 128x192 at 118,192 128x192, 525 frames, room 1024
+2d/mv/s10/OP_02/bg1_m.screen	px	160	work/qa/boxes/1204.png	shows 0,0 160x192 at 0,192 160x192, 327 frames, room 512
+2d/mv/s10/OP_02/bg2_s.screen	px	128	work/qa/boxes/1205.png	shows 0,8 128x136 at 0,49 128x136, 675 frames, room 512
+2d/mv/s10/OP_02/bg3_s.screen	px	128	work/qa/boxes/1206.png	shows 0,0 128x72 at 0,2 128x72, 810 frames, room 1024
+2d/mv/s10/OP_02/obj_m.cells	px	144	work/qa/boxes/1207.png	at 0,293 144x88, 165 frames, room 1024
+2d/mv/s10/OP_02/obj_s.cells	px	112	work/qa/boxes/1208.png	at 139,7 112x156, 1161 frames, room 1024
+2d/mv/s10/OP_03/bg0_s.screen	px	256	work/qa/boxes/1209.png	shows 0,0 256x192 at 0,0 256x192, 825 frames, room 1024
+2d/mv/s10/OP_03/bg1_s.screen	px	176	work/qa/boxes/1210.png	shows 0,0 176x192 at 0,0 176x192, 681 frames, room 1024
+2d/mv/s10/OP_03/bg2_m.screen	px	256	work/qa/boxes/1211.png	shows 0,8 256x184 at 0,200 256x184, 165 frames, room 1024
+2d/mv/s10/OP_03/obj_m.cells	px	192	work/qa/boxes/1212.png	at 34,283 192x80, 198 frames, room 1024
+2d/mv/s10/OP_03/obj_s.cells	px	160	work/qa/boxes/1213.png	at 0,124 160x64, 540 frames, room 1024
+2d/mv/s10/OV_02/bg0_s.screen	px	240	work/qa/boxes/1214.png	shows 0,0 240x144 at 0,24 240x144, 405 frames, room 1024
+2d/mv/s10/OV_03/obj_s.cells	px	18	work/qa/boxes/1215.png	at 51,29 18x94, 333 frames, room 1024
+2d/mv/s10/PLA_01_GK/bg4_s.screen	px	224	work/qa/boxes/1216.png	shows 0,0 224x176 at 13,9 224x176, 36 frames, room 512
+2d/mv/s10/PLA_01_KT/bg0_s.screen	px	144	work/qa/boxes/1217.png	shows 0,0 144x120 at 99,0 144x120, 36 frames, room 1024
+2d/mv/s10/PLA_01_NL/bg2_s.screen	px	128	work/qa/boxes/1218.png	shows 0,0 128x48 at 3,3 128x48, 72 frames, room 512
+2d/mv/s10/PLA_01_NL/obj_s.cells	px	166	work/qa/boxes/1219.png	at 18,1 166x109, 72 frames, room 1024
+2d/mv/s10/PLB_01_GK/bg11_s.screen	px	192	work/qa/boxes/1220.png	shows 0,0 192x56 at 27,95 192x56, 30 frames, room 512
+2d/mv/s10/PLB_01_GK/bg12_s.screen	px	144	work/qa/boxes/1221.png	shows 0,8 144x32 at 73,23 144x32, 30 frames, room 1024
+2d/mv/s10/PLB_01_GK/bg5_s.screen	px	224	work/qa/boxes/1222.png	shows 0,0 224x64 at 9,118 224x64, 36 frames, room 512
+2d/mv/s10/PLB_01_GK/bg9_s.screen	px	64	work/qa/boxes/1223.png	shows 0,0 64x24 at 171,8 64x24, 30 frames, room 512
+2d/mv/s10/PLB_01_GK/obj_s.cells	px	32	work/qa/boxes/1224.png	at 5,57 32x114, 36 frames, room 1024
+2d/mv/s10/PLC_01_GK/obj_s.cells	px	240	work/qa/boxes/1225.png	at 14,12 240x178, 36 frames, room 1024
+2d/mv/s10/PLC_01_KT/bg0_s.screen	px	176	work/qa/boxes/1226.png	shows 0,0 176x136 at 0,0 176x136, 36 frames, room 1024
+2d/mv/s11/ED_03/bg4_s.screen	px	80	work/qa/boxes/1227.png	shows 0,8 80x104 at 167,8 80x104, 36 frames, room 1024
+2d/mv/s11/ED_04/bg1_s.screen	px	48	work/qa/boxes/1228.png	shows 0,8 48x104 at 0,29 48x104, 150 frames, room 1024
+2d/mv/s11/ED_06/bg0_s.screen	px	240	work/qa/boxes/1229.png	shows 0,0 240x96 at 0,72 240x96, 195 frames, room 1024
+2d/mv/s11/ED_06/bg1_s.screen	px	176	work/qa/boxes/1230.png	shows 0,8 176x128 at 41,33 176x128, 195 frames, room 512
+2d/mv/s11/IN_02_b/bg0_s.screen	px	128	work/qa/boxes/1231.png	shows 0,0 128x40 at 61,75 128x40, 105 frames, room 512
+2d/mv/s11/IN_02_b/bg1_s.screen	px	240	work/qa/boxes/1234.png	shows 64,0 240x40 at 9,75 240x40, 9 frames, room 512
+2d/mv/s11/IN_04/bg2_s.screen	px	80	work/qa/boxes/1237.png	shows 0,0 80x176 at 40,14 80x176, 180 frames, room 1024
+2d/mv/s11/IN_05/bg0_s.screen	px	224	work/qa/boxes/1239.png	shows 0,8 224x56 at 14,121 224x56, 270 frames, room 1024
+2d/mv/s11/KNA_01/obj_s.cells	px	50	work/qa/boxes/1241.png	at 49,39 50x103, 150 frames, room 1024
+2d/mv/s11/KNA_02_BD/bg1_s.screen	px	128	work/qa/boxes/1242.png	shows 0,0 128x56 at 6,109 128x56, 231 frames, room 1024
+2d/mv/s11/KNA_02_BD/bg2_s.screen	px	128	work/qa/boxes/1243.png	shows 0,0 128x56 at 5,106 128x56, 231 frames, room 1024
+2d/mv/s11/KNA_03_BD/bg3_s.screen	px	16	work/qa/boxes/1244.png	shows 0,0 16x104 at 224,24 16x104, 198 frames, room 1024
+2d/mv/s11/KNA_03_GD/bg3_s.screen	px	160	work/qa/boxes/1245.png	shows 0,0 160x128 at 88,26 160x128, 246 frames, room 1024
+2d/mv/s11/KNA_04/bg0_s.screen	px	240	work/qa/boxes/1246.png	shows 0,8 240x72 at 0,89 240x72, 120 frames, room 1024
+2d/mv/s11/KNA_04/bg1_s.screen	px	240	work/qa/boxes/1247.png	shows 0,0 240x72 at 2,24 240x72, 120 frames, room 512
+2d/mv/s11/KNB_01/bg2_s.screen	px	80	work/qa/boxes/1248.png	shows 0,24 80x96 at 168,29 80x96, 75 frames, room 1024
+2d/mv/s11/KNB_02/bg1_s.screen	px	144	work/qa/boxes/1249.png	shows 16,8 144x120 at 57,46 144x120, 240 frames, room 512
+2d/mv/s11/KNB_02/bg2_s.screen	px	240	work/qa/boxes/1250.png	shows 0,0 240x64 at 0,103 240x64, 240 frames, room 512
+2d/mv/s11/KNB_02/bg3_s.screen	px	224	work/qa/boxes/1251.png	shows 0,8 224x56 at 0,44 224x56, 240 frames, room 1024
+2d/mv/s11/KNB_02/bg4_s.screen	px	112	work/qa/boxes/1252.png	shows 0,40 112x96 at 0,30 112x96, 60 frames, room 1024
+2d/mv/s11/KNB_02/bg5_s.screen	px	48	work/qa/boxes/1253.png	shows 192,16 48x112 at 192,52 48x112, 54 frames, room 1024
+2d/mv/s11/KNB_03_GD/bg0_s.screen	px	80	work/qa/boxes/1254.png	shows 0,8 80x136 at 0,28 80x136, 120 frames, room 1024
+2d/mv/s11/KNB_03_GD/bg1_s.screen	px	80	work/qa/boxes/1255.png	shows 0,8 80x128 at 88,28 80x128, 93 frames, room 1024
+2d/mv/s11/KNB_04_BD/bg3_s.screen	px	176	work/qa/boxes/1256.png	shows 0,0 176x80 at 65,24 176x80, 198 frames, room 1024
+2d/mv/s11/KNB_04_GD/bg3_s.screen	px	192	work/qa/boxes/1257.png	shows 0,0 192x96 at 55,33 192x96, 246 frames, room 1024
+2d/mv/s11/KNC_01/bg1_s.screen	px	112	work/qa/boxes/1258.png	shows 48,24 112x56 at 86,109 112x56, 81 frames, room 1024
+2d/mv/s11/KNC_01/bg2_s.screen	px	176	work/qa/boxes/1259.png	shows 0,16 176x136 at 75,29 176x136, 81 frames, room 1024
+2d/mv/s11/KNC_01/bg3_s.screen	px	96	work/qa/boxes/1260.png	shows 0,0 96x144 at 0,24 96x144, 81 frames, room 512
+2d/mv/s11/KNC_02/bg1_s.screen	px	144	work/qa/boxes/1261.png	shows 0,48 144x96 at 106,69 144x96, 162 frames, room 1024
+2d/mv/s11/KNC_02/obj_s.cells	px	206	work/qa/boxes/1262.png	at 29,20 206x44, 162 frames, room 1024
+2d/mv/s11/KNC_03_BD/bg3_s.screen	px	240	work/qa/boxes/1263.png	shows 0,8 240x136 at 0,26 240x136, 102 frames, room 1024
+2d/mv/s11/KNC_03_BD/bg4_s.screen	px	240	work/qa/boxes/1264.png	shows 0,0 240x176 at 6,10 240x176, 102 frames, room 512
+2d/mv/s11/OP_01/bg0_m.screen	px	80	work/qa/boxes/1265.png	shows 0,0 80x192 at 167,192 80x192, 378 frames, room 512
+2d/mv/s11/OP_01/bg0_s.screen	px	112	work/qa/boxes/1266.png	shows 0,0 112x104 at 140,0 112x104, 1200 frames, room 1024
+2d/mv/s11/OP_01/bg1_m.screen	px	176	work/qa/boxes/1267.png	shows 16,0 176x192 at 16,192 176x192, 198 frames, room 1024
+2d/mv/s11/OP_01/bg1_s.screen	px	112	work/qa/boxes/1268.png	shows 0,0 112x112 at 140,79 112x112, 1098 frames, room 1024
+2d/mv/s11/OP_01/obj_s.cells	px	117	work/qa/boxes/1269.png	at 13,5 117x112, 888 frames, room 1024
+2d/mv/s11/OP_02/bg0_m.screen	px	96	work/qa/boxes/1270.png	shows 0,0 96x176 at 72,197 96x176, 513 frames, room 512
+2d/mv/s11/OP_02/bg0_s.screen	px	144	work/qa/boxes/1271.png	shows 0,0 144x112 at 107,0 144x112, 1200 frames, room 1024
+2d/mv/s11/OP_02/bg1_m.screen	px	192	work/qa/boxes/1272.png	shows 0,40 192x136 at 0,243 192x136, 153 frames, room 1024
+2d/mv/s11/OP_02/bg1_s.screen	px	144	work/qa/boxes/1273.png	shows 0,0 144x72 at 107,113 144x72, 6 frames, room 1024
+2d/mv/s11/OP_02/bg2_s.screen	px	144	work/qa/boxes/1274.png	shows 0,0 144x72 at 107,113 144x72, 873 frames, room 1024
+2d/mv/s11/OP_02/bg3_s.screen	px	144	work/qa/boxes/1275.png	shows 0,0 144x192 at 0,0 144x192, 780 frames, room 512
+2d/mv/s11/OP_02/obj_m.cells	px	128	work/qa/boxes/1276.png	at 1,193 128x48, 333 frames, room 1024
+2d/mv/s11/OP_02/obj_s.cells	px	64	work/qa/boxes/1277.png	at 180,0 64x104, 1098 frames, room 1024
+2d/mv/s11/OP_03/bg0_m.screen	px	256	work/qa/boxes/1278.png	shows 0,0 256x192 at 0,192 256x192, 300 frames, room 1024
+2d/mv/s11/OP_03/bg0_s.screen	px	256	work/qa/boxes/1279.png	shows 0,0 256x80 at 0,0 256x80, 177 frames, room 1024
+2d/mv/s11/OP_03/bg1_m.screen	px	144	work/qa/boxes/1280.png	shows 0,8 144x176 at 0,203 144x176, 87 frames, room 512
+2d/mv/s11/OP_03/bg1_s.screen	px	256	work/qa/boxes/1281.png	shows 0,0 256x80 at 0,0 256x80, 936 frames, room 1024
+2d/mv/s11/OP_03/bg2_m.screen	px	256	work/qa/boxes/1282.png	shows 0,0 256x192 at 0,192 256x192, 105 frames, room 1024
+2d/mv/s11/OP_03/bg2_s.screen	px	240	work/qa/boxes/1283.png	shows 0,0 240x88 at 7,87 240x88, 816 frames, room 1024
+2d/mv/s11/OP_03/obj_s.cells	px	204	work/qa/boxes/1284.png	at 37,7 204x179, 816 frames, room 1024
+2d/mv/s11/OV_01_a/bg1_s.screen	px	96	work/qa/boxes/1285.png	shows 0,0 96x120 at 78,24 96x120, 66 frames, room 1024
+2d/mv/s11/OV_01_a/bg3_s.screen	px	240	work/qa/boxes/1286.png	shows 0,0 240x144 at 3,24 240x144, 84 frames, room 512
+2d/mv/s11/OV_02/obj_s.cells	px	80	work/qa/boxes/1287.png	at 168,24 80x88, 150 frames, room 1024
+2d/mv/s11/OV_03/bg0_s.screen	px	240	work/qa/boxes/1288.png	shows 144,0 240x144 at 15,24 240x144, 150 frames, room 1024
+2d/mv/s11/OV_04/bg0_s.screen	px	240	work/qa/boxes/1289.png	shows 0,0 240x144 at 0,24 240x144, 360 frames, room 1024
+2d/mv/s11/OV_04/obj_s.cells	px	20	work/qa/boxes/1290.png	at 54,33 20x85, 306 frames, room 1024
+2d/mv/s11/PLB_01_GK/bg7_s.screen	px	240	work/qa/boxes/1291.png	shows 0,0 240x96 at 7,92 240x96, 90 frames, room 512
+2d/mv/s11/PLB_01_NL/bg0_s.screen	px	208	work/qa/boxes/1292.png	shows 0,0 208x64 at 18,119 208x64, 75 frames, room 1024
+2d/mv/s11/PLC_01_GK/bg1_s.screen	px	192	work/qa/boxes/1293.png	shows 0,0 192x112 at 27,58 192x112, 30 frames, room 1024
+2d/mv/s11/PLC_01_GK/bg2_s.screen	px	224	work/qa/boxes/1294.png	shows 0,8 224x104 at 12,39 224x104, 96 frames, room 1024
+2d/mv/s11/PLD_01_GK/bg1_s.screen	px	96	work/qa/boxes/1295.png	shows 0,0 96x192 at 154,0 96x192, 42 frames, room 1024
+2d/mv/s11/PLD_01_GK/bg3_s.screen	px	128	work/qa/boxes/1296.png	shows 0,8 128x144 at 15,29 128x144, 45 frames, room 1024
+2d/mv/s11/PLD_01_GK/bg4_s.screen	px	112	work/qa/boxes/1297.png	shows 16,0 112x192 at 139,0 112x192, 42 frames, room 1024
+2d/mv/s11/PLD_01_GK/obj_s.cells	px	215	work/qa/boxes/1298.png	at 2,23 215x129, 60 frames, room 1024
+2d/mv/s11/PLD_01_KT/bg0_s.screen	px	80	work/qa/boxes/1299.png	shows 0,16 80x168 at 176,17 80x168, 54 frames, room 1024
+2d/mv/s11/PLD_01_KT/bg2_s.screen	px	144	work/qa/boxes/1300.png	shows 0,0 144x168 at 18,3 144x168, 45 frames, room 1024
+2d/mv/s11/PLD_01_KT/bg3_s.screen	px	112	work/qa/boxes/1301.png	shows 0,0 112x192 at 132,0 112x192, 36 frames, room 1024
+2d/mv/s11/PLD_01_NL/bg0_s.screen	px	224	work/qa/boxes/1302.png	shows 0,0 224x64 at 12,10 224x64, 144 frames, room 512
+2d/mv/s11/PLD_01_NL/bg1_s.screen	px	144	work/qa/boxes/1303.png	shows 32,0 144x176 at 109,11 144x176, 27 frames, room 1024
+2d/mv/s11/PLD_01_NL/bg2_s.screen	px	208	work/qa/boxes/1304.png	shows 0,80 208x112 at 0,80 208x112, 30 frames, room 1024
+2d/mv/s11/PLD_01_NL/bg3_s.screen	px	192	work/qa/boxes/1305.png	shows 0,0 192x176 at 62,1 192x176, 33 frames, room 1024
+2d/mv/s11/PLD_01_NL/bg4_s.screen	px	256	work/qa/boxes/1306.png	shows 0,80 256x136 at 0,56 256x136, 30 frames, room 1024
+2d/mv/s12/ED_02_a/bg2_s.screen	px	144	work/qa/boxes/1307.png	shows 0,0 144x144 at 97,24 144x144, 150 frames, room 1024
+2d/mv/s12/ED_03/obj_s.cells	px	18	work/qa/boxes/1308.png	at 227,27 18x118, 261 frames, room 1024
+2d/mv/s12/ED_04/bg0_s.screen	px	240	work/qa/boxes/1309.png	shows 0,0 240x136 at 0,25 240x136, 150 frames, room 1024
+2d/mv/s12/IN_01/bg2_s.screen	px	256	work/qa/boxes/1310.png	shows 0,0 256x48 at 0,71 256x48, 303 frames, room 1024
+2d/mv/s12/KNA_03/bg0_s.screen	px	224	work/qa/boxes/1311.png	shows 16,0 224x144 at 16,24 224x144, 150 frames, room 1024
+2d/mv/s12/KNA_05/bg0_s.screen	px	112	work/qa/boxes/1312.png	shows 0,0 112x104 at 124,25 112x104, 267 frames, room 1024
+2d/mv/s12/KNA_05/bg1_s.screen	px	48	work/qa/boxes/1313.png	shows 0,8 48x64 at 10,20 48x64, 180 frames, room 1024
+2d/mv/s12/KNA_06_BD/bg0_s.screen	px	240	work/qa/boxes/1314.png	shows 0,0 240x144 at 0,24 240x144, 210 frames, room 1024
+2d/mv/s12/KNA_06_BD/bg1_s.screen	px	48	work/qa/boxes/1315.png	shows 0,8 48x48 at 13,37 48x48, 210 frames, room 1024
+2d/mv/s12/KNA_07_BD/bg3_s.screen	px	80	work/qa/boxes/1316.png	shows 16,0 80x120 at 165,36 80x120, 228 frames, room 1024
+2d/mv/s12/KNA_07_BD/bg4_s.screen	px	96	work/qa/boxes/1317.png	shows 0,0 96x144 at 149,21 96x144, 228 frames, room 1024
+2d/mv/s12/KNB_05/bg1_s.screen	px	80	work/qa/boxes/1318.png	shows 0,0 80x104 at 11,39 80x104, 90 frames, room 1024
+2d/mv/s12/KNB_06_BD/bg2_s.screen	px	64	work/qa/boxes/1319.png	shows 0,0 64x128 at 177,24 64x128, 150 frames, room 1024
+2d/mv/s12/KNB_06_BD/bg3_s.screen	px	64	work/qa/boxes/1320.png	shows 0,0 64x128 at 176,24 64x128, 150 frames, room 1024
+2d/mv/s12/KNC_01/obj_s.cells	px	103	work/qa/boxes/1321.png	at 97,88 103x51, 180 frames, room 1024
+2d/mv/s12/KNC_05/bg0_s.screen	px	240	work/qa/boxes/1322.png	shows 0,0 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s12/KNC_05/obj_s.cells	px	218	work/qa/boxes/1323.png	at 37,16 218x149, 180 frames, room 1024
+2d/mv/s12/KNC_06_GD/obj_s.cells	px	64	work/qa/boxes/1324.png	at 56,77 64x48, 243 frames, room 1024
+2d/mv/s12/KNC_07_GD/bg3_s.screen	px	208	work/qa/boxes/1325.png	shows 0,0 208x96 at 18,47 208x96, 150 frames, room 1024
+2d/mv/s12/KNC_07_GD/bg4_s.screen	px	208	work/qa/boxes/1326.png	shows 0,0 208x104 at 24,41 208x104, 210 frames, room 1024
+2d/mv/s12/KND_03_BD/obj_s.cells	px	121	work/qa/boxes/1327.png	at 6,23 121x105, 150 frames, room 1024
+2d/mv/s12/OP_01/bg0_m.screen	px	144	work/qa/boxes/1328.png	shows 0,0 144x192 at 111,192 144x192, 783 frames, room 1024
+2d/mv/s12/OP_01/bg1_m.screen	px	192	work/qa/boxes/1329.png	shows 0,8 192x136 at 0,246 192x136, 333 frames, room 512
+2d/mv/s12/OP_01/obj_m.cells	px	144	work/qa/boxes/1330.png	at 0,195 144x96, 603 frames, room 1024
+2d/mv/s12/OP_01/obj_s.cells	px	196	work/qa/boxes/1331.png	at 53,0 196x175, 1413 frames, room 1024
+2d/mv/s12/OP_02/bg0_m.screen	px	176	work/qa/boxes/1332.png	shows 0,0 176x136 at 0,192 176x136, 618 frames, room 512
+2d/mv/s12/OP_02/bg0_s.screen	px	256	work/qa/boxes/1333.png	shows 0,0 256x192 at 0,0 256x192, 1320 frames, room 1024
+2d/mv/s12/OP_02/bg1_s.screen	px	144	work/qa/boxes/1334.png	shows 0,0 144x192 at 0,0 144x192, 1113 frames, room 1024
+2d/mv/s12/OP_02/bg2_m.screen	px	256	work/qa/boxes/1335.png	shows 0,8 256x104 at 0,274 256x104, 282 frames, room 1024
+2d/mv/s12/OP_02/obj_m.cells	px	64	work/qa/boxes/1336.png	at 191,192 64x128, 813 frames, room 1024
+2d/mv/s12/OV_01/bg1_s.screen	px	96	work/qa/boxes/1337.png	shows 0,0 96x136 at 155,24 96x136, 234 frames, room 1024
+2d/mv/s12/OV_02/bg1_s.screen	px	64	work/qa/boxes/1338.png	shows 0,0 64x120 at 7,47 64x120, 219 frames, room 1024
+2d/mv/s12/PLA_01_GK/bg0_m.screen	px	256	work/qa/boxes/1339.png	shows 0,0 256x192 at 0,192 256x192, 240 frames, room 1024
+2d/mv/s13/ED_04/bg2_s.screen	px	224	work/qa/boxes/1341.png	shows 0,0 224x48 at 12,27 224x48, 120 frames, room 512
+2d/mv/s13/ED_05/bg2_s.screen	px	112	work/qa/boxes/1343.png	shows 0,0 112x48 at 32,26 112x48, 138 frames, room 1024
+2d/mv/s13/ED_06/bg1_s.screen	px	224	work/qa/boxes/1344.png	shows 0,8 224x136 at 30,31 224x136, 120 frames, room 1024
+2d/mv/s13/ED_07/bg4_s.screen	px	80	work/qa/boxes/1345.png	shows 0,0 80x112 at 175,24 80x112, 390 frames, room 512
+2d/mv/s13/ED_07/obj_s.cells	px	48	work/qa/boxes/1346.png	at 73,28 48x80, 390 frames, room 1024
+2d/mv/s13/IN_01/bg0_s.screen	px	256	work/qa/boxes/1347.png	shows 0,0 256x192 at 0,0 256x192, 93 frames, room 640
+2d/mv/s13/IN_01/bg0_sb.screen	px	256	work/qa/boxes/1350.png	shows 0,0 256x192 at 0,192 256x192, 270 frames, room 640
+2d/mv/s13/IN_02_b/bg0_s.screen	px	160	work/qa/boxes/1351.png	shows 0,0 160x64 at 42,70 160x64, 156 frames, room 512
+2d/mv/s13/IN_02_b/bg1_s.screen	px	192	work/qa/boxes/1354.png	shows 0,0 192x64 at 42,70 192x64, 9 frames, room 512
+2d/mv/s13/IN_03/bg3_s.screen	px	96	work/qa/boxes/1357.png	shows 0,0 96x96 at 160,4 96x96, 150 frames, room 512
+2d/mv/s13/IN_04/bg0_s.screen	px	240	work/qa/boxes/1358.png	shows 0,0 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s13/KNA_02/bg1_s.screen	px	96	work/qa/boxes/1359.png	shows 0,24 96x112 at 155,24 96x112, 99 frames, room 1024
+2d/mv/s13/KNA_04/bg1_s.screen	px	80	work/qa/boxes/1360.png	shows 0,0 80x128 at 173,24 80x128, 120 frames, room 512
+2d/mv/s13/KNA_04/obj0_s.cells	px	16	work/qa/boxes/1361.png	at 65,51 16x56, 120 frames, room 1024
+2d/mv/s13/KNA_05_BD/bg3_s.screen	px	96	work/qa/boxes/1362.png	shows 0,8 96x120 at 142,40 96x120, 6 frames, room 512
+2d/mv/s13/KNA_05_GD/obj_s.cells	px	249	work/qa/boxes/1363.png	at 3,24 249x91, 264 frames, room 1024
+2d/mv/s13/KNA_06/bg0_s.screen	px	96	work/qa/boxes/1364.png	shows 0,24 96x144 at 146,24 96x144, 120 frames, room 512
+2d/mv/s13/KNB_01_a/obj_s.cells	px	96	work/qa/boxes/1365.png	at 152,3 96x152, 96 frames, room 1024
+2d/mv/s13/KNB_01_b/obj_s.cells	px	64	work/qa/boxes/1366.png	at 191,24 64x88, 90 frames, room 1024
+2d/mv/s13/KNB_02/bg1_s.screen	px	144	work/qa/boxes/1367.png	shows 0,0 144x144 at 60,24 144x144, 117 frames, room 1024
+2d/mv/s13/KNB_02/bg2_s.screen	px	208	work/qa/boxes/1368.png	shows 0,0 208x104 at 25,42 208x104, 117 frames, room 512
+2d/mv/s13/KNB_03/bg4_s.screen	px	192	work/qa/boxes/1369.png	shows 0,8 192x136 at 27,32 192x136, 108 frames, room 1024
+2d/mv/s13/KNB_03/bg5_s.screen	px	80	work/qa/boxes/1370.png	shows 0,0 80x72 at 160,24 80x72, 66 frames, room 512
+2d/mv/s13/KNB_03/bg6_s.screen	px	80	work/qa/boxes/1371.png	shows 0,0 80x96 at 160,24 80x96, 60 frames, room 512
+2d/mv/s13/KNB_03/obj_s.cells	px	75	work/qa/boxes/1372.png	at 91,36 75x109, 108 frames, room 1024
+2d/mv/s13/KNB_05_BD/obj_s.cells	px	215	work/qa/boxes/1373.png	at 38,27 215x165, 171 frames, room 1024
+2d/mv/s13/KNC_02/bg2_s.screen	px	48	work/qa/boxes/1374.png	shows 0,0 48x72 at 194,24 48x72, 84 frames, room 1024
+2d/mv/s13/KNC_03/bg1_s.screen	px	64	work/qa/boxes/1375.png	shows 0,24 64x80 at 184,25 64x80, 57 frames, room 512
+2d/mv/s13/KNC_04_BD/obj_s.cells	px	152	work/qa/boxes/1376.png	at 71,28 152x56, 78 frames, room 1024
+2d/mv/s13/KNC_05_GD/obj_s.cells	px	183	work/qa/boxes/1377.png	at 1,24 183x123, 171 frames, room 1024
+2d/mv/s13/OP_01/bg0_m.screen	px	256	work/qa/boxes/1378.png	shows 0,0 256x192 at 0,192 256x192, 543 frames, room 1024
+2d/mv/s13/OP_01/bg1_m.screen	px	160	work/qa/boxes/1379.png	shows 0,0 160x96 at 0,286 160x96, 138 frames, room 512
+2d/mv/s13/OP_01/bg3_s.screen	px	32	work/qa/boxes/1380.png	shows 0,0 32x88 at 150,85 32x88, 1293 frames, room 1024
+2d/mv/s13/OP_01/obj_s.cells	px	124	work/qa/boxes/1381.png	at 11,10 124x96, 1083 frames, room 1024
+2d/mv/s13/OP_02/bg0_m.screen	px	256	work/qa/boxes/1382.png	shows 0,0 256x136 at 0,218 256x136, 168 frames, room 512
+2d/mv/s13/OP_02/bg2_s.screen	px	80	work/qa/boxes/1383.png	shows 16,0 80x176 at 15,0 80x176, 309 frames, room 1024
+2d/mv/s13/OP_02/obj_s.cells	px	84	work/qa/boxes/1384.png	at 23,28 84x128, 36 frames, room 1024
+2d/mv/s13/OP_03/bg1_m.screen	px	208	work/qa/boxes/1385.png	shows 0,8 208x152 at 30,229 208x152, 198 frames, room 512
+2d/mv/s13/OP_03/bg2_m.screen	px	256	work/qa/boxes/1386.png	shows 0,0 256x192 at 0,192 256x192, 45 frames, room 1024
+2d/mv/s13/OP_03/bg3_s.screen	px	144	work/qa/boxes/1387.png	shows 0,0 144x192 at 0,0 144x192, 543 frames, room 1024
+2d/mv/s13/OP_03/obj_m.cells	px	80	work/qa/boxes/1388.png	at 159,199 80x88, 318 frames, room 1024
+2d/mv/s13/OP_03/obj_s.cells	px	246	work/qa/boxes/1389.png	at 2,5 246x181, 678 frames, room 1024
+2d/mv/s13/OV_01/obj_s.cells	px	165	work/qa/boxes/1390.png	at 80,25 165x71, 483 frames, room 1024
+2d/mv/s13/PLA_01_GK/bg7_s.screen	px	224	work/qa/boxes/1391.png	shows 0,0 224x88 at 16,47 224x88, 138 frames, room 512
+2d/mv/s13/PLA_01_GK/bg8_s.screen	px	208	work/qa/boxes/1392.png	shows 0,0 208x88 at 18,94 208x88, 21 frames, room 512
+2d/mv/s13/PLA_01_GK/obj_s.cells	px	160	work/qa/boxes/1393.png	at 50,122 160x64, 138 frames, room 1024
+2d/mv/s13/PLC_01_GK/bg6_s.screen	px	208	work/qa/boxes/1394.png	shows 0,0 208x112 at 26,64 208x112, 51 frames, room 1024
+2d/mv/s13/PLC_01_GK/bg7_s.screen	px	208	work/qa/boxes/1395.png	shows 0,0 208x96 at 26,64 208x96, 126 frames, room 512
+2d/mv/s14/ED_01/bg0_s.screen	px	240	work/qa/boxes/1396.png	shows 0,0 240x144 at 0,24 240x144, 168 frames, room 1024
+2d/mv/s14/ED_02/bg2_s.screen	px	176	work/qa/boxes/1397.png	shows 0,0 176x80 at 0,24 176x80, 90 frames, room 1024
+2d/mv/s14/ED_03/bg4_s.screen	px	144	work/qa/boxes/1398.png	shows 0,8 144x40 at 108,27 144x40, 66 frames, room 512
+2d/mv/s14/ED_05/bg2_s.screen	px	144	work/qa/boxes/1399.png	shows 0,8 144x80 at 46,86 144x80, 165 frames, room 512
+2d/mv/s14/IN_02_b/bg0_s.screen	px	192	work/qa/boxes/1400.png	shows 0,0 192x40 at 26,74 192x40, 135 frames, room 512
+2d/mv/s14/IN_02_b/bg1_s.screen	px	240	work/qa/boxes/1403.png	shows 96,0 240x40 at 6,74 240x40, 9 frames, room 512
+2d/mv/s14/IN_03/bg1_s.screen	px	64	work/qa/boxes/1406.png	shows 0,0 64x112 at 186,56 64x112, 258 frames, room 1024
+2d/mv/s14/IN_03/bg2_s.screen	px	80	work/qa/boxes/1407.png	shows 0,8 80x136 at 0,31 80x136, 216 frames, room 512
+2d/mv/s14/KNA_01_a/bg0_s.screen	px	240	work/qa/boxes/1408.png	shows 0,0 240x144 at 0,24 240x144, 165 frames, room 1024
+2d/mv/s14/KNA_01_a/bg2_s.screen	px	144	work/qa/boxes/1411.png	shows 0,0 144x88 at 0,24 144x88, 108 frames, room 1024
+2d/mv/s14/KNA_01_a/bg3_s.screen	px	80	work/qa/boxes/1412.png	shows 0,0 80x48 at 163,24 80x48, 108 frames, room 512
+2d/mv/s14/KNA_01_b/bg2_s.screen	px	192	work/qa/boxes/1413.png	shows 0,0 192x56 at 0,24 192x56, 90 frames, room 1024
+2d/mv/s14/KNA_02/obj_s.cells	px	244	work/qa/boxes/1414.png	at 0,24 244x124, 165 frames, room 1024
+2d/mv/s14/KNA_03_BD/bg1_s.screen	px	240	work/qa/boxes/1415.png	shows 96,0 240x128 at 11,40 240x128, 192 frames, room 1024
+2d/mv/s14/KNA_03_GD/bg1_s.screen	px	240	work/qa/boxes/1417.png	shows 0,0 240x144 at 3,24 240x144, 192 frames, room 1024
+2d/mv/s14/KNA_03_GD/bg4_sa.screen	px	144	work/qa/boxes/1419.png	shows 0,0 144x48 at 58,22 144x48, 30 frames, room 512
+2d/mv/s14/KNA_03_GD/bg4_sb.screen	px	144	work/qa/boxes/1420.png	shows 16,8 144x56 at 64,122 144x56, 69 frames, room 512
+2d/mv/s14/KNA_03_GD/obj_s.cells	px	248	work/qa/boxes/1421.png	at 8,32 248x89, 192 frames, room 1024
+2d/mv/s14/KNA_04/obj_s.cells	px	84	work/qa/boxes/1422.png	at 37,38 84x25, 108 frames, room 1024
+2d/mv/s14/KNB_04_a/bg0_s.screen	px	96	work/qa/boxes/1423.png	shows 16,0 96x48 at 159,24 96x48, 123 frames, room 1024
+2d/mv/s14/KNB_04_a/bg1_s.screen	px	144	work/qa/boxes/1424.png	shows 0,8 144x80 at 0,31 144x80, 165 frames, room 512
+2d/mv/s14/KNB_04_b/bg0_s.screen	px	96	work/qa/boxes/1425.png	shows 0,0 96x56 at 37,39 96x56, 63 frames, room 1024
+2d/mv/s14/KNB_05/bg0_s.screen	px	240	work/qa/boxes/1426.png	shows 0,8 240x144 at 0,24 240x144, 120 frames, room 1024
+2d/mv/s14/KNB_06/bg1_s.screen	px	80	work/qa/boxes/1427.png	shows 0,0 80x112 at 0,24 80x112, 165 frames, room 512
+2d/mv/s14/KNB_06/bg2_s.screen	px	80	work/qa/boxes/1428.png	shows 0,0 80x32 at 163,29 80x32, 165 frames, room 1024
+2d/mv/s14/KNC_01_BD/obj_s.cells	px	154	work/qa/boxes/1429.png	at 96,18 154x61, 108 frames, room 1024
+2d/mv/s14/KNC_03/bg2_s.screen	px	64	work/qa/boxes/1430.png	shows 0,0 64x80 at 168,6 64x80, 114 frames, room 512
+2d/mv/s14/OP_01/bg1_m.screen	px	192	work/qa/boxes/1431.png	shows 0,16 192x112 at 0,269 192x112, 348 frames, room 1024
+2d/mv/s14/OP_01/bg1_s.screen	px	96	work/qa/boxes/1432.png	shows 0,0 96x96 at 149,10 96x96, 1248 frames, room 1024
+2d/mv/s14/OP_01/bg2_s.screen	px	96	work/qa/boxes/1433.png	shows 0,0 96x88 at 149,102 96x88, 1143 frames, room 1024
+2d/mv/s14/OP_01/obj_m.cells	px	80	work/qa/boxes/1434.png	at 165,240 80x144, 438 frames, room 1024
+2d/mv/s14/OP_01/obj_s.cells	px	120	work/qa/boxes/1435.png	at 18,17 120x64, 909 frames, room 1024
+2d/mv/s14/OP_02/bg2_s.screen	px	80	work/qa/boxes/1436.png	shows 0,0 80x120 at 13,34 80x120, 468 frames, room 1024
+2d/mv/s14/OP_02/bg3_s.screen	px	48	work/qa/boxes/1437.png	shows 0,0 48x104 at 195,10 48x104, 258 frames, room 512
+2d/mv/s14/OP_03/bg0_m.screen	px	256	work/qa/boxes/1438.png	shows 0,0 256x192 at 0,192 256x192, 480 frames, room 1024
+2d/mv/s14/OP_03/bg1_m.screen	px	176	work/qa/boxes/1439.png	shows 0,0 176x192 at 0,192 176x192, 333 frames, room 512
+2d/mv/s14/OP_04/bg0_m.screen	px	256	work/qa/boxes/1440.png	shows 0,0 256x192 at 0,192 256x192, 162 frames, room 1024
+2d/mv/s14/OP_04/bg0_s.screen	px	256	work/qa/boxes/1441.png	shows 0,0 256x96 at 0,0 256x96, 795 frames, room 1024
+2d/mv/s14/OP_04/bg1_m.screen	px	128	work/qa/boxes/1442.png	shows 0,0 128x144 at 126,192 128x144, 270 frames, room 512
+2d/mv/s14/OP_04/bg2_m.screen	px	256	work/qa/boxes/1443.png	shows 0,0 256x192 at 0,192 256x192, 3 frames, room 1024
+2d/mv/s14/OP_04/bg2_s.screen	px	112	work/qa/boxes/1444.png	shows 0,0 112x144 at 0,47 112x144, 528 frames, room 1024
+2d/mv/s14/OP_04/obj_s.cells	px	64	work/qa/boxes/1445.png	at 181,63 64x80, 678 frames, room 1024
+2d/mv/s14/OV_01/bg0_s.screen	px	240	work/qa/boxes/1446.png	shows 0,24 240x144 at 0,24 240x144, 375 frames, room 1024
+2d/mv/s14/OV_01/obj_s.cells	px	18	work/qa/boxes/1447.png	at 58,29 18x105, 375 frames, room 1024
+2d/mv/s14/PLA_01_GK/bg14_s.screen	px	208	work/qa/boxes/1448.png	shows 0,0 208x96 at 43,4 208x96, 120 frames, room 1024
+2d/mv/s14/PLA_01_GK/obj_s.cells	px	231	work/qa/boxes/1449.png	at 1,16 231x168, 120 frames, room 1024
+2d/mv/s14/PLC_01_GK/bg10_s.screen	px	128	work/qa/boxes/1450.png	shows 0,0 128x144 at 13,7 128x144, 39 frames, room 512
+2d/mv/s14/PLC_01_GK/obj_s.cells	px	241	work/qa/boxes/1451.png	at 8,41 241x148, 30 frames, room 1024
+2d/mv/s14/PLD_01_GK/bg5_s.screen	px	256	work/qa/boxes/1452.png	shows 0,8 256x104 at 0,0 256x104, 330 frames, room 1024
+2d/mv/s14/PLD_01_GK/bg8_s.screen	px	208	work/qa/boxes/1453.png	shows 0,0 208x96 at 9,94 208x96, 48 frames, room 512
+2d/mv/s14/PLD_01_GK/obj_s.cells	px	239	work/qa/boxes/1454.png	at 7,0 239x96, 171 frames, room 1452
+2d/mv/s15/IN_01_a/bg7_s.screen	px	208	work/qa/boxes/1455.png	shows 0,0 208x64 at 26,67 208x64, 231 frames, room 512
+2d/mv/s15/IN_01_a/obj_s.cells	px	215	work/qa/boxes/1457.png	at 0,0 215x192, 780 frames, room 1024
+2d/mv/s15/IN_02_b/bg0_s.screen	px	224	work/qa/boxes/1458.png	shows 0,8 224x56 at 14,121 224x56, 240 frames, room 1024
+2d/mv/s15/IN_04_b/bg0_s.screen	px	208	work/qa/boxes/1468.png	shows 0,8 208x96 at 27,33 208x96, 132 frames, room 1024
+2d/mv/s15/IN_05_a/bg0_s.screen	px	144	work/qa/boxes/1469.png	shows 0,0 144x136 at 64,26 144x136, 162 frames, room 1024
+2d/mv/s15/IN_05_b/bg0_s.screen	px	192	work/qa/boxes/1470.png	shows 0,0 192x88 at 25,30 192x88, 132 frames, room 1024
+2d/mv/s15/IN_06/bg1_s.screen	px	64	work/qa/boxes/1471.png	shows 0,0 64x96 at 0,24 64x96, 162 frames, room 1024
+2d/mv/s15/IN_08/bg2_s.screen	px	128	work/qa/boxes/1472.png	shows 0,0 128x120 at 40,24 128x120, 102 frames, room 1024
+2d/mv/s15/IN_08/bg3_s.screen	px	240	work/qa/boxes/1473.png	shows 0,0 240x144 at 3,24 240x144, 108 frames, room 1024
+2d/mv/s15/IN_08/bg6_s.screen	px	128	work/qa/boxes/1474.png	shows 0,0 128x120 at 40,24 128x120, 90 frames, room 1024
+2d/mv/s15/IN_09_a/bg1_s.screen	px	64	work/qa/boxes/1475.png	shows 0,0 64x80 at 177,6 64x80, 165 frames, room 1024
+2d/mv/s15/IN_09_a/bg2_s.screen	px	64	work/qa/boxes/1476.png	shows 0,0 64x88 at 10,90 64x88, 114 frames, room 1024
+2d/mv/s15/IN_09_b/bg1_s.screen	px	64	work/qa/boxes/1477.png	shows 0,0 64x72 at 147,24 64x72, 213 frames, room 1024
+2d/mv/s15/IN_09_b/bg2_s.screen	px	16	work/qa/boxes/1478.png	shows 0,0 16x56 at 16,39 16x56, 231 frames, room 1024
+2d/mv/s15/IN_10_a/bg1_s.screen	px	64	work/qa/boxes/1479.png	shows 0,0 64x120 at 0,24 64x120, 162 frames, room 1024
+2d/mv/s15/IN_10_a/bg2_s.screen	px	16	work/qa/boxes/1480.png	shows 0,0 16x24 at 83,41 16x24, 180 frames, room 512
+2d/mv/s15/IN_12/bg0_s.screen	px	240	work/qa/boxes/1481.png	shows 0,24 240x96 at 0,69 240x96, 93 frames, room 1024
+2d/mv/s15/IN_13/bg1_s.screen	px	208	work/qa/boxes/1482.png	shows 0,0 208x144 at 11,25 208x144, 180 frames, room 1024
+2d/mv/s15/KNA_01/bg0_s.screen	px	64	work/qa/boxes/1483.png	shows 0,8 64x104 at 177,30 64x104, 96 frames, room 512
+2d/mv/s15/KNA_01/bg3_s.screen	px	208	work/qa/boxes/1484.png	shows 0,0 208x144 at 0,24 208x144, 120 frames, room 512
+2d/mv/s15/KNA_02_BD/bg1_s.screen	px	240	work/qa/boxes/1485.png	shows 0,0 240x136 at 0,30 240x136, 135 frames, room 1024
+2d/mv/s15/KNA_02_BD/bg2_s.screen	px	48	work/qa/boxes/1486.png	shows 0,8 48x56 at 30,33 48x56, 135 frames, room 1024
+2d/mv/s15/KNA_04_BD/bg1_s.screen	px	192	work/qa/boxes/1487.png	shows 0,8 192x96 at 30,28 192x96, 180 frames, room 1024
+2d/mv/s15/KNB_01_BD/bg1_s.screen	px	176	work/qa/boxes/1488.png	shows 0,0 176x24 at 40,138 176x24, 135 frames, room 1024
+2d/mv/s15/KNB_01_GD/bg1_s.screen	px	80	work/qa/boxes/1489.png	shows 0,16 80x80 at 168,29 80x80, 135 frames, room 1024
+2d/mv/s15/KNB_02_GD/bg2_s.screen	px	80	work/qa/boxes/1490.png	shows 0,8 80x96 at 130,86 80x96, 156 frames, room 1024
+2d/mv/s15/KNB_04_BD/bg0_s.screen	px	240	work/qa/boxes/1493.png	shows 0,8 240x144 at 0,24 240x144, 180 frames, room 1024
+2d/mv/s15/KNB_05/obj_s.cells	px	88	work/qa/boxes/1494.png	at 167,8 88x112, 180 frames, room 1024
+2d/mv/s15/KNC_01/obj_s.cells	px	237	work/qa/boxes/1495.png	at 10,41 237x144, 270 frames, room 1024
+2d/mv/s15/KNC_06_BD/bg0_s.screen	px	240	work/qa/boxes/1496.png	shows 0,8 240x128 at 0,28 240x128, 210 frames, room 1024
+2d/mv/s15/KNC_06_BD/obj_s.cells	px	234	work/qa/boxes/1497.png	at 16,5 234x180, 210 frames, room 1024
+2d/mv/s15/KNC_07_GD/bg1_s.screen	px	64	work/qa/boxes/1498.png	shows 0,0 64x120 at 19,24 64x120, 51 frames, room 1024
+2d/mv/s15/KNC_09_BD/bg3_s.screen	px	192	work/qa/boxes/1502.png	shows 0,16 192x128 at 0,40 192x128, 195 frames, room 1024
+2d/mv/s15/KNC_09_BD/bg4_s.screen	px	192	work/qa/boxes/1503.png	shows 0,8 192x128 at 0,40 192x128, 195 frames, room 1024
+2d/mv/s15/KNC_09_BD/obj_s.cells	px	32	work/qa/boxes/1504.png	at 212,24 32x128, 171 frames, room 1024
+2d/mv/s15/KNC_09_BD3/obj_s.cells	px	32	work/qa/boxes/1505.png	at 209,25 32x128, 171 frames, room 1024
+2d/mv/s15/OP_01/bg0_s.screen	px	176	work/qa/boxes/1506.png	shows 32,0 176x192 at 67,0 176x192, 654 frames, room 1024
+2d/mv/s15/OP_01/bg2_s.screen	px	64	work/qa/boxes/1507.png	shows 0,0 64x88 at 137,13 64x88, 462 frames, room 512
+2d/mv/s15/OP_01/obj_s.cells	px	16	work/qa/boxes/1508.png	at 9,18 16x104, 237 frames, room 1024
+2d/mv/s15/OP_02/bg0_m.screen	px	256	work/qa/boxes/1509.png	shows 0,0 256x192 at 0,192 256x192, 144 frames, room 1024
+2d/mv/s15/OP_02/obj_m.cells	px	128	work/qa/boxes/1510.png	at 116,195 128x56, 294 frames, room 1024
+2d/mv/s15/OP_03/bg0_s.screen	px	256	work/qa/boxes/1511.png	shows 0,0 256x192 at 0,0 256x192, 144 frames, room 1024
+2d/mv/s15/OP_03/bg3_s.screen	px	192	work/qa/boxes/1512.png	shows 0,0 192x40 at 33,4 192x40, 294 frames, room 1024
+2d/mv/s15/OP_04/bg0_s.screen	px	160	work/qa/boxes/1513.png	shows 96,0 160x192 at 96,0 160x192, 645 frames, room 1024
+2d/mv/s15/OP_04/bg1_m.screen	px	192	work/qa/boxes/1514.png	shows 0,0 192x120 at 0,262 192x120, 795 frames, room 512
+2d/mv/s15/OP_04/bg2_m.screen	px	256	work/qa/boxes/1515.png	shows 0,0 256x192 at 0,192 256x192, 144 frames, room 1024
+2d/mv/s15/OP_04/obj_m.cells	px	201	work/qa/boxes/1516.png	at 55,192 201x191, 1230 frames, room 1024
+2d/mv/s15/OP_04/obj_s.cells	px	48	work/qa/boxes/1517.png	at 205,8 48x88, 414 frames, room 1024
+2d/mv/s15/OP_05/bg0_m.screen	px	256	work/qa/boxes/1518.png	shows 0,0 256x192 at 0,192 256x192, 591 frames, room 1024
+2d/mv/s15/OP_05/bg2_s.screen	px	176	work/qa/boxes/1519.png	shows 16,0 176x96 at 75,93 176x96, 102 frames, room 1024
+2d/mv/s15/OP_05/obj_m.cells	px	200	work/qa/boxes/1520.png	at 24,196 200x134, 591 frames, room 1024
+2d/mv/s15/OP_06/bg1_m.screen	px	160	work/qa/boxes/1521.png	shows 0,0 160x192 at 0,192 160x192, 183 frames, room 512
+2d/mv/s15/OP_06/bg1_s.screen	px	128	work/qa/boxes/1522.png	shows 48,8 128x128 at 119,8 128x128, 636 frames, room 1024
+2d/mv/s15/OP_06/bg2_s.screen	px	256	work/qa/boxes/1523.png	shows 0,8 256x120 at 0,68 256x120, 564 frames, room 1024
+2d/mv/s15/OP_06/bg3_s.screen	px	256	work/qa/boxes/1524.png	shows 0,0 256x128 at 0,60 256x128, 564 frames, room 1024
+2d/mv/s15/OP_06/bg4_m.screen	px	144	work/qa/boxes/1525.png	shows 0,0 144x192 at 112,192 144x192, 345 frames, room 1024
+2d/mv/s15/OP_06/bg4_s.screen	px	256	work/qa/boxes/1526.png	shows 0,0 256x128 at 0,58 256x128, 564 frames, room 1024
+2d/mv/s15/OP_06/bg5_m.screen	px	144	work/qa/boxes/1527.png	shows 0,0 144x192 at 109,192 144x192, 345 frames, room 1024
+2d/mv/s15/OP_06/bg6_s.screen	px	112	work/qa/boxes/1528.png	shows 64,8 112x128 at 138,7 112x128, 636 frames, room 1024
+2d/mv/s15/OP_06/bg7_s.screen	px	256	work/qa/boxes/1529.png	shows 0,8 256x120 at 0,68 256x120, 564 frames, room 1024
+2d/mv/s15/OP_06/bg9_m.screen	px	256	work/qa/boxes/1530.png	shows 0,0 256x192 at 0,192 256x192, 408 frames, room 1024
+2d/mv/s15/OP_06/obj_m.cells	px	64	work/qa/boxes/1531.png	at 192,192 64x144, 345 frames, room 1024
+2d/mv/s15/OP_06/obj_s.cells	px	96	work/qa/boxes/1532.png	at 46,0 96x72, 708 frames, room 1024
+2d/mv/s15/OV_02/bg1_s.screen	px	240	work/qa/boxes/1533.png	shows 0,0 240x136 at 0,25 240x136, 210 frames, room 512
+2d/mv/s15/OV_02_1/bg2_s.screen	px	32	work/qa/boxes/1537.png	shows 16,0 32x40 at 116,38 32x40, 90 frames, room 1024
+2d/mv/s15/OV_02_2/bg0_s.screen	px	240	work/qa/boxes/1538.png	shows 0,0 240x144 at 0,24 240x144, 90 frames, room 1024
+2d/mv/s15/OV_04/obj_s.cells	px	91	work/qa/boxes/1539.png	at 32,84 91x61, 330 frames, room 1024
+2d/mv/s15/OV_05_1/bg1_s.screen	px	128	work/qa/boxes/1540.png	shows 32,0 128x96 at 93,65 128x96, 570 frames, room 1024
+2d/mv/s15/OV_05_2/bg1_s.screen	px	96	work/qa/boxes/1541.png	shows 16,0 96x128 at 88,24 96x128, 570 frames, room 1024
+2d/mv/s15/PLA_01_GK/bg2_s.screen	px	256	work/qa/boxes/1542.png	shows 256,8 256x176 at 0,16 256x176, 780 frames, room 1024
+2d/mv/s15/PLA_01_GK/bg3_s.screen	px	256	work/qa/boxes/1543.png	shows 0,56 256x136 at 0,56 256x136, 18 frames, room 1024
+2d/mv/s15/PLA_01_GK/bg4_s.screen	px	256	work/qa/boxes/1544.png	shows 48,0 256x192 at 0,0 256x192, 18 frames, room 1024
+2d/mv/s15/PLA_01_GK/obj_s.cells	px	232	work/qa/boxes/1545.png	at 14,31 232x150, 780 frames, room 1024
+2d/mv/s15/SP_01/obj_s.cells	px	64	work/qa/boxes/1546.png	at 0,24 64x32, 132 frames, room 1024
+2d/mv/s15/SP_02/obj_s.cells	px	16	work/qa/boxes/1547.png	at 217,27 16x72, 132 frames, room 1024
+2d/mv/s15/SP_03/bg3_s.screen	px	64	work/qa/boxes/1548.png	shows 0,8 64x96 at 0,29 64x96, 219 frames, room 512
+2d/mv/s15/SP_04/bg1_s.screen	px	96	work/qa/boxes/1549.png	shows 16,8 96x120 at 128,45 96x120, 165 frames, room 512
+2d/mv/s15/SP_04/bg2_s.screen	px	96	work/qa/boxes/1550.png	shows 16,0 96x112 at 131,53 96x112, 210 frames, room 512
+2d/mv/s15/SP_04/bg3_s.screen	px	64	work/qa/boxes/1551.png	shows 48,0 64x128 at 146,24 64x128, 210 frames, room 1024
+2d/mv/s15/SP_11/bg2_s.screen	px	80	work/qa/boxes/1552.png	shows 0,0 80x136 at 169,24 80x136, 147 frames, room 512
+2d/mv/s15/SP_12/bg1_s.screen	px	64	work/qa/boxes/1553.png	shows 0,0 64x104 at 141,11 64x104, 129 frames, room 512
+2d/mv/s15/SP_13/bg0_s.screen	px	240	work/qa/boxes/1554.png	shows 0,0 240x88 at 13,52 240x88, 246 frames, room 1024
+2d/mv/title/bg3_m.screen	px	112	work/qa/boxes/1555.png	shows 32,0 112x144 at 89,228 112x144, 246 frames, room 1024
+2d/mv/title/bg5_s.screen	px	128	work/qa/boxes/1556.png	shows 16,0 128x128 at 81,227 128x128, 9 frames, room 1024
+2d/mv/title/bg6_s.screen	px	144	work/qa/boxes/1557.png	shows 0,0 144x184 at 65,6 144x184, 231 frames, room 1024
+2d/mv/title/obj_m.cells	px	120	work/qa/boxes/1558.png	at 72,0 120x48, 177 frames, room 1064
+3d/achieve.tex	px	256	work/qa/boxes/1560.png	at 0,247 256x72
+3d/cbf20.tex	px	9	work/qa/boxes/eye/cbf20.png	by eye: crest on the leader's headband (easy), at most 9x5, not readable; can stay
+3d/cbf22.tex	px	5	work/qa/boxes/eye/cbf22.png	by eye: crest on the leader's cap (hard), 5x5, not readable; can stay
+3d/glow3d.tex	px	101	work/qa/boxes/1564.png	at 134,194 101x164
+3d/govr/continue.tex	px	128	work/qa/boxes/1565.png	at 59,233 128x32
+3d/govr/no.tex	px	64	work/qa/boxes/1566.png	at 140,281 64x65
+3d/govr/yes.tex	px	64	work/qa/boxes/1567.png	at 40,281 64x65
+3d/hk/graph_t_221_105.tex	px	221	work/qa/boxes/eye/result_s08.png	by eye: graph at 18,248 221x105: 気合 in its top left corner, 時間 bottom right, about 30x12 each
+3d/hk/kiai_graph.tex	px	64	work/qa/boxes/1569.png	at 92,358 64x16
+3d/hk/next.tex	px	208	work/qa/boxes/1570.png	at 18,365 208x8
+3d/hk/stamp.tex	px	92	work/qa/boxes/eye/result_s08.png	by eye: stamp at 82,254 92x92 over the graph, lands bigger; vertical tilted text inside about 50x50
+3d/hk/thumb/s08.tex	px	45	work/qa/boxes/eye/thumb_s08.png	by eye: four thumbnails of 50x38 at 19,201 every 56 px; グオオオオオ in the 2nd and 4th, 45x12
+3d/hk/thumb/s09.tex	px	22	work/qa/boxes/eye/thumb_s09.png	by eye: three thumbnails of 50x38; green sign on the van in the first, 22x12, not readable
+3d/km/kiai_mark.tex	px	16	work/qa/boxes/1574.png	at 210,192 16x8
+3d/m_attack.tex	px	96	work/qa/boxes/1575.png	at 82,193 96x40
+3d/map/FieldTex.tex	px	25	work/qa/boxes/eye/map.png	by eye: signs painted on the town map: station name at 47,231 25x7, yellow shop sign 花田金物店 at 133,266 about 25x7
+3d/map/fudewaku.tex	px	224	work/qa/boxes/1577.png	at 16,225 224x121
+3d/map/fudewaku2.tex	px	224	work/qa/boxes/1578.png	at 16,225 224x121
+3d/menu/bus.tex	px	96	work/qa/boxes/1579.png	at 0,144 96x48
+3d/menu/fukidashi.tex	px	112	work/qa/boxes/1581.png	at 0,120 112x72
+3d/menu/g_p.tex	px	144	work/qa/boxes/1582.png	at 43,277 144x8
+3d/menu/g_s.tex	px	128	work/qa/boxes/1583.png	at 65,267 128x32
+3d/menu/kettei.tex	px	222	work/qa/boxes/1584.png	at 12,365 222x8
+3d/menu/m_m_lobbybtn.tex	px	161	work/qa/boxes/1585.png	at 45,310 161x24
+3d/menu/m_s_name.tex	px	224	work/qa/boxes/1588.png	at 10,149 224x32
+3d/menu/m_select.tex	px	96	work/qa/boxes/1589.png	at 6,110 96x72
+3d/menu/modoru.tex	px	64	work/qa/boxes/1592.png	at 92,303 64x32
+3d/menu/opt_btn1.tex	px	212	work/qa/boxes/1594.png	at 17,209 212x64
+3d/menu/opt_btn2.tex	px	212	work/qa/boxes/1595.png	at 25,287 212x65
+3d/menu/rank_level.tex	px	128	work/qa/boxes/1596.png	at 126,156 128x32
+3d/menu/songtitle.tex	px	160	work/qa/boxes/1597.png	at 44,211 160x24
+3d/menu/songtitle_b.tex	px	175	work/qa/boxes/1598.png	at 34,209 175x31
+3d/osu_text.tex	px	64	work/qa/boxes/1599.png	at 96,272 64x32
+3d/pause.tex	px	144	work/qa/boxes/1600.png	at 56,231 144x113
+3d/ren.tex	px	16	work/qa/boxes/1601.png	at 27,363 16x8
+3d/roll_base.tex	px	166	work/qa/boxes/eye/spinner.png	by eye: spinner disc at 46,208 166x166, it turns with the pen; three letters of about 40x40, 120 degrees apart
+3d/skip.tex	px	16	work/qa/boxes/1603.png	at 232,362 16x8
+3d/text_mawase.tex	px	64	work/qa/boxes/1605.png	at 96,320 64x32
+3d/touch_s.tex	px	16	work/qa/boxes/1606.png	at 232,362 16x8

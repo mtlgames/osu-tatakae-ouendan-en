@@ -51,6 +51,15 @@ writes a "go" code into r0, so the game does its own teardown and loading. The s
 | +0x194 | per player, 0x18 bytes: present, ..., name in UTF-16 at +4 |
 | +0x1F4 | leftover debug flag: draws `DBG:%d KIAI:%4d` during play (guess, not tried) |
 
+**Playing by itself** (verified: stages 8 and 9 played from the intro to their results): 0x0202F340 (note, result, ..)
+scores a note, result 0-3 = 300, 100, 50, miss. Its three callers have the result at 0x0202E004 (u16 in the note at +0x46,
+beats), 0x0203033C (r7, slides) and 0x020399C8 (r6, spinners); `warp.lua` HIT changes it there. A spinner is only won by
+turning it (SPIN circles the pen). That brings up the hit marks, combo counter, 達成, 押忍！ and the results' graph with its
+thumbnails, which no warp shows.
+
+Difficulty picks the squad and with it other pictures: at extra the cheerleaders' `3d/map/fudewaku2`, `rnk` and hall
+pictures; `3d/cbf2N` = the costume crest of difficulty N.
+
 Result ranks come from the counts (0x0203456C). Areas open by clears at the difficulty (table 0x02089774).
 
 ## Save
@@ -71,6 +80,9 @@ and the game loads its edited ones.
 - **1520 shots, 367,583 frames** (1 h 42 min), 173 lists. `tools/movies.py --list` gives length and users of each.
 - The viewer (`tools/debug/view.py`) opens stage 1's intro and swaps the first shot's name for the wanted one. A shot
   that uses one screen leaves the other as it was, so ignore the second screen in viewer pictures.
+- The list's timeline (object +0x44, 16 bytes a shot, start frame first) goes on while the viewer shows a shot: stage 1's
+  second shot would take over at frame 1,710 (`misc/end/endroll`, `s00/HT1_01`, `HT2_01`, `KI_01` are longer), so the
+  viewer moves that start out of reach.
 - Three shots name picture files that are not on the cartridge. `s02/ct06_1` and `test` are in no list and crash the game.
   `m04/KNA_05_GDa` (versus) loads only while `m04/KNA_05_BDb` is loaded too, as in its list; the viewer does the same.
   A new build must keep both in the list, in that order.

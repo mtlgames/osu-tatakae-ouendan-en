@@ -1,0 +1,18 @@
+id	op	where	style	text
+2d/mv/s02/01/bg2.screen	clear	122,22,16,148	-	-
+2d/mv/s02/01/bg2.screen	fill	14,140,124,28	#ffffff/#000000	-
+2d/mv/s02/01/bg2.screen	text	16,142,120,24	bubble:12	This is Sachiko Yamagata, an office worker.
+2d/mv/s15/SP_03/bg3_s.screen	fill	2,10,46,80	#ffffff	-
+2d/mv/s15/SP_03/bg3_s.screen	text	0,8,60,80	bubble:16	Fading away...
+2d/mv/s08/KNB_04/obj_s.cells	clear	32,14,28,102	-	-
+2d/mv/s08/KNB_04/obj_s.cells	text	16,24,46,84	narrow:15	Thunder!!
+2d/mv/s06/OP_01/obj_s.cells	cell	2,-120,-110,136,16,0,120	-	-
+2d/mv/s06/OP_01/obj_s.cells	cell	3,-101,-65,136,16,0,136	-	-
+2d/mv/s06/OP_01/obj_s.cells	cell	4,-84,-49,136,16,0,152	-	-
+2d/mv/s06/OP_01/obj_s.cells	text	0,120,136,16	bubble:13:#000000:#ffffff:r	Master potter Seizan Furin,
+2d/mv/s06/OP_01/obj_s.cells	text	0,136,136,16	bubble:13:#000000:#ffffff:r	at work on the pieces
+2d/mv/s06/OP_01/obj_s.cells	text	0,152,136,16	bubble:13:#000000:#ffffff:r	for his next exhibition.
+3d/menu/opt_btn1.tex	rows	10,7,36,18	-	-
+3d/menu/opt_btn1.tex	text	10,7,60,18	bubble:17:#ffffff::l	Rank
+3d/menu/opt_btn1.tex	rows	136,8,90,20	-	-
+3d/menu/opt_btn1.tex	text	130,8,94,20	bubble:17:#ffffff::r	Records
