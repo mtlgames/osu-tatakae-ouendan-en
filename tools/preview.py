@@ -9,12 +9,16 @@
   python -X utf8 tools/preview.py warp SCENE PLACE..   the same for screens that are no movie: the places of
         tools/debug/scenes.tsv, e.g. `warp menu options records` -> work/preview/<scene>/warp_<place>.png
   python -X utf8 tools/preview.py check SCENE..   what is not lettered yet, differs from the script or does not fit
+  python -X utf8 tools/preview.py pairs           every different lettered picture, one PNG each -> work/qa/pictures/pairs/
+        (for the reviewers: tools/review.py pictures)
 
 Needs work/qa/view_jp: view.py --all --hold 0 --every 20 --rom <the original> --out work/qa/view_jp.
 """
 import argparse
 import concurrent.futures
 import functools
+import hashlib
+import io
 import shutil
 import subprocess
 import sys
@@ -37,6 +41,7 @@ from skill import SKILL  # noqa: E402
 
 REPO = HERE.parent
 OUT = REPO / "work/preview"
+PAIRS = REPO / "work/qa/pictures/pairs"
 PAPER = "#7080a0"
 BOOTS = 4  # emulators at once in `game`
 
@@ -57,6 +62,28 @@ def pick(names):
 def rgba(pic, px):
     colours = gfx.decode(pic)[1]
     return Image.fromarray(colours[px], "RGBA")
+
+
+def lettered(pic, new):
+    """The picture letter() made, without what the game doesn't show: the old sprites of rebuilt cells, and what lies
+    under another sprite of the same cell (an English plate over the Japanese)."""
+    if pic.kind != "cells":
+        return rgba(pic, new)
+    rebuilt = new.boxes if isinstance(new, insert.Boxes) else []
+    whole = np.array(rgba(pic, new.px if rebuilt else new))
+    out = np.zeros_like(whole)
+    cells = gfx.read_cells(gfx.read(pic.map))
+    spots = insert._spots(cells)[0]
+    for c, cell in enumerate(cells):
+        # (x, y from the cell's centre, w, h, place in the picture), front first
+        parts = [b[1:7] for b in rebuilt if b[0] == c] or [(*o.box, *spots[c, k]) for k, o in enumerate(cell) if (c, k) in spots]
+        over = np.zeros((1024, 1024), bool)
+        for ox, oy, w, h, x, y in parts:
+            above = over[oy + 512:oy + 512 + h, ox + 512:ox + 512 + w]
+            shows = (whole[y:y + h, x:x + w, 3] > 0) & ~above
+            out[y:y + h, x:x + w][shows] = whole[y:y + h, x:x + w][shows]
+            above |= shows
+    return Image.fromarray(out, "RGBA")
 
 
 def ruled(im, box, zoom):
@@ -120,6 +147,59 @@ def cells_on_screen(pic):
     return out
 
 
+def side_by_side(r, old, new):
+    """Original left, English right (when there is one), with rulers, under the picture's id and English."""
+    ink = [b for b in (im.getbbox() for im in (old, new) if im) if b] or [(0, 0, 8, 8)]
+    size = [max(old.width, new.width if new else 0), max(old.height, new.height if new else 0)]
+    box = (max(min(b[0] for b in ink) - 4, 0), max(min(b[1] for b in ink) - 4, 0),
+           min(max(b[2] for b in ink) + 4, size[0]), min(max(b[3] for b in ink) + 4, size[1]))
+    zoom = 3 if box[2] - box[0] <= 140 else 2
+    parts = [ruled(im, box, zoom) for im in (old, new) if im]
+    tile = Image.new("RGB", (max(sum(p.width + 4 for p in parts), 260), parts[0].height + 26), "#404040")
+    x = 0
+    for p in parts:
+        tile.paste(p, (x, 26))
+        x += p.width + 4
+    d = ImageDraw.Draw(tile)
+    d.text((2, 0), r["id"], fill="#ffffff")
+    d.text((2, 12), r["en"][:tile.width // 6], fill="#80ff80")
+    return tile
+
+
+def pairs():
+    """One PNG per different lettered picture, for the picture review (tools/review.py pictures)."""
+    PAIRS.mkdir(parents=True, exist_ok=True)
+    text = {r["id"]: r for r in story.rows()}
+    done, bad = letter.edits()
+    jobs = [(pic, new, text[pic.id]) for pic in gfx.pictures()
+            if (new := done.get((pic.kind, pic.map, pic.tiles))) is not None]
+    seen, names = set(), set()
+    for (pic, _, _), (same, png) in zip(jobs, gfx.for_all(_pair, jobs)):
+        if same in seen:
+            continue
+        seen.add(same)
+        name = Path(pic.png).with_suffix("").as_posix().replace("/", "-").replace("~", "_v") + ".png"  # vqa.py: no ~ in ids
+        names.add(name)
+        (PAIRS / name).write_bytes(png)
+    for p in PAIRS.glob("*.png"):
+        if p.name not in names:
+            p.unlink()
+    print("\n".join([*bad, f"{len(names)} different pictures -> {PAIRS.relative_to(REPO).as_posix()}"]))
+    return 1 if bad else 0
+
+
+def _pair(job):
+    """(what tells two pictures apart, the PNG): runs in a worker."""
+    pic, new, row = job
+    old, new = lettered(pic, gfx.decode(pic)[0]), lettered(pic, new)
+    out = io.BytesIO()
+    tile = side_by_side(row, old, new)
+    page = Image.new("RGB", (max(tile.width, 900), tile.height), "#404040")  # vqa.py enlarges narrower ones, one at a time
+    page.paste(tile)
+    page.save(out, "PNG")
+    return hashlib.sha1(f"{old.size}".encode() + old.tobytes() + new.tobytes()).digest(), out.getvalue()
+
+
 def show(names, left):
     items = pick(names)
     kept = {line.split(" ")[0] for line in (REPO / "script/keep_jp.txt").read_text(encoding="utf-8").splitlines()}
@@ -139,25 +219,10 @@ def show(names, left):
         new, err = None, ""
         if r["id"] in ops:
             try:
-                px = letter.letter(pic, ops[r["id"]])
-                new = rgba(pic, px.px if isinstance(px, insert.Boxes) else px)
+                new = lettered(pic, letter.letter(pic, ops[r["id"]]))
             except gfx.DoesNotFit as e:
                 err = f"  !! {e}"
-        ink = [b for b in (im.getbbox() for im in (old, new) if im) if b] or [(0, 0, 8, 8)]
-        size = [max(old.width, new.width if new else 0), max(old.height, new.height if new else 0)]
-        box = (max(min(b[0] for b in ink) - 4, 0), max(min(b[1] for b in ink) - 4, 0),
-               min(max(b[2] for b in ink) + 4, size[0]), min(max(b[3] for b in ink) + 4, size[1]))
-        zoom = 3 if box[2] - box[0] <= 140 else 2
-        parts = [ruled(im, box, zoom) for im in (old, new) if im]
-        tile = Image.new("RGB", (max(sum(p.width + 4 for p in parts), 260), parts[0].height + 26), "#404040")
-        x = 0
-        for p in parts:
-            tile.paste(p, (x, 26))
-            x += p.width + 4
-        d = ImageDraw.Draw(tile)
-        d.text((2, 0), r["id"], fill="#ffffff")
-        d.text((2, 12), r["en"][:tile.width // 6], fill="#80ff80")
-        tiles.append(tile)
+        tiles.append(side_by_side(r, old, new))
         listing.append("\t".join((r["id"], pic.kind, r["en"], boxes.get(r["id"], "") + err)))
         if pic.kind == "cells":
             listing += [f"\t{c}" for c in cells_on_screen(pic)]
@@ -278,10 +343,14 @@ def check(scenes):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=["show", "game", "warp", "check"])
-    ap.add_argument("names", nargs="+")
+    ap.add_argument("what", choices=["show", "game", "warp", "check", "pairs"])
+    ap.add_argument("names", nargs="*")
     ap.add_argument("--left", action="store_true")
     a = ap.parse_args()
+    if a.what == "pairs":
+        return pairs()
+    if not a.names:
+        ap.error("which scene or id?")
     if a.what == "show":
         return show(a.names, a.left)
     if a.what == "warp":

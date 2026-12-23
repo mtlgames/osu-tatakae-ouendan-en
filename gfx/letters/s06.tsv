@@ -16,8 +16,17 @@ id	op	where	style	text
 2d/mv/s06/OP_01/bg1_s.screen	text	168,88,42,16	bubble:13:#000000:#ffffff	WHIRL
 2d/mv/s06/OP_01/bg0_m.screen	fill	4,144,60,32	#ffffff	-
 2d/mv/s06/OP_01/bg0_m.screen	text	4,144,60,32	bubble:16-18	Finished
-2d/mv/s06/OP_01/bg0_m.screen	heal	1,42,18,38	#ffffff~120	-
-2d/mv/s06/OP_01/bg0_m.screen	text	2,0,60,12	bubble:11:#ffffff::l	Hmm...
+2d/mv/s06/OP_01/bg0_m.screen	heal	1,43,15,34	#ffffff~250+1	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	6,57,12,4	#604830	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	4,61,14,4	#806848	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	3,65,15,9	#a08868	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	6,57,3,3	#000000	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	4,61,2,3	#000000	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	17,57,1,17	#181008	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	9,60,8,1	#584030	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	6,65,7,1	#705838	-
+2d/mv/s06/OP_01/bg0_m.screen	fill	0,74,3,7	#000000	-
+2d/mv/s06/OP_01/bg0_m.screen	text	0,66,42,18	bubble:12:#ffffff:#000000::2	Hmm...
 2d/mv/s06/OP_01/obj_m.cells	copy	10,1,12,56,90,1	-	-
 2d/mv/s06/OP_01/obj_m.cells	copy	22,1,12,56,90,1	-	-
 2d/mv/s06/OP_01/obj_m.cells	copy	34,1,12,56,90,1	-	-
@@ -33,15 +42,15 @@ id	op	where	style	text
 2d/mv/s06/OP_01/obj_m.cells	text	22,6,40,40	sfx:30-40:#ff60ff>#8000c0:#000000::2	A
 2d/mv/s06/OP_01/obj_m.cells	text	93,6,66,40	sfx:24-40:#ff60ff>#8000c0:#000000::2	DUD!
 2d/mv/s06/OP_01/obj_m.cells	text	16,52,130,26	sfx:18-28:#ff60ff>#d000ff:#000000::2	BLEH...
-2d/mv/s06/OP_01/bg1_m.screen	clear	128,20,32,111	-	-
+2d/mv/s06/OP_01/bg1_m.screen	clear	131,20,29,113	-	-
 2d/mv/s06/OP_01/bg1_m.screen	text	114,22,62,90	bubble:13-20	It's no good!!
 2d/mv/s06/OP_02/bg1_m.screen	heal	10,8,240,46	*	-
 2d/mv/s06/OP_02/bg1_m.screen	text	2,2,252,80	sfx:30-66:#ffe860>#ff4000:#000000::3:5	OUENDAAAN!!
-2d/mv/s06/OP_02/bg0_s.screen	clear	88,0,24,46	-	-
-2d/mv/s06/OP_02/bg0_s.screen	fill	58,2,53,44	#ffffff/#000000	-
-2d/mv/s06/OP_02/bg0_s.screen	text	60,4,49,40	narrow:12-14	Sensei! Your\nexhibition...
-2d/mv/s06/OP_02/bg0_s.screen	clear	20,0,39,59	-	-
-2d/mv/s06/OP_02/bg0_s.screen	text	17,4,43,52	narrow:11-14	It's only one month away!
+2d/mv/s06/OP_02/bg0_s.screen	clear	88,0,26,43	-	-
+2d/mv/s06/OP_02/bg0_s.screen	fill	19,0,35,52	#ffffff	-
+2d/mv/s06/OP_02/bg0_s.screen	fill	22,52,8,7	#ffffff	-
+2d/mv/s06/OP_02/bg0_s.screen	text	12,4,45,44	narrow:11-13	Sensei! Your\nexhibition...
+2d/mv/s06/OP_02/bg0_s.screen	text	83,0,35,46	narrow:11-12	It's only one month away!
 2d/mv/s06/OP_02/bg1_s.screen	heal	89,13,17,36	#000000~90+1	-
 2d/mv/s06/OP_02/bg1_s.screen	text	84,14,44,14	bubble:12:#000000:#ffffff	TWITCH
 2d/mv/s06/OP_02/bg1_s.screen	text	94,34,44,14	bubble:12:#000000:#ffffff	TWITCH
@@ -50,10 +59,20 @@ id	op	where	style	text
 2d/mv/s06/OP_02/obj_s.cells	text	0,110,40,40	narrow:13-16	I know\nthat!
 2d/mv/s06/OP_02/obj_s.cells	cell	1,0,-37,72,40,48,110	-	-
 2d/mv/s06/OP_02/obj_s.cells	text	56,116,56,28	sfx:18-28:#ffffff>#30a0ff:#000000::2:14	CLONK
-2d/mv/s06/OP_02/bg0_m.screen	copy	14,16,84,12,14,66	-	-
-2d/mv/s06/OP_02/bg0_m.screen	copy	14,28,84,12,14,66	-	-
-2d/mv/s06/OP_02/bg0_m.screen	copy	14,40,84,12,14,66	-	-
-2d/mv/s06/OP_02/bg0_m.screen	copy	14,52,84,12,14,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	10,13,62,3,10,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	10,16,62,12,10,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	10,28,62,12,10,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	10,40,62,12,10,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	10,52,62,12,10,66	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	72,13,26,4,72,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	72,17,26,8,72,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	72,25,26,16,72,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	72,41,26,24,72,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	98,13,8,4,98,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	98,17,8,13,98,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	98,30,3,21,98,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	98,51,3,3,98,9	-	-
+2d/mv/s06/OP_02/bg0_m.screen	copy	158,13,90,3,158,66	-	-
 2d/mv/s06/OP_02/bg0_m.screen	copy	158,16,90,12,158,66	-	-
 2d/mv/s06/OP_02/bg0_m.screen	copy	158,28,90,12,158,66	-	-
 2d/mv/s06/OP_02/bg0_m.screen	copy	158,40,90,12,158,66	-	-
@@ -77,7 +96,9 @@ id	op	where	style	text
 2d/mv/s06/IN_04/bg2_s.screen	fill	0,30,44,48	#ffffff	-
 2d/mv/s06/IN_04/bg2_s.screen	text	2,32,40,44	narrow:11-15	I'm in a\nslump!
 2d/mv/s06/IN_05/bg0_s.screen	clear	220,20,18,32	-	-
-2d/mv/s06/IN_05/bg0_s.screen	text	214,26,32,22	narrow:11-14	Sensei...
+2d/mv/s06/IN_05/bg0_s.screen	copy	209,0,19,96,212,0	-	-
+2d/mv/s06/IN_05/bg0_s.screen	copy	231,0,19,96,228,0	-	-
+2d/mv/s06/IN_05/bg0_s.screen	text	213,26,34,22	narrow:11-14	Sensei...
 2d/mv/s06/IN_05/bg1_s.screen	fill	0,0,80,96	#ffffff	-
 2d/mv/s06/IN_05/bg1_s.screen	text	3,6,74,84	bubble:13-16	Perhaps a hot spring, for a change of pace...?
 2d/mv/s06/IN_05/bg2_s.screen	fill	0,0,80,104	#ffffff	-
@@ -145,19 +166,22 @@ id	op	where	style	text
 2d/mv/s06/KNA_05_GD/obj_s.cells	text	0,128,56,16	narrow:12-14	magnificent!
 2d/mv/s06/KNA_07/bg0_s.screen	fill	32,10,48,84	#ffffff	-
 2d/mv/s06/KNA_07/bg0_s.screen	text	18,22,72,70	bubble:13-16::::o	It's still not enough...
-2d/mv/s06/KNA_07/bg0_s.screen	heal	108,2,17,54	*@lr	-
+2d/mv/s06/KNA_07/bg0_s.screen	copy	113,0,19,12,113,42	-	-
+2d/mv/s06/KNA_07/bg0_s.screen	copy	113,12,19,12,113,42	-	-
+2d/mv/s06/KNA_07/bg0_s.screen	copy	113,24,19,12,113,42	-	-
+2d/mv/s06/KNA_07/bg0_s.screen	copy	113,36,19,6,113,42	-	-
 2d/mv/s06/KNA_07/bg0_s.screen	fill	94,16,46,18	#ffffff/#000000	-
 2d/mv/s06/KNA_07/bg0_s.screen	text	95,17,44,16	bubble:12-14	Pottery
 2d/mv/s06/KNA_07/bg1_s.screen	fill	0,0,32,88	-	-
 2d/mv/s06/KNA_07/bg1_s.screen	text	0,16,32,18	bubble:11-14:#000000:#ffffff	Sigh...
-2d/mv/s06/PLB_01_NL/bg3_s.screen	fill	0,0,144,96	-	-
+2d/mv/s06/PLB_01_NL/bg3_s.screen	fill	0,0,152,96	-	-
 2d/mv/s06/PLB_01_NL/bg3_s.screen	text	2,8,140,80	sfx:24-48:#ff60ff>#3000ff:#000000::3:16	WHEEZE
 2d/mv/s06/KNB_01/obj_s.cells	cell	4,0,-128,64,128,0,128	-	-
 2d/mv/s06/KNB_01/obj_s.cells	text	0,138,64,100	bubble:14-20:#000000:#ffffff::2	Art\ntakes\nmuscle!
 2d/mv/s06/KNB_02/bg0_s.screen	clear	195,4,52,92	-	-
-2d/mv/s06/KNB_02/bg0_s.screen	text	188,12,60,80	narrow:13-16	Hi,\neverybody!
-2d/mv/s06/KNB_02/bg0_s.screen	clear	20,22,46,98	-	-
-2d/mv/s06/KNB_02/bg0_s.screen	text	10,30,62,92	bubble:13-16	Lovely!\nKeep it\nup!
+2d/mv/s06/KNB_02/bg0_s.screen	text	188,12,60,80	bubble:13-16	Lovely!\nKeep it\nup!
+2d/mv/s06/KNB_02/bg0_s.screen	clear	20,25,46,95	-	-
+2d/mv/s06/KNB_02/bg0_s.screen	text	8,30,58,88	bubble:13-15	Hi,\neverybody!
 2d/mv/s06/KNC_01/bg3_s.screen	fill	0,0,240,128	-	-
 2d/mv/s06/KNC_01/bg3_s.screen	text	164,4,72,60	bubble:14-19:#000000:#ffffff::2	Even\npottery
 2d/mv/s06/KNC_01/bg3_s.screen	text	0,70,84,54	bubble:14-19:#000000:#ffffff::2	is rhythm,\nyo!
@@ -166,29 +190,37 @@ id	op	where	style	text
 2d/mv/s06/KNC_03/bg3_s.screen	text	146,8,94,40	sfx:28-40:#ffe060>#ff3000:#000000::3:-8	OOOH
 2d/mv/s06/ED_01/bg0_s.screen	fill	45,58,47,48	#ffffff/#000000	-
 2d/mv/s06/ED_01/bg0_s.screen	text	46,60,45,44	narrow:11-14	Seizan\nFurin\nExhibition
+2d/mv/s06/ED_01/bg0_s.screen	fill	57,106,22,6	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	74,112,6,15	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	68,127,14,6	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	63,133,19,11	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	68,132,6,2	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	66,128,5,7	#ffffff	-
+2d/mv/s06/ED_01/bg0_s.screen	fill	63,132,4,3	#ffffff	-
 2d/mv/s06/ED_01/bg0_s.screen	fill	116,72,66,28	#807870/#403830	-
 2d/mv/s06/ED_01/bg0_s.screen	text	117,73,64,26	narrow:11-14:#ffffff	Great Japan\nArt Museum
 2d/mv/s06/ED_01/bg1_s.screen	fill	0,0,48,116	-	-
 2d/mv/s06/ED_01/bg1_s.screen	text	0,2,46,108	narrow:12-14:#000000:#ffffff::2	The\nSeizan\nshow is\npacked\nevery\nday!
-2d/mv/s06/ED_02/bg0_s.screen	fill	7,7,212,40	#ffffff/#000000	-
-2d/mv/s06/ED_02/bg0_s.screen	text	9,9,208,36	bubble:14-18	Seizan Furin-san Named\nLiving National Treasure
-2d/mv/s06/ED_02/bg0_s.screen	fill	84,0,80,8	#f0f0f0	-
-2d/mv/s06/ED_02/bg0_s.screen	text	84,0,80,9	narrow:11	Art News
+2d/mv/s06/ED_02/bg0_s.screen	fill	7,6,212,7	#f0f0f0	-
+2d/mv/s06/ED_02/bg0_s.screen	fill	7,12,212,34	#ffffff/#000000	-
+2d/mv/s06/ED_02/bg0_s.screen	text	9,13,208,32	bubble:13-16	Seizan Furin-san Named\nLiving National Treasure
+2d/mv/s06/ED_02/bg0_s.screen	fill	84,0,80,11	#f0f0f0	-
+2d/mv/s06/ED_02/bg0_s.screen	text	84,0,80,11	narrow:11	Art News
 2d/mv/s06/ED_02/bg0_s.screen	fill	223,8,29,88	#c0c0c0	-
-2d/mv/s06/ED_02/bg0_s.screen	text	222,10,28,80	bubble:11-14	Art\nNews
+2d/mv/s06/ED_02/bg0_s.screen	text	224,10,27,80	narrow:11-13	Art\nNews
 2d/mv/s06/ED_02/bg0_s.screen	fill	198,50,20,94	#f0f0f0	-
 2d/mv/s06/ED_02/bg0_s.screen	fill	146,87,52,12	#f0f0f0	-
 2d/mv/s06/ED_02/bg0_s.screen	text	140,87,64,12	narrow:11	Seizan Furin-san
-2d/mv/s06/ED_02/bg0_s.screen	fill	178,52,44,42	#ffffff/#000000	-
-2d/mv/s06/ED_02/bg0_s.screen	text	179,54,42,38	narrow:12-14	Free and\noriginal
+2d/mv/s06/ED_02/bg0_s.screen	fill	179,49,42,36	#ffffff/#000000	-
+2d/mv/s06/ED_02/bg0_s.screen	text	180,50,40,34	narrow:12-14	Free and\noriginal
 2d/mv/s06/ED_02/bg0_s.screen	fill	34,131,142,12	#f0f0f0	-
 2d/mv/s06/ED_02/bg0_s.screen	text	34,131,142,12	narrow:11	His masterpiece, Vase of the Goddess
 2d/mv/s06/ED_03/bg1_s.screen	fill	4,0,56,90	#ffffff	-
 2d/mv/s06/ED_03/bg1_s.screen	text	2,8,68,74	bubble:13-16	Sensei! A few words, please!
 2d/mv/s06/ED_03/obj_s.cells	cell	0,0,0,40,40,0,48	-	-
-2d/mv/s06/ED_03/obj_s.cells	cell	1,0,0,32,40,48,48	-	-
+2d/mv/s06/ED_03/obj_s.cells	cell	1,-4,0,40,40,48,48	-	-
 2d/mv/s06/ED_03/obj_s.cells	text	0,56,40,22	bubble:12-14:#000000::::18	CHEER
-2d/mv/s06/ED_03/obj_s.cells	text	48,56,32,22	narrow:11-14:#000000::::-18	CHEER
+2d/mv/s06/ED_03/obj_s.cells	text	48,56,40,22	bubble:12-14:#000000::::-18	CHEER
 2d/mv/s06/ED_04/bg2_s.screen	fill	40,0,30,110	#ffffff	-
 2d/mv/s06/ED_04/bg2_s.screen	text	10,24,70,60	bubble:14-18	Pottery\nis...
 2d/mv/s06/ED_05/obj_s.cells	cell	1,-7,1,40,40,0,116	-	-

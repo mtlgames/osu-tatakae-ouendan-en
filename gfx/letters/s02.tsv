@@ -44,7 +44,7 @@ id	op	where	style	text
 2d/mv/s02/01/obj0_tu.cells	fill	60,119,5,24	#ffffff	-
 2d/mv/s02/01/obj0_tu.cells	text	3,125,64,24	narrow:13-14:#f80000::::12	The Next\nPresident
 2d/mv/s02/01/bg6.screen	clear	2,12,30,48	-	-
-2d/mv/s02/01/bg6.screen	text	2,12,40,46	bubble:11-13	Come to me, baby!
+2d/mv/s02/01/bg6.screen	text	0,12,38,46	bubble:11-13	Come to me, baby!
 2d/mv/s02/01/bg6.screen	fill	96,21,6,11	#ffffff	-
 2d/mv/s02/01/bg6.screen	fill	102,18,7,12	#ffffff	-
 2d/mv/s02/01/bg6.screen	fill	108,15,7,13	#ffffff	-
@@ -52,12 +52,19 @@ id	op	where	style	text
 2d/mv/s02/01/bg6.screen	fill	123,9,9,13	#ffffff	-
 2d/mv/s02/01/bg6.screen	fill	134,4,11,15	#ffffff	-
 2d/mv/s02/01/bg6.screen	fill	145,0,11,15	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	118,9,6,4	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	126,6,5,4	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	135,0,8,5	#ffffff	-
 2d/mv/s02/01/bg6.screen	text	93,9,70,16	bubble:11-13:::::18	Ha ha ha ha
 2d/mv/s02/01/bg6.screen	clear	184,6,16,48	-	-
-2d/mv/s02/01/bg6.screen	text	176,10,36,40	bubble:11-13	Oh, Junior!
+2d/mv/s02/01/bg6.screen	text	173,10,35,40	bubble:11-13	Oh, Junior!
 2d/mv/s02/01/bg6.screen	clear	207,58,18,56	-	-
 2d/mv/s02/01/bg6.screen	text	194,74,44,20	bubble:18	...
 2d/mv/s02/01/bg6.screen	heal	104,90,32,62	#ff0000~130+1	-
+2d/mv/s02/01/bg6.screen	fill	112,99,14,16	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	117,120,8,8	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	118,135,7,5	#ffffff	-
+2d/mv/s02/01/bg6.screen	fill	118,146,7,4	#ffffff	-
 2d/mv/s02/01/bg6.screen	text	94,86,52,18	bubble:13-14:#ff0000:#ffffff::2:8	SWOON
 2d/mv/s02/01/bg7.screen	clear	34,0,131,66	-	-
 2d/mv/s02/01/bg7.screen	clear	20,66,80,40	-	-
@@ -65,6 +72,9 @@ id	op	where	style	text
 2d/mv/s02/01/bg7.screen	text	20,68,80,36	sfx:20-30:#ff0000:#000000::3:15	KYAAA!
 2d/mv/s02/01/bg10.screen	clear	22,0,60,31	-	-
 2d/mv/s02/01/bg10.screen	clear	19,29,41,26	-	-
+2d/mv/s02/01/bg10.screen	clear	13,29,8,12	-	-
+2d/mv/s02/01/bg10.screen	clear	46,39,14,20	-	-
+2d/mv/s02/01/bg10.screen	copy	46,39,13,20,30,57	-	-
 2d/mv/s02/01/bg10.screen	text	16,1,68,30	sfx:18-26:#ff0000:#000000::2:12	KYAAA!
 2d/mv/s02/01/bg10.screen	text	14,32,50,22	bubble:14-16:#ff0000:#000000::2:12	KYAAA!
 2d/mv/s02/01/bg8.screen	clear	78,3,9,46	-	-
@@ -81,12 +91,20 @@ id	op	where	style	text
 2d/mv/s02/01/bg13.screen	fill	100,0,14,30	-	-
 2d/mv/s02/01/bg13.screen	fill	112,0,28,30	-	-
 2d/mv/s02/01/bg13.screen	fill	140,0,40,26	-	-
-2d/mv/s02/01/bg13.screen	fill	108,28,24,28	-	-
+2d/mv/s02/01/bg13.screen	fill	100,28,14,26	-	-
+2d/mv/s02/01/bg13.screen	fill	114,28,14,14	-	-
+2d/mv/s02/01/bg13.screen	fill	100,5,22,2	#202020	-
+2d/mv/s02/01/bg13.screen	fill	114,9,26,2	#202020	-
+2d/mv/s02/01/bg13.screen	fill	104,1,16,1	#202020	-
 2d/mv/s02/01/bg13.screen	text	94,4,96,40	sfx:30-38:#000000:#ffffff::3:12	WHAM!
 2d/mv/s02/01/bg13~2.screen	fill	100,0,14,30	-	-
 2d/mv/s02/01/bg13~2.screen	fill	112,0,28,30	-	-
 2d/mv/s02/01/bg13~2.screen	fill	140,0,40,26	-	-
-2d/mv/s02/01/bg13~2.screen	fill	108,28,24,28	-	-
+2d/mv/s02/01/bg13~2.screen	fill	100,28,14,26	-	-
+2d/mv/s02/01/bg13~2.screen	fill	114,28,14,14	-	-
+2d/mv/s02/01/bg13~2.screen	fill	100,5,22,2	#000000	-
+2d/mv/s02/01/bg13~2.screen	fill	114,9,26,2	#000000	-
+2d/mv/s02/01/bg13~2.screen	fill	104,1,16,1	#000000	-
 2d/mv/s02/01/bg13~2.screen	text	94,4,96,40	sfx:30-38:#000000:#ffffff::3:12	WHAM!
 2d/mv/s02/01/obj0_u1.cells	cell	0,-1,-79,80,80,0,96	-	-
 2d/mv/s02/01/obj0_u1.cells	cell	1,-127,-69,256,88,0,184	-	-
@@ -127,19 +145,20 @@ id	op	where	style	text
 2d/mv/s02/01/bg14.screen	fill	136,14,4,19	-	-
 2d/mv/s02/01/bg14.screen	fill	136,33,4,19	#000000	-
 2d/mv/s02/01/bg14.screen	fill	136,37,4,2	#ffffff	-
-2d/mv/s02/01/bg14.screen	fill	140,14,4,20	-	-
-2d/mv/s02/01/bg14.screen	fill	140,34,4,18	#000000	-
-2d/mv/s02/01/bg14.screen	fill	140,38,4,2	#ffffff	-
-2d/mv/s02/01/bg14.screen	fill	144,14,4,21	-	-
-2d/mv/s02/01/bg14.screen	fill	144,35,4,17	#000000	-
-2d/mv/s02/01/bg14.screen	fill	144,39,4,2	#ffffff	-
-2d/mv/s02/01/bg14.screen	fill	148,14,4,23	-	-
-2d/mv/s02/01/bg14.screen	fill	148,37,4,15	#000000	-
-2d/mv/s02/01/bg14.screen	fill	148,41,4,2	#ffffff	-
+2d/mv/s02/01/bg14.screen	fill	140,14,4,19	-	-
+2d/mv/s02/01/bg14.screen	fill	140,33,4,19	#000000	-
+2d/mv/s02/01/bg14.screen	fill	140,37,4,2	#ffffff	-
+2d/mv/s02/01/bg14.screen	fill	144,14,4,20	-	-
+2d/mv/s02/01/bg14.screen	fill	144,34,4,18	#000000	-
+2d/mv/s02/01/bg14.screen	fill	144,37,4,2	#ffffff	-
+2d/mv/s02/01/bg14.screen	fill	148,14,4,20	-	-
+2d/mv/s02/01/bg14.screen	fill	148,34,4,18	#000000	-
+2d/mv/s02/01/bg14.screen	fill	148,38,4,2	#ffffff	-
+2d/mv/s02/01/bg14.screen	fill	32,55,3,6	#000000	-
 2d/mv/s02/01/bg14.screen	text	86,14,78,38	sfx:18-24:#e00808:#ffffff::2:14	SHOCK!
-2d/mv/s02/01/bg14.screen	clear	184,27,17,18	-	-
+2d/mv/s02/01/bg14.screen	fill	184,28,13,15	#ffffff	-
 2d/mv/s02/01/bg14.screen	text	176,26,32,20	bubble:11-13	O...
-2d/mv/s02/01/bg14.screen	clear	146,57,17,18	-	-
+2d/mv/s02/01/bg14.screen	fill	144,58,13,14	#ffffff	-
 2d/mv/s02/01/bg14.screen	text	137,56,30,20	bubble:11-12	O...
 2d/mv/s02/01/obj1_u.cells	cell	0,0,-72,64,80,0,96	-	-
 2d/mv/s02/01/obj1_u.cells	cell	1,-2,-74,64,80,68,96	-	-
@@ -147,11 +166,11 @@ id	op	where	style	text
 2d/mv/s02/01/obj1_u.cells	text	0,102,64,66	bubble:13-15:#000000:#ffffff::2	Make\ncopies!!
 2d/mv/s02/01/obj1_u.cells	text	68,102,64,66	bubble:13-15:#000000:#ffffff::2	Bring us\ntea!!
 2d/mv/s02/01/obj1_u.cells	text	136,102,64,66	bubble:13-15:#000000:#ffffff::2	Get the\nphone!!
-2d/mv/s02/08b_1/bg0_s.screen	clear	0,0,192,40	-	-
+2d/mv/s02/08b_1/bg0_s.screen	clear	0,0,208,40	-	-
 2d/mv/s02/08b_1/bg0_s.screen	text	0,0,192,40	bubble:14-16:#ffffff:#000000	Cinderella's Vow!\nWill Junior Notice Her!?
-2d/mv/s02/08b_1/bg1_s.screen	clear	0,0,192,40	-	-
+2d/mv/s02/08b_1/bg1_s.screen	clear	0,0,208,40	-	-
 2d/mv/s02/08b_1/bg1_s.screen	text	0,0,192,40	bubble:11-15:#c0c0c0:#404040	An Office Cinderella's Vow!\nWill the Young President Notice Her!?
-2d/mv/s02/08c_1/bg4_c.screen	clear	0,0,32,64	-	-
+2d/mv/s02/08c_1/bg4_c.screen	clear	0,0,32,128	-	-
 2d/mv/s02/08c_1/bg4_c.screen	text	0,0,32,64	bubble:11-12:#ffffff:#404040	3 hours until the gala...
 2d/mv/s02/11/obj.cells	cell	5,0,-110,128,64,0,600	-	-
 2d/mv/s02/11/obj.cells	text	8,604,112,56	sfx:30-38:#ffffc0>#a0f000:#000000::3:12	FLASH!
@@ -161,21 +180,21 @@ id	op	where	style	text
 2d/mv/s02/14bd/obj1.cells	text	4,82,232,68	sfx:50-66:#ffd000>#f81800:#000000::3:6	FLOP
 2d/mv/s02/14gd/bg3.screen	fill	0,3,80,45	-	-
 2d/mv/s02/14gd/bg3.screen	text	4,8,70,32	bubble:12-14:#000000:#ffc000	H-Here you are...
-2d/mv/s02/14gd/bg3.screen	fill	146,6,15,39	-	-
-2d/mv/s02/14gd/bg3.screen	text	94,0,66,16	bubble:12-13:#000000:#ffc000::1:6	FRAZZLED
+2d/mv/s02/14gd/bg3.screen	fill	143,6,18,39	-	-
+2d/mv/s02/14gd/bg3.screen	text	94,0,66,16	bubble:12-13:#000000:#ffc000::2:6	FRAZZLED
 2d/mv/s02/15bd/obj0_t.cells	cell	0,-114,-73,248,88,0,96	-	-
 2d/mv/s02/15bd/obj0_t.cells	text	6,100,236,80	sfx:36-58:#ffe060>#f82000:#000000::3:6	KYAHAHAHA
 2d/mv/s02/15gd/obj.cells	cell	3,-12,-78,48,40,0,120	-	-
 2d/mv/s02/15gd/obj.cells	cell	4,0,-101,48,104,64,120	-	-
 2d/mv/s02/15gd/obj.cells	text	2,122,44,36	bubble:12-14:#000000:#ffffff::2	Thank you.
 2d/mv/s02/15gd/obj.cells	text	64,130,48,84	bubble:13-15:#000000:#ffffff::2	What lovely tea!
-2d/mv/s02/15a/bg2_4.screen	clear	0,0,224,88	-	-
+2d/mv/s02/15a/bg2_4.screen	clear	0,0,240,96	-	-
 2d/mv/s02/15a/bg2_4.screen	text	0,0,224,88	sfx:44-64:#ffff80>#f81000:#000000::3:14	ROAAAR
 2d/mv/s02/16/obj0_t.cells	cell	13,-10,-22,32,24,0,240	-	-
 2d/mv/s02/16/obj0_t.cells	cell	17,-90,-62,192,80,0,280	-	-
 2d/mv/s02/16/obj0_t.cells	text	2,242,28,20	bubble:11-13:#ffffc0:#a02000::1:10	GRR
 2d/mv/s02/16/obj0_t.cells	text	8,286,176,68	sfx:32-48:#ffe840>#e81000:#000000::3:-16	SPLOOOSH
-2d/mv/s02/22/bg3.screen	clear	0,0,240,96	-	-
+2d/mv/s02/22/bg3.screen	clear	0,0,256,96	-	-
 2d/mv/s02/22/bg3.screen	text	0,0,240,72	sfx:44-64:#ffffa0>#ff7000:#000000::3:5	RIIIIING
 2d/mv/s02/22/bg2.screen	clear	0,0,144,80	-	-
 2d/mv/s02/22/bg2.screen	text	0,0,144,80	sfx:40-60:#ffffa0>#ff7000:#000000::3:8	RING

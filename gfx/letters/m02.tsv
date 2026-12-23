@@ -36,7 +36,7 @@ id	op	where	style	text
 2d/mv/m02/KNA_04/obj_s.cells	fill	0,0,48,72	-	-
 2d/mv/m02/KNA_04/obj_s.cells	text	0,4,48,64	sfx:20-26:#000000:#ffffff::3:8	OOH OOH
 2d/mv/m02/KNA_05_GDa/bg2_s.screen	fill	0,0,256,256	-	-
-2d/mv/m02/KNA_05_GDa/bg2_s.screen	text	-8,14,144,66	sfx:30-52:#ffff80>#ee0000:#000000::4:-18	THWACK
+2d/mv/m02/KNA_05_GDa/bg2_s.screen	text	-8,14,130,66	sfx:30-52:#ffff80>#ee0000:#000000::4:-18	THWACK
 2d/mv/m02/KNA_05_BDa/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m02/KNA_05_BDa/bg2_s.screen	text	-6,18,220,68	sfx:36-60:#ffff80>#ee0000:#000000::4:21	KA-POW!
 2d/mv/m02/KNA_01/bg7_s.screen	fill	56,12,54,96	#ffffff	-
@@ -49,7 +49,7 @@ id	op	where	style	text
 2d/mv/m02/KNB_01/bg3_s.screen	text	34,16,90,106	bubble:12-14	And now Jet Sugiyama breaks out the drumsticks!
 2d/mv/m02/KNB_03/bg2_s.screen	fill	33,30,22,76	#ffffff	-
 2d/mv/m02/KNB_03/bg2_s.screen	fill	53,30,20,92	#ffffff	-
-2d/mv/m02/KNB_03/bg2_s.screen	text	24,36,56,80	bubble:15-18	Big Hip Attack!
+2d/mv/m02/KNB_03/bg2_s.screen	text	32,36,48,80	bubble:15-18	Big Hip Attack!
 2d/mv/m02/KNB_05_GDa/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m02/KNB_05_GDa/bg2_s.screen	text	0,0,224,100	sfx:40-70:#ffff80>#ee0000:#000000::4:12	KABOOM
 2d/mv/m02/KNC_02_1/obj_s.cells	fill	308,6,48,74	#ffffff	-
@@ -66,7 +66,8 @@ id	op	where	style	text
 2d/mv/m02/ED_04_1/bg2_s.screen	text	1,20,46,88	narrow:13-16	Bicky\nTanaka\nwins!
 2d/mv/m02/ED_04_2/bg0_s.screen	fill	2,4,44,112	#ffffff	-
 2d/mv/m02/ED_04_2/bg0_s.screen	text	0,16,48,88	narrow:12-15	Jet\nSugiyama\nwins!
-2d/mv/m02/IN_02/bg5_s.screen	fill	22,8,22,96	#ffffff	-
+2d/mv/m02/IN_02/bg5_s.screen	fill	26,8,18,88	#ffffff	-
+2d/mv/m02/IN_02/bg5_s.screen	fill	30,96,14,8	#ffffff	-
 2d/mv/m02/IN_02/bg5_s.screen	fill	42,8,20,100	#ffffff	-
 2d/mv/m02/IN_02/bg5_s.screen	fill	60,8,20,108	#ffffff	-
 2d/mv/m02/IN_02/bg5_s.screen	text	19,12,76,100	bubble:11-13	IT company president at age 12! A boy programmer with an IQ of 500...

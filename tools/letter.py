@@ -94,11 +94,13 @@ def unlettered(scenes=None):
     for r in story.rows():
         if scenes and r["scene"] not in scenes:
             continue
-        have = " ".join(o.text for o in ops.get(r["id"], ()) if o.op == "text")
+        texts = [o.text for o in ops.get(r["id"], ()) if o.op == "text"]
+        have = " ".join(texts)
+        once = " ".join({tuple(words(t)): t for t in texts}.values())  # the script names a sign once, the art may repeat it
         if r["id"] in kept:
             if r["id"] in ops:
                 bad.append(f"{r['id']}: lettered, but script/keep_jp.txt keeps it")
-        elif words(have) != words(r["en"]):
+        elif words(r["en"]) not in (words(have), words(once)):
             bad.append(f"{r['id']}: " + (f"lettered {have!r}, the script has {r['en']!r}" if have else "not lettered"))
     return bad
 

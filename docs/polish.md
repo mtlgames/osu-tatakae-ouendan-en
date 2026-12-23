@@ -1,48 +1,43 @@
 # Polish
 
 Small faults found while translating and lettering; phase 7 fixes and ticks them all. Look at a scene with
-`python -X utf8 tools/preview.py show SCENE` and `game SCENE`.
+`python -X utf8 tools/preview.py show SCENE` and `game SCENE`. The picture review after phase 6 (every picture beside its original,
+`tools/review.py pictures`) settled most of the first list: those lines are gone, history is in git.
 
-## Lettering
-- [ ] s02 `08b`/`14`..`16`: not seen in a screenshot yet: `15bd` KYAHAHAHA, `16` SPLOOOSH / GRR, `15gd` "What lovely tea!"
-- [ ] s02 `01_2`: WHAM! sits in a flat red patch, the speed lines behind it are gone
-- [ ] s03: grandstand behind THUD THUD, the announcer's lapel behind OUENDAAAN, speed lines behind WHAM! are roughly repaired
-- [ ] s04 `PLB_01_GK/obj_s`: the white behind HEAVE-HO!! is a rectangle wider than its bubble
-- [ ] s04 `OP_02/bg0_m`: speckles in the hair behind "Who're you calling..."
-- [ ] s04 `ED_04/obj_s`: the speed lines around the three cheers are gone
-- [ ] s04: vertical English on black over the lettering of the coats' collars looks like a label
-- [ ] s04 `KNB_03_BD` "Here's your change...", `KND_03_BD` "Pressed too hard...": very small
-- [ ] s05 `PLA_01_GK/bg0_m`: dark stripes at the right end of the shop curtain
-- [ ] s05 `OV_01/bg0_s`: faint marks on the closed-shop sign, the curtain behind it looks patched
-- [ ] s05 `ED_03/bg1_s`: the magazine's lettering sits in flat yellow boxes
-- [ ] s05 `OV_01` poem, `KNA_01` technique names, `KNA_03_GD` caption; s06 `OV_01` title: not seen in a screenshot yet
-- [ ] s07 `PLB_01_NL/bg1_s`: left edge of the burst is rough; `OP_03/bg2_m`: smudges around OUENDAAAN!!
-- [ ] s08 `OP_01/bg3_s`: the boy's hair and ear under the old caption are flat; `OP_03/bg0_s`: smear over the girl's hand
-- [ ] s12 `KNC_07_GD`: the result mark covers part of both bubbles, the small English is hard to read there
-- [ ] s01 `KNA_03_GD/bg1_s`: dots of the Japanese left under KATSUDON!; `OP_02` "Not listening": a dash left at its right end;
-      `OP_01/bg` "I can't study...": a mark at the bubble's left edge; `OP_02` "O...": specks beside the first bubble
-- [ ] s01: "I have to get fit!", "I need stamina!" (`IN_03`), two bubbles of `KNB_02_GD`, OSU!! in `IN_04`, the `OV_01` heading: not seen in a screenshot yet
-- [ ] s09 `OP_01` WHAM!: smaller than the original, last change not replayed; specks on the repaired sashes
-- [ ] s10 `ED_04`, `OV_02` sign: not seen in a screenshot yet; faint repair marks on the letter (`OP_01/bg1_m`) and around MUNCH
-- [ ] s06 `ED_01/bg0_s`: bits of the Japanese banner show under the "Seizan Furin Exhibition" plate
-- [ ] s09 `OV_02/obj_s`: the poem stands on four lines, three (5-7-5) would show its form
-- [ ] s11 `OP_03/bg2_m`: blotchy red behind the shout; `OP_01/bg1_s`: the pole behind the station sign is gone; `OP_02/bg1_s`,
-      `bg2_s`: TA-DAH on flat red; `OP_02/bg3_s`: dark blot beside "GIVES"; `OV_04` last word, `OP_03` Gyaaah!!: not seen in a screenshot yet
-- [ ] s11 `OP_01/bg0_m`: the art behind URGH, IT HURTS! is repaired with dark blocks
-- [ ] All scenes: Japanese panels read right to left. Where two captions or bubbles of one panel stand side by side, check that the
-      English reads in the right order from left to right and top to bottom (s11 `OP_01` "But..." was wrong and is fixed)
-- [ ] s14 `OP_03/bg0_m`: the large KEEP DRY sign half covered by an arm is still Japanese; pale marks beside "Aga... gaga..."
-      (`OP_04/bg2_s`) and the second "O..." (`OP_04/bg0_m`)
-- [ ] s13 `OP_01/bg1_m`: the man's head hides the middle of KABOOM; `OP_01/bg0_m`: blotches below the right caption; `KNB_05_BD`:
-      the business card can be cut off
-- [ ] s14 `KNA_02/obj_s`: "SHOOT LIKE CRAZY!!" is torn apart over its bubble
-- [ ] cm: the countdown digits stand on red cards; specks on the faces under WE / DID / IT!; IT! not seen in a screenshot yet
-- [ ] m01: FROGGER, CROCODILE, Woo-hoooo!!, Eeeeeek!! are smaller than the original; m03: traces under AHAHA, FLASH not seen yet
-- [ ] preview: the story preview texts are tiny; the bubbles of `s15` ("Now is the time! / All together / Let's go!") and the sash of
-      `s09` are tight, the parts marked `~` in `script/text.tsv` still show Japanese; the versus previews (`m01`-`m05`) are only seen
-      as rendered pictures (the shot viewer shows them blank, in the original too)
+## Lettering, accepted for now (verdict `fixed` in `work/qa/pictures/verdicts/zz_accepted.tsv`; remove the line there when you redo one)
+- [ ] s08 `OP_03/bg0_s`: the white plate of "It's all because I'm too cute...!" covers the girl's hand
+- [ ] s10 `OP_02/bg0_m`: "Slim down with pyramid power" stands on an upright plate on the slanted magazine
+- [ ] s11 `OP_03/bg2_m`: seams in the repaired red and black rays left of the violinist
+
+## Lettering, rough but passed by the review
+- [ ] s04: collars and coat bands in 7 to 9 pixels (`KNA_05_GD/bg1_s`, `KNA_06`, `ED_04/bg2_s`, `OP_03/bg0_s`, `bg1_s`)
+- [ ] s09 `KNA_02`: narrow sash; menu `multi_bg_01`: the bus signs are 8 pixels, "Chartered" is a flat plate
+- [ ] s13 `OP_01/bg1_m`: the man's head hides the middle of KABOOM; `OP_03/bg2_m`: flat patch in the hair above OUENDAAAN!!
+- [ ] s14 `OP_04/bg2_s`: shoulder and cap at the left edge are redrawn by hand
+- [ ] preview s10: the face behind the bubbles is flatter than the original; preview s04: お好み焼き and a tiny bubble stay (too small)
+- [ ] cm `ct07_1_a/bg4_s`, `bg9_s`: a few stray dark pixels beside IT!
+- [ ] s09 `OV_02/obj_s`: the poem stands on four lines, three (5-7-5) would show its form; so does s05 `OV_02` (its first line repeats
+      51 pixels to the left in the original, so it has to stay narrower than that)
+- [ ] Speed lines or art lost behind a word: s02 `01_2` WHAM!, s03 WHAM! and THUD THUD, s04 `ED_04/obj_s`, s11 `OP_01/bg0_m` and `bg1_s`
+- [ ] Flat boxes: s04 `PLB_01_GK/obj_s` (white behind HEAVE-HO!!), s05 `ED_03/bg1_s` (yellow, magazine), menu difficulty prompt and buttons
+- [ ] Very small: s04 `KNB_03_BD` "Here's your change...", `KND_03_BD` "Pressed too hard...", story previews (s09 sash, s15 bubbles)
+- [ ] Smaller than the original: s09 `OP_01` WHAM!, m01 FROGGER, CROCODILE, Woo-hoooo!!, Eeeeeek!!
+- [ ] s12 `KNC_07_GD`: the result mark covers part of both bubbles, in the original too; the small English suffers more
+
+## Script, minor points of the last story review
+- [ ] s04 `OP_02/bg0_m`: "Talk big after you beat us!" could be "Save it till you beat us!"; `KNA_03_GD/bg1_s`: "Let us join too!!" without the comma
+- [ ] s05 `PLB_01_GK/obj_s`: Tanaka's kung fu voice: "My hand has cramped!"
+- [ ] s14 `OP_04/bg2_s`: "Aga... gaga..." reads as a word: "Agh... gagh..."
+- [ ] s15 `IN_01_a/bg7_s` has "Earth:", the preview "Earth!"; make them the same
+- [ ] preview s06: "Phew..." is the panel that says "Sigh..." in the stage (`KNA_07/bg1_s`)
+
+## To see in the game (only checked as rendered pictures so far)
+- [x] Sprites: `tools/debug/objcheck.py` after the redraws of the review: 151 of 151 scenes without a clash
+- [ ] Clear counter on the stage select with 10 or more clears (`2d/menu/clear.cells`: the 1 of the 10 stood behind its plate, fixed)
+- [ ] Never seen on a game screenshot: s02 `15bd`, `15gd`, `16`; s01 `IN_03`, `KNB_02_GD`, `IN_04`, `OV_01` heading, `OV_03` CHEER FAILED; s05 `KNA_01`,
+      `KNA_03_GD`; s06 `OV_01` title; s10 `ED_04`, `OV_02`; s11 `OV_04`; s13 `KNB_05_BD` (is the business card cut off?); m03 FLASH
+- [ ] The versus previews (`m01`-`m05`): the shot viewer shows them blank, in the original too
+- [ ] Wireless, multiplayer and sleep screens were only seen in part; long rank names in the small frames of the rank-up movies
+
+## Text
 - [ ] `dl_title` (trial version in another DS's Download Play list) drops "(Demo)": 48 bytes are too few, move the string (`docs/re/text.md`)
-- [ ] menu: traces of the Japanese beside "Slide the map and tap someone to cheer for!" and above "Time" on the result graph; plates on the
-      difficulty prompt and buttons, Yes/No flames and bus signs look flat; long rank names spill past the small frames of the rank-up movies;
-      wireless, multiplayer and sleep screens were only seen in part
-- [ ] cm: check "CHEER FAILED" (`s01/OV_03`) in the game

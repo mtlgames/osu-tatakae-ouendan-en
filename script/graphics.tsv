@@ -1030,7 +1030,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s10/OP_02/bg0_m.screen	bubble	2d/mv/s10/OP_02/bg0_m.NCGR_	yes	ピラミッド/パワーで/ダイエット/…！ | ニヤ… | ??パワーで/ダイエット	vertical bubble; small sfx beside the head; the last text is upside down on the magazine, blue, partly cut; also After on the magazine
 2d/mv/s10/OP_02/bg1_m.screen	bubble	2d/mv/s10/OP_02/bg1_m.NCGR_	yes	10日以内に/ピラミッドをつくる/のよ！	horizontal; the headdress stands between ピラミッド and をつくる
 2d/mv/s10/OP_02/bg2_s.screen	bubble	2d/mv/s10/OP_02/bg2_s.NCGR_	yes	これよ！ | ピラミッドダイエット | ピラミッド/ダイエット	vertical bubble; then the magazine headline, tilted, red on yellow; the last text is tiny vertical lettering on the red book cover, hardly readable
-2d/mv/s10/OP_02/bg3_s.screen	bubble	2d/mv/s10/OP_02/bg3_s.NCGR_	yes	そういえば/……！	vertical; comic panel
+2d/mv/s10/OP_02/bg3_s.screen	bubble	2d/mv/s10/OP_02/bg3_s.NCGR_	yes	そういえば/……！ | ハッ	vertical; comic panel
 2d/mv/s10/OP_02/obj_m.cells	bubble	2d/mv/s10/OP_02/obj_m.NCGR_	yes	絶対無理です/パトラ様！	vertical; comic panel
 2d/mv/s10/OP_02/obj_s.cells	bubble	2d/mv/s10/OP_02/obj_s.NCGR_	yes	こんな/醜い姿で/あの方と/会ったら/……！ | 捨てられる/……！	vertical; two sprites; the first has a yellow background, the second is white-outlined text
 2d/mv/s10/OP_03/bg0_s.screen	bubble	2d/mv/s10/OP_03/bg0_s.NCGR_	yes	なんだと/……？ | チッ	vertical; the second is a small tilted bubble at the upper right corner of the panel, partly cut

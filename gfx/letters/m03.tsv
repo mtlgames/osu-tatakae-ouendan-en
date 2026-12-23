@@ -26,7 +26,7 @@ id	op	where	style	text
 2d/mv/m03/KNA_01/bg2_s.screen	text	-17,26,66,28	sfx:14-22:#000000:#ffffff::2:72	WHOOSH
 2d/mv/m03/KNA_02/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m03/KNA_02/bg2_s.screen	text	0,0,144,64	sfx:30-48:#ffff20>#ee0000:#000000::4:8	HRM!
-2d/mv/m03/KNA_03/obj_s.cells	fill	24,10,74,24	#f6f6ff	-
+2d/mv/m03/KNA_03/obj_s.cells	fill	24,6,74,28	#f6f6ff	-
 2d/mv/m03/KNA_03/obj_s.cells	text	18,6,88,30	bubble:15-18	Let's go!
 2d/mv/m03/KNA_04/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m03/KNA_04/bg2_s.screen	text	-28,44,120,40	sfx:26-36:#ffff20>#ee0000:#000000::3:-66	HYAH!!
@@ -39,6 +39,7 @@ id	op	where	style	text
 2d/mv/m03/KNA_08_BD/bg1_s.screen	fill	0,0,256,256	-	-
 2d/mv/m03/KNA_08_BD/bg1_s.screen	text	0,0,240,64	sfx:36-52:#ffff20>#ee0000:#000000::4:6	SPLOOSH
 2d/mv/m03/KNA_08_GDa/bg2_s.screen	fill	38,0,28,77	#ffffff	-
+2d/mv/m03/KNA_08_GDa/bg2_s.screen	fill	54,72,12,10	#ffffff	-
 2d/mv/m03/KNA_08_GDa/bg2_s.screen	text	20,18,56,40	bubble:16-22	Yesss!
 2d/mv/m03/KNA_08_GDb/bg2_s.screen	fill	36,4,30,62	#ffffff	-
 2d/mv/m03/KNA_08_GDb/bg2_s.screen	text	22,12,54,50	bubble:16-22	Too easy!
@@ -70,5 +71,12 @@ id	op	where	style	text
 2d/mv/m03/ED_06_c/obj_s.cells	cell	1,-4,0,72,16,0,100	-	-
 2d/mv/m03/ED_06_c/obj_s.cells	text	0,100,72,16	bubble:12-14:#000000:#ffffff	Princess...
 2d/mv/m03/ED_06_c/obj_s.cells	fill	112,0,24,16	-	-
-2d/mv/m03/ED_06_d/bg0_s.screen	heal	45,27,18,30	#000000~200	-
-2d/mv/m03/ED_06_d/bg0_s.screen	text	32,31,46,14	bubble:11-12:#000000:#ffffff	AHAHA
+2d/mv/m03/ED_06_c/obj_s.cells	fill	140,0,8,8	-	-
+2d/mv/m03/ED_06_c/obj_s.cells	fill	152,0,8,8	-	-
+2d/mv/m03/ED_06_c/obj_s.cells	fill	164,0,8,8	-	-
+2d/mv/m03/ED_06_c/obj_s.cells	fill	176,0,8,8	-	-
+2d/mv/m03/ED_06_c/obj_s.cells	fill	188,0,8,8	-	-
+2d/mv/m03/ED_06_d/bg0_s.screen	fill	47,26,13,9	#ffffe6	-
+2d/mv/m03/ED_06_d/bg0_s.screen	fill	51,35,12,13	#ffffe6	-
+2d/mv/m03/ED_06_d/bg0_s.screen	fill	57,48,9,10	#ffffe6	-
+2d/mv/m03/ED_06_d/bg0_s.screen	text	40,29,42,14	bubble:11-12:#000000:#ffffff	AHAHA

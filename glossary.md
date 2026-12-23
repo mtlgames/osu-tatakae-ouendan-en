@@ -64,7 +64,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ガンジー | Gandhi | | versus | Ghandi |
 | サンデー | Sunday | | versus | |
 | ジャネット | Janet | | versus | |
-| ヤングマンズ | Young Mans | | versus | |
+| ヤングマンズ | Youngmans | | versus | as on their jerseys |
 | アイドルズ | Idols | | versus | |
 | ブッチーT | Butchy T | | versus | |
 | ロドマン | Rodman | | versus, Joe | |

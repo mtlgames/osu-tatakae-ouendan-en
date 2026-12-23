@@ -25,15 +25,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     different pictures in use; 21 are never loaded or never shown (`used` = `no` in `script/graphics.tsv`).
     It also brought up four strings the survey had missed ("connection lost", `docs/re/text.md`).
   - Phase 6: the whole script is in English (`script/text.tsv`, 12 strings in `script/strings.tsv`) and drawn into the pictures
-    (`gfx/letters/`, 1,170 pictures); 207 stay as drawn, each with its reason (`script/keep_jp.txt`: emblems, unreadable
+    (`gfx/letters/`, 1,171 pictures); 205 stay as drawn, each with its reason (`script/keep_jp.txt`: emblems, unreadable
     signs); the 21 pictures the game never shows are left alone. Two independent reviews of all 22 chapters; the second has no open Critical or Important
     point. The build writes everything, strings and banner too. `tools/debug/objcheck.py` compares sprite memory with the
     original's: it found that a sprite file must end on a full step, or every sprite loaded after it is torn (fixed).
-- **Next:** phase 7. Work through `docs/polish.md` (small lettering faults, by scene), then the checks: `romdiff.py` against
+  - Phase 6, after the harness review found Japanese left beside the English and sentences in the wrong order: every lettered
+    picture was compared with its original by the review agent (`tools/review.py pictures`, 8 rounds) and repaired. All
+    1,171 have a current verdict; three are accepted with cosmetic faults (`docs/polish.md`). Every readable KEEP DRY
+    sign is English, split sentences read from left to right, every part marked `~` has its reason
+    (`script/keep_parts.tsv`). `tools/offscreen.py` works out from the movie scripts which words run off the screen (found
+    and fixed: a dozen cut or wrapped words, the stage 5 game-over poem printed over itself). `tests/test_pictures.py`
+    checks all three and is part of phase 7's check; phase 6's own check is unchanged, as the rules ask.
+- **Next:** phase 7. Its `check` in `status.json` is a start (pictures, all tests); add the ROM checks and the ticked polish list
+  before you flip it. Work through `docs/polish.md` (small faults, by scene), then the checks: `romdiff.py` against
   allowed ranges, control codes of the strings. Compare with `preview.py game SCENE` / `warp SCENE PLACE`. After a change of
   sprites run `objcheck.py` (10 minutes). Reviews go by chapter file: a changed text makes its chapter's verdict stale, so
   end with `batches.py chapters`, `qa_gate.py init`, and a new verdict (`work/qa/story/`, not in git: a fresh clone skips that
-  test).
+  test). A changed picture needs `tools/review.py pictures` in the same way (`work/qa/pictures/`, not in git either).
 - **Later phases, already known:**
   - `warp.lua` hooks fixed ARM9 addresses. A build that moves code must keep them or update the constants at its top.
   - About 80 movie shots are in no play list (`docs/re/screens.md`).

@@ -58,6 +58,24 @@ If a file is longer than ~4 KB, Read returns only a stub: read it with offset an
 - The Japanese in the picture says something else than `jp`: report `TEXT	id	what you see`.
 - A tool fails on you: report it, don't change it.
 
+## Repairs after a picture review
+Your prompt names a findings file: `id  issue  what and where` (coordinates `x,y` in the picture, from a reviewer who compared
+original and English). The words are final; only their lettering changes.
+1. Per picture: look at `work/qa/pictures/pairs/<id with - for />.png` (original left, English right, rulers), then fix its lines.
+   Look past the finding: the same fault often sits elsewhere in the picture or in its sister pictures (`bg1_sb`, `~2`).
+2. Japanese left over: the wiped box was too small or in the wrong place. Wipe ALL of the old lettering: its first and last
+   strokes, rim, voicing marks, dots. Measure on the original, then put the English where the Japanese stood when it fits.
+   A sound effect replaces the old one in its place, as large; it is not added below it.
+3. Repeated signs (stage 14's 水濡厳禁 / 100V = KEEP DRY / 100V): every one whose kanji can be read at the game's size gets English
+   that covers its whole plate, also when an arm hides half of it. The script names the text once; `check` accepts repeats.
+4. Reading order: English reads left to right, top to bottom. Let the two texts change places when they belong to one speaker or
+   one sentence and are shown at the same moment. Leave them when each bubble's tail points to another speaker, or when they
+   are sprites that appear one after the other in the right order.
+5. Damage: keep plates inside the bubble or caption they belong to; prefer `heal` along the art to a flat block; never over a face.
+6. `python -X utf8 tools/preview.py show ID ID..` after each round of edits, and LOOK at the result; repeat until a strict reviewer
+   would find nothing. Then `preview.py check SCENE`. Don't run `preview.py pairs|game|warp`, `tools/review.py` or the build.
+7. A finding that is wrong (kept on purpose, no fault in the picture): leave it, report `NOTFIXED	id	reason`.
+
 ## Report (your final message, under 40 lines)
 Per scene: the last line of `check` (or what is left, which should be only the SHORTER/KEEP rows), then the SHORTER, KEEP
 and TEXT lines, tab separated, exactly in those forms.

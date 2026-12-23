@@ -173,8 +173,6 @@
 2d/mv/s14/KNA_01_a/bg0_s.screen marks nobody can read as text in the original
 2d/mv/s14/KNA_03_GD/obj_s.cells tiny signs on distant robots, unreadable at the game's size (D10)
 2d/mv/s14/KNA_04/obj_s.cells tiny signs on distant robots, unreadable at the game's size (D10)
-2d/mv/s14/OV_01/bg0_s.screen tiny signs on distant robots, unreadable at the game's size (D10)
-2d/mv/s14/PLD_01_GK/bg5_s.screen tiny signs on distant robots, unreadable at the game's size (D10)
 2d/mv/s15/IN_05_a/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
 2d/mv/s15/IN_05_b/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
 2d/mv/s15/IN_08/bg3_s.screen the squad crest on a costume, badge or flag: a logo (D10)

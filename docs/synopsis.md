@@ -99,7 +99,7 @@ Two monkey heroes, Chimpan and Kimon, race through the wolf's castle to save a p
 
 ## Versus 4 - Baseball
 scenes: m04
-The Young Mans (Johnston, Gandhi) against the Idols (Sunday, Janet), with a commentator.
+The Youngmans (Johnston, Gandhi) against the Idols (Sunday, Janet), with a commentator.
 
 ## Versus 5 - The boxing match
 scenes: m05

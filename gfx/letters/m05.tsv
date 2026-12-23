@@ -12,8 +12,9 @@ id	op	where	style	text
 2d/mv/m05/PLA_01_KT/obj_s.cells	cell	0,0,0,64,88,0,88	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,88,64,64,68,0	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,144,64,32,0,56	-	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	fill	14,106,28,46	#ffffff	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	fill	20,150,14,9	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	22,110,18,16	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	20,126,20,19	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	26,143,13,15	#ffffff	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	text	6,112,44,34	bubble:12-15:::o	Guh!
 2d/mv/m05/PLA_01_KT/obj_s.cells	cell	1,-4,-66,56,80,72,88	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	72,152,32,16,136,64	-	-
@@ -22,13 +23,16 @@ id	op	where	style	text
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	120,88,8,32,184,0	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	104,88,16,32,168,0	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	72,88,32,64,136,0	-	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	fill	90,102,26,36	#ffffff	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	text	86,104,36,34	bubble:12-15:::o	Bwah!!
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	95,101,21,17	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	103,117,11,11	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	95,124,17,17	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	text	86,104,32,34	bubble:12-15:::o	Bwah!!
 2d/mv/m05/PLA_01_KT/obj_s.cells	cell	2,0,0,64,80,136,88	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	136,88,64,64,264,0	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	136,136,64,32,196,48	-	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	fill	153,106,27,48	#ffffff	-
-2d/mv/m05/PLA_01_KT/obj_s.cells	fill	160,152,14,8	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	159,106,14,22	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	161,127,19,16	#ffffff	-
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	165,143,10,15	#ffffff	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	text	147,110,42,34	bubble:12-15:::o	Ugh!
 2d/mv/m05/KNA_02/obj_s.cells	cell	0,-8,0,64,104,0,104	-	-
 2d/mv/m05/KNA_02/obj_s.cells	text	-20,134,104,44	sfx:28-42:#ffffc0>#ff2000:#000000::3:-72	CHEER
@@ -44,7 +48,9 @@ id	op	where	style	text
 2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	80,104,8,32,80,0	-	-
 2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	64,104,16,32,64,0	-	-
 2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	0,104,64,64,0,0	-	-
-2d/mv/m05/KNB_08_GDb/obj_s.cells	fill	27,106,40,71	#ffffff	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	fill	31,106,36,70	#ffffff	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	fill	27,106,4,50	#ffffff	-
+2d/mv/m05/KNB_08_GDb/obj_s.cells	fill	34,176,13,6	#ffffff	-
 2d/mv/m05/KNB_08_GDb/obj_s.cells	text	22,112,62,66	bubble:13-16:::o	Keep the\nchange!!
 2d/mv/m05/ED_03_a/obj_s.cells	cell	0,-125,-61,248,104,0,104	-	-
 2d/mv/m05/ED_03_a/obj_s.cells	text	16,120,216,72	sfx:48-48:#ffffc0>#ff2000:#000000::3:14	THUUUD
@@ -69,8 +75,8 @@ id	op	where	style	text
 2d/mv/m05/KNA_02/bg2_s.screen	text	4,16,68,96	bubble:14-16:::o	The battle's white-hot!
 2d/mv/m05/KNA_03/bg1_s.screen	fill	14,4,54,94	#ffffff	-
 2d/mv/m05/KNA_03/bg1_s.screen	text	8,14,84,80	bubble:18-22:::o	Here I come!!
-2d/mv/m05/KNA_04/bg1_s.screen	fill	36,31,32,86	#ffffff	-
-2d/mv/m05/KNA_04/bg1_s.screen	fill	68,40,8,44	#ffffff	-
+2d/mv/m05/KNA_04/bg1_s.screen	fill	40,30,36,66	#ffffff	-
+2d/mv/m05/KNA_04/bg1_s.screen	fill	42,96,16,23	#ffffff	-
 2d/mv/m05/KNA_04/bg1_s.screen	fill	44,21,8,7	#ffffff	-
 2d/mv/m05/KNA_04/bg1_s.screen	text	20,36,60,80	bubble:14-18:::o	Big Bang Crusher!!
 2d/mv/m05/KNB_01/bg2_s.screen	fill	34,6,22,65	#ffffff	-
@@ -86,7 +92,7 @@ id	op	where	style	text
 2d/mv/m05/KNB_04_a/bg3_s.screen	text	22,34,66,70	bubble:13-15:::o	The crowd's on fire, too!!
 2d/mv/m05/KNB_04_a/bg4_s.screen	fill	0,0,256,256	-	-
 2d/mv/m05/KNB_04_a/bg4_s.screen	text	0,22,224,60	sfx:48-48:#ffffc0>#ff2000:#000000::3:16	OOOOH
-2d/mv/m05/KNB_04_a/bg1_s.screen	fill	22,22,26,66	#ffffff	-
+2d/mv/m05/KNB_04_a/bg1_s.screen	fill	27,25,18,61	#ffffff	-
 2d/mv/m05/KNB_04_a/bg1_s.screen	text	12,38,46,36	bubble:13-16:::o	Whoa!
 2d/mv/m05/KNB_05/bg1_s.screen	fill	20,2,28,93	#ffffff	-
 2d/mv/m05/KNB_05/bg1_s.screen	fill	26,95,14,7	#ffffff	-
