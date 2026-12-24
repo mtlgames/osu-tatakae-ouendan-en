@@ -4,8 +4,9 @@ For `tools/tour.py review`: the review agent gets this from "Judge" on, with a b
 
 ## Judge
 The game is a loud manga whose whole script is drawn into its pictures. Each image is a pair: LEFT the English build, RIGHT the
-original Japanese at the same moments. Every moment shows both screens of the Nintendo DS, top screen above the blue line, bottom
-(touch) screen below it, with a yellow label: scene or movie shot and frame number. Sheets named `movies/..` show each piece of
+original Japanese at the same moments, a white bar between them, in the same places. A moment shows the screens of the Nintendo DS,
+top screen above the blue line, bottom (touch) screen below it, or only one of them when the other is blank, under a yellow label:
+EN or JP, scene or movie shot, frame number. Sheets named `movies/..` show each piece of
 story text at the frame where it is up; `menus`, `wireless`, `flow`, `more`, `saves`, `names`, `swapped` are screens reached with a debug tool;
 `songs` are whole songs played by the tool; `plain` are shots in which nothing was translated: look there only for Japanese that
 should have been.

@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started. Phase 7 (insert, fit, check) passed 2026-12-24: its `check` in `docs/status.json` exits 0.
+- **Phase:** 8. QA in the emulator, in progress. `tools/tour.py` (commands at its top) plays the build and the original in the same
+  places and makes paired sheets; the review agent judges them (`docs/visual-qa-brief.md`, verdicts in `work/qa/verdicts/`). First
+  round 2026-12-24: menus, wireless, saves and s09 reviewed (issues: `work/qa/issues1.txt`), the rest under review
+  (`work/qa/review2.log`). Lettering of the issues is being redone in `gfx/letters/`. Then: build, `view.py --stale` and `shotcheck.py`,
+  `review.py pictures`, `tour.py run`, `sheets`, `review` until `tour.py check` exits 0.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
