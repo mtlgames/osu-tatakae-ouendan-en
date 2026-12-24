@@ -7,12 +7,15 @@ One operation per line, top to bottom: `id  op  where  style  text`. id as in sc
 drawn alike. Places are x,y,w,h in the PNG that `gfx.py extract` writes.
   clear  rect                 paint over with the colour found most often on the rectangle's own edge
   rows   rect                 the same line by line with the line's leftmost colour, for stripes and gradients
-  fill   rect  #rrggbb       paint a box; `#rrggbb/#rrggbb` = with a 1 pixel frame of the second colour; `-` = transparent
+  fill   rect  #rrggbb       paint a box; `#rrggbb/#rrggbb` = with a 1 pixel frame of the second colour; `-` = transparent;
+                              `:20` at the end = the box turned 20 degrees to the left around its middle, as for text
   heal   rect  colours       take lettering off drawn art: each pixel of these colours takes the nearest other one's colour.
                               `#000000/#ffffff` = black letters with a white rim, `~90` after a colour = how far off it may
                               be (60), `+1` at the end = one pixel more all round, `*` = everything in the rectangle.
                               `@tb` last = only from the top and bottom (upright stripes), `@lr` sideways, `@l` one side.
+                              `@130,70` last = only along the rays through that point (speed lines)
   copy   x,y,w,h,sx,sy        copy w x h from sx,sy to x,y, for patterned art
+  poly   x,y,x,y..  #rrggbb   paint the area between these points (two points: a line), for art the lettering had covered
   text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. Text that does
                               not fit the rectangle at the smallest size is an error.
   cell   n,x,y,w,h,px,py      sprites only: cell n gets a box of w x h at x,y from its centre, drawn at px,py of the picture
@@ -75,7 +78,8 @@ def operations():
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines()[1:], 2):
             where = f"{path.name}:{n}"
             cols = line.split("\t")
-            if len(cols) != 5 or cols[0] not in ids or len(cols[2].split(",")) != WHERE.get(cols[1]):
+            count = cols[2].count(",") + 1 if len(cols) == 5 else 0
+            if cols[0] not in ids or not (count >= 4 and count % 2 == 0 if cols[1:2] == ["poly"] else count and count == WHERE.get(cols[1])):
                 sys.exit(f"{where}: not `id  op  where  style  text` with an id of script/graphics.tsv")
             out[cols[0]].append(Op(cols[0], cols[1], tuple(int(v) for v in cols[2].split(",")), cols[3], cols[4], where))
     return out
@@ -230,6 +234,7 @@ def _heal(im, rect, style):
     style, _, sides = style.partition("@")
     names, _, more = style.partition("+")
     ways = [d for k, d in {"l": (0, -1), "t": (-1, 0), "r": (0, 1), "b": (1, 0)}.items() if not sides or k in sides]
+    # `@x,y`: no ways, the rays through that point (below)
     whole = np.array(im)
     # one pixel more on each side, so that a rectangle that is wiped completely has something to start from
     x1, y1 = max(x - 1, 0), max(y - 1, 0)
@@ -252,6 +257,25 @@ def _heal(im, rect, style):
             grown[:, :-1] |= gone[:, 1:]
             gone = grown
         gone &= inside
+    if "," in sides:
+        cx, cy = map(int, sides.split(","))
+        lost = np.zeros(whole.shape[:2], bool)
+        lost[y1:y + h + 1, x1:x + w + 1] = gone
+        source = whole.copy()
+        for py, px in np.argwhere(lost):
+            far = max(np.hypot(px - cx, py - cy), 1)
+            dx, dy = (px - cx) / far, (py - cy) / far
+            for step in range(1, max(whole.shape)):
+                near = [(round(py + s * step * dy), round(px + s * step * dx)) for s in (1, -1) if s > 0 or step < far]
+                near = [(a, b) for a, b in near if 0 <= a < lost.shape[0] and 0 <= b < lost.shape[1]
+                        and not lost[a, b] and source[a, b, 3]]
+                if near:
+                    whole[py, px] = source[near[0]]
+                    break
+            else:
+                raise DoesNotFit(f"heal {rect}: nothing along the ray through {px},{py}")
+        im.paste(Image.fromarray(whole, "RGBA"))
+        return
     turn = 0
     while gone.any():
         done = np.zeros_like(gone)
@@ -304,13 +328,26 @@ def letter(pic, ops):
         elif op.op == "copy":
             x, y, bw, bh, sx, sy = op.where
             im.paste(im.crop((sx, sy, sx + bw, sy + bh)), (x, y))
+        elif op.op == "poly":
+            if len(op.where) == 4:
+                ImageDraw.Draw(im).line(op.where, fill=op.style)
+            else:
+                ImageDraw.Draw(im).polygon(op.where, fill=op.style)
         elif op.op != "cell":
             x, y, bw, bh = op.where
             if op.op == "rows":
                 for y1 in range(y, y + bh):
                     ImageDraw.Draw(im).line((x, y1, x + bw - 1, y1), fill=im.getpixel((x, y1)))
                 continue
-            fill, _, frame = op.style.partition("/")
+            style, _, angle = op.style.partition(":")
+            fill, _, frame = style.partition("/")
+            if angle:
+                pad = bw + bh
+                sheet = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+                ImageDraw.Draw(sheet).rectangle((x + pad, y + pad, x + pad + bw - 1, y + pad + bh - 1), fill=fill, outline=frame or None)
+                sheet = sheet.rotate(float(angle), Image.NEAREST, center=(pad + x + bw / 2, pad + y + bh / 2))
+                im.alpha_composite(sheet.crop((pad, pad, pad + im.width, pad + im.height)))
+                continue
             colour = _edge_colour(im, op.where) if op.op == "clear" else (0, 0, 0, 0) if fill == "-" else ImageColor.getrgb(fill)
             ImageDraw.Draw(im).rectangle((x, y, x + bw - 1, y + bh - 1), fill=colour, outline=frame or None)
     after = np.array(im)

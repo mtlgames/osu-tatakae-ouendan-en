@@ -157,7 +157,7 @@ id	op	where	style	text
 2d/mv/s13/KNB_03/bg5_s.screen	clear	22,12,30,38	-	-
 2d/mv/s13/KNB_03/bg5_s.screen	clear	32,50,20,8	-	-
 2d/mv/s13/KNB_03/bg5_s.screen	text	14,12,50,50	bubble:12-13	What a\ndirty\ntrick!
-2d/mv/s13/KNB_05_BD/obj_s.cells	cell	3,0,-28,96,64,240,172	-	-
+2d/mv/s13/KNB_05_BD/obj_s.cells	cell	3,0,-28,104,72,240,172	-	-
 2d/mv/s13/KNB_05_BD/obj_s.cells	copy	240,172,96,64,240,0	-	-
 2d/mv/s13/KNB_05_BD/obj_s.cells	fill	252,184,40,48	#ffffff	-
 2d/mv/s13/KNB_05_BD/obj_s.cells	fill	270,177,16,10	#ffffff	-
@@ -165,6 +165,12 @@ id	op	where	style	text
 2d/mv/s13/KNB_05_BD/obj_s.cells	cell	7,0,0,104,64,104,172	-	-
 2d/mv/s13/KNB_05_BD/obj_s.cells	text	0,176,96,56	sfx:36-48:#e0ffff>#0030ff:#000000::3:5	NO
 2d/mv/s13/KNB_05_BD/obj_s.cells	text	104,176,104,56	sfx:30-44:#e0ffff>#0030ff:#000000::3:5	DEAL
+2d/mv/s13/KNB_05_BD/obj_s.cells	fill	288,194,11,18	#ffffff	-
+2d/mv/s13/KNB_05_BD/obj_s.cells	text	242,183,66,50	narrow:11::::-10	Assistant to\nthe Deputy\nSection Chief,\nIchiro Tamura
+2d/mv/s13/KNB_05_BD/obj_s.cells	fill	256,178,18,7	#ffffff	-
+2d/mv/s13/KNB_05_BD/obj_s.cells	fill	298,204,5,6	#ffffff	-
+2d/mv/s13/KNB_05_BD/obj_s.cells	poly	245,234,334,234,341,243,246,243	#000000	-
+2d/mv/s13/KNB_05_BD/obj_s.cells	poly	249,234,330,234,336,243,249,243	#ffffff	-
 2d/mv/s13/PLC_01_GK/bg6_s.screen	fill	0,0,256,256	-	-
 2d/mv/s13/PLC_01_GK/bg6_s.screen	text	2,28,206,60	sfx:30-46:#ffffa0>#e80000:#000000::3:18	HEAVE-HO!
 2d/mv/s13/PLC_01_GK/bg7_s.screen	fill	0,0,256,256	-	-
@@ -233,7 +239,3 @@ id	op	where	style	text
 2d/mv/s13/OV_01/obj_s.cells	text	0,192,96,16	bubble:13:#000000:#ffffff:l:2	MAN
 2d/mv/s13/OV_01/obj_s.cells	cell	18,-42,-38,80,16,0,208	-	-
 2d/mv/s13/OV_01/obj_s.cells	text	0,208,80,16	bubble:12:#000000:#ffffff::2	My glasses...
-2d/mv/s13/KNB_05_BD/obj_s.cells	fill	288,194,11,18	#ffffff	-
-2d/mv/s13/KNB_05_BD/obj_s.cells	text	242,183,66,50	narrow:11::::-10	Assistant to\nthe Deputy\nSection Chief,\nIchiro Tamura
-2d/mv/s13/KNB_05_BD/obj_s.cells	fill	256,178,18,7	#ffffff	-
-2d/mv/s13/KNB_05_BD/obj_s.cells	fill	298,204,5,6	#ffffff	-

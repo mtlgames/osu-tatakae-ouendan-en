@@ -40,7 +40,8 @@ If a file is longer than ~4 KB, Read returns only a stub: read it with offset an
 - **Sound effects:** `sfx` with the colours, gradient, outline and tilt of the original, about as large as the original;
   effects under 18 px use `bubble` with an outline. Cover the healed area where you can: a big effect hides its own repair.
 - **Healing:** colours first (`heal … #000000/#ffffff+1`), `*` only on small or plain areas, `@tb`/`@lr` along the art's
-  stripes, `copy` for patterns, `fill` for flat colour. Look at the result: no smears, no black blocks.
+  stripes, `@x,y` along speed lines that meet at that point, `copy` for patterns, `fill` for flat colour, `poly` to redraw
+  an outline or a slanted area. Look at the result: no smears, no black blocks.
 - **Sprites (`.cells`):** each cell is a separate picture that the game places and shows on its own, often one line of a
   bubble at a time. Keep every part of the English on the cell of its Japanese part, so that it appears at the right
   moment. The ` | ` parts of `jp` and `en` match one to one. A cell too narrow for its English: `cell` gives it a new,

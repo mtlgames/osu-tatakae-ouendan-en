@@ -243,16 +243,16 @@ id	op	where	style	text
 2d/mv/s09/OV_02/obj_s.cells	cell	3,41,-76,24,24,116,32	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	116,36,24,16	bubble:15:#000000:#ffffff::2	it,
 2d/mv/s09/OV_02/obj_s.cells	cell	4,0,-4,8,24,144,32	-	-
-2d/mv/s09/OV_02/obj_s.cells	cell	5,-20,5,64,24,156,32	-	-
+2d/mv/s09/OV_02/obj_s.cells	cell	5,-28,10,64,24,156,32	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	156,36,64,16	bubble:15:#000000:#ffffff::2	to the left
 2d/mv/s09/OV_02/obj_s.cells	cell	6,0,-4,8,24,224,32	-	-
-2d/mv/s09/OV_02/obj_s.cells	cell	7,-28,-20,96,24,236,32	-	-
+2d/mv/s09/OV_02/obj_s.cells	cell	7,38,-33,96,24,236,32	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	236,36,96,16	bubble:15:#000000:#ffffff::2	and to the right,
-2d/mv/s09/OV_02/obj_s.cells	cell	8,-4,39,56,24,0,64	-	-
+2d/mv/s09/OV_02/obj_s.cells	cell	8,-4,33,56,24,0,64	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	0,68,56,16	bubble:15:#000000:#ffffff::2	nothing
-2d/mv/s09/OV_02/obj_s.cells	cell	9,48,17,32,24,60,64	-	-
+2d/mv/s09/OV_02/obj_s.cells	cell	9,48,11,32,24,60,64	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	60,68,32,16	bubble:15:#000000:#ffffff::2	but
-2d/mv/s09/OV_02/obj_s.cells	cell	10,72,-3,40,24,96,64	-	-
+2d/mv/s09/OV_02/obj_s.cells	cell	10,72,-9,40,24,96,64	-	-
 2d/mv/s09/OV_02/obj_s.cells	text	96,68,40,16	bubble:15:#000000:#ffffff::2	afros
 2d/mv/s09/OV_02/obj_s.cells	cell	11,0,-4,8,24,140,64	-	-
 2d/mv/s09/OV_02/obj_s.cells	cell	12,0,-4,8,24,152,64	-	-

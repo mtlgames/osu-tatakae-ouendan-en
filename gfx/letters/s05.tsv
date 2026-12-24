@@ -253,8 +253,8 @@ id	op	where	style	text
 2d/mv/s05/KNA_06/bg2_s.screen	text	2,4,60,104	bubble:13-16	I shall make a delicious soup!!
 2d/mv/s05/KNB_06/bg2_s.screen	fill	0,0,64,112	#ffffff	-
 2d/mv/s05/KNB_06/bg2_s.screen	text	2,4,60,104	bubble:13-16	I shall make delicious noodles!!
-2d/mv/s05/PLB_01_GK/obj_s.cells	cell	8,-9,-98,56,72,0,176	-	-
-2d/mv/s05/PLB_01_GK/obj_s.cells	text	0,176,56,72	bubble:14-16:#000000:#ffffff::2	My\nhand\ncramped\nup!
+2d/mv/s05/PLB_01_GK/obj_s.cells	cell	8,-11,-98,56,72,0,176	-	-
+2d/mv/s05/PLB_01_GK/obj_s.cells	text	0,176,56,72	bubble:14-16:#000000:#ffffff::2	My\nhand has\ncramped!
 2d/mv/s05/PLB_01_NL/bg2_s.screen	fill	0,0,64,128	-	-
 2d/mv/s05/PLB_01_NL/bg2_s.screen	text	0,28,96,44	sfx:24-34:#ff00ff>#2000ff:#000000::3:12	GYEEH!
 2d/mv/s05/KNB_02/bg3_s.screen	fill	14,28,28,78	#ffffff	-
@@ -321,12 +321,19 @@ id	op	where	style	text
 2d/mv/s05/ED_02/bg0_s.screen	text	68,111,58,12	narrow:8-10:#ffffff:#901010::1:-19	Dragon Ramen
 2d/mv/s05/ED_02/bg0_s.screen	heal	20,80,42,22	#5878b0~120	-
 2d/mv/s05/ED_02/bg0_s.screen	text	19,85,40,11	narrow:8-9:#2848a0:#ffffff::1:-18	Cleaning
-2d/mv/s05/ED_03/bg1_s.screen	fill	64,94,52,30	#f8e020/#806000	-
-2d/mv/s05/ED_03/bg1_s.screen	text	65,95,50,28	bubble:13-14:#201000	Ramen\nNews
-2d/mv/s05/ED_03/bg1_s.screen	fill	62,126,54,14	#f8e020/#806000	-
-2d/mv/s05/ED_03/bg1_s.screen	text	63,126,52,14	narrow:11:#201000	Hidden Gems
-2d/mv/s05/ED_03/bg1_s.screen	fill	18,114,38,26	#f8e020/#806000	-
-2d/mv/s05/ED_03/bg1_s.screen	text	19,115,36,24	narrow:11:#201000	Write\nto Us!
+2d/mv/s05/ED_03/bg1_s.screen	heal	68,103,14,16	#403010~230+1	-
+2d/mv/s05/ED_03/bg1_s.screen	heal	81,93,22,22	#403010~230+1	-
+2d/mv/s05/ED_03/bg1_s.screen	heal	84,101,33,28	#403010~230/#107070~120+1	-
+2d/mv/s05/ED_03/bg1_s.screen	heal	70,120,16,22	#403010~230+1	-
+2d/mv/s05/ED_03/bg1_s.screen	heal	19,118,31,12	#403010~230+1	-
+2d/mv/s05/ED_03/bg1_s.screen	fill	113,120,6,6	#e6cd10	-
+2d/mv/s05/ED_03/bg1_s.screen	fill	105,124,13,4	#e6cd10	-
+2d/mv/s05/ED_03/bg1_s.screen	text	70,90,46,28	bubble:13::::18	Ramen\nNews
+2d/mv/s05/ED_03/bg1_s.screen	fill	80,136,6,8	#e6cd10	-
+2d/mv/s05/ED_03/bg1_s.screen	poly	86,138,81,143	#080808	-
+2d/mv/s05/ED_03/bg1_s.screen	poly	87,139,82,143	#949ca4	-
+2d/mv/s05/ED_03/bg1_s.screen	text	64,118,52,11	narrow:10-11:#302008	Hidden Gems
+2d/mv/s05/ED_03/bg1_s.screen	text	17,103,34,24	narrow:12:#302008	Write\nto Us!
 2d/mv/s05/ED_03/bg2_s.screen	fill	26,0,24,96	#ffffff	-
 2d/mv/s05/ED_03/bg2_s.screen	fill	26,96,18,4	#ffffff	-
 2d/mv/s05/ED_03/bg2_s.screen	fill	32,100,10,3	#ffffff	-
@@ -358,7 +365,7 @@ id	op	where	style	text
 2d/mv/s05/OV_01/bg0_s.screen	heal	106,170,9,7	#000000~200+1	-
 2d/mv/s05/OV_01/bg0_s.screen	heal	93,130,6,6	#000000~330+1	-
 2d/mv/s05/OV_01/bg0_s.screen	heal	113,120,8,8	#000000~330+1	-
-2d/mv/s05/OV_01/bg0_s.screen	text	89,132,48,26	bubble:13-15::::18	Closed
+2d/mv/s05/OV_01/bg0_s.screen	text	94,131,50,34	bubble:15-18::::17	Closed
 2d/mv/s05/OV_01/obj_s.cells	cell	3,-53,-28,24,24,0,112	-	-
 2d/mv/s05/OV_01/obj_s.cells	text	0,112,24,16	bubble:14:#000000:#ffffff:l	Was
 2d/mv/s05/OV_01/obj_s.cells	cell	4,-32,-46,16,24,0,144	-	-

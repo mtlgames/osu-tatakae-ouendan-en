@@ -76,8 +76,8 @@ id	op	where	style	text
 2d/mv/s10/OP_02/bg0_m.screen	heal	32,106,22,20	#0030e0~140/#40d0ff~140+1	-
 2d/mv/s10/OP_02/bg0_m.screen	heal	30,74,58,54	#40d0ff~140	-
 2d/mv/s10/OP_02/bg0_m.screen	fill	36,115,5,6	#f8f8f8	-
-2d/mv/s10/OP_02/bg0_m.screen	fill	42,77,40,46	#f8f8f8/#40d0ff	-
-2d/mv/s10/OP_02/bg0_m.screen	text	43,78,38,44	narrow:11:#0030c0	Slim down\nwith\npyramid\npower
+2d/mv/s10/OP_02/bg0_m.screen	fill	36,84,54,25	#f8f8f8/#40d0ff:49	-
+2d/mv/s10/OP_02/bg0_m.screen	text	36,84,54,25	narrow:11:#0030c0::::49	Slim down with\npyramid power
 2d/mv/s10/OP_02/bg1_m.screen	fill	0,0,2,2	#ffffff	-
 2d/mv/s10/OP_02/bg1_m.screen	fill	35,1,56,13	#ffffff	-
 2d/mv/s10/OP_02/bg1_m.screen	fill	1,19,50,13	#ffffff	-

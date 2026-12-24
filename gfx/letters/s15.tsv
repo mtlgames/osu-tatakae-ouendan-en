@@ -109,7 +109,7 @@ id	op	where	style	text
 2d/mv/s15/IN_01_a/obj_s.cells	fill	217,9,19,44	#ffffff	-
 2d/mv/s15/IN_01_a/obj_s.cells	text	208,20,40,24	narrow:11-14	OSU!!
 2d/mv/s15/IN_01_a/bg7_s.screen	fill	0,0,216,64	-	-
-2d/mv/s15/IN_01_a/bg7_s.screen	text	0,2,208,14	bubble:12:#ffffff:#202020	The Last Day on Earth:
+2d/mv/s15/IN_01_a/bg7_s.screen	text	0,2,208,14	bubble:12:#ffffff:#202020	The Last Day on Earth!
 2d/mv/s15/IN_01_a/bg7_s.screen	text	0,22,208,18	bubble:15:#ffffff:#202020	Rally Together!
 2d/mv/s15/IN_01_a/bg7_s.screen	text	0,44,208,18	bubble:13-15:#ffffff:#202020	Unite the World's Spirit Now!
 2d/mv/s15/IN_02_b/bg0_s.screen	fill	0,0,232,80	-	-
@@ -183,8 +183,8 @@ id	op	where	style	text
 2d/mv/s15/KNA_01/bg0_s.screen	fill	59,76,16,17	#ffffff	-
 2d/mv/s15/KNA_01/bg0_s.screen	fill	63,93,6,17	#ffffff	-
 2d/mv/s15/KNC_07_GD/bg1_s.screen	fill	0,0,57,119	#ffffff	-
-2d/mv/s15/KNA_01/bg0_s.screen	text	22,28,54,64	bubble:13-14	Go! Go!\nEarth!!
-2d/mv/s15/KNC_07_GD/bg1_s.screen	text	2,24,54,64	bubble:13-14	Go! Go!\nEarth!!
+2d/mv/s15/KNA_01/bg0_s.screen	text	22,28,54,64	bubble:13-14	Go, go,\nEarth!!
+2d/mv/s15/KNC_07_GD/bg1_s.screen	text	2,24,54,64	bubble:13-14	Go, go,\nEarth!!
 2d/mv/s15/KNA_02_BD/bg2_s.screen	fill	15,8,18,49	#ffffff	-
 2d/mv/s15/KNA_02_BD/bg2_s.screen	text	8,16,32,34	narrow:11-13	Os...\nhff...
 2d/mv/s15/KNC_01/obj_s.cells	cell	0,0,0,104,64,0,96	-	-

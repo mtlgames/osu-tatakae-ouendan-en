@@ -24,7 +24,7 @@ def build(orig, files):
     import romtext  # it imports this module
 
     texts, data = romtext.english(), romtext.places(orig)
-    arm9 = romtext.write("arm9_tiles", romtext.write("arm9", data["arm9"], texts), texts)
+    arm9 = romtext.write("arm9_tiles", romtext.write("arm9", data["arm9"], texts, english=True), texts)
     at = struct.unpack_from("<I", orig, romtext.BANNER)[0]
     banner = romtext.write("banner", data["banner"], texts)
     orig = orig[:at] + banner + orig[at + len(banner):]

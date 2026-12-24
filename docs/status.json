@@ -47,8 +47,8 @@
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "python -X utf8 -m pytest -q tests/test_pictures.py && python -X utf8 tools/check.py",
-      "passes": false
+      "check": "python -X utf8 -c \"import sys; sys.exit('- [ ]' in open('docs/polish.md', encoding='utf-8').read())\" && python -X utf8 tools/shotcheck.py && python -X utf8 -m pytest -q tests/test_pictures.py && python -X utf8 tools/check.py",
+      "passes": true
     },
     {
       "phase": 8,

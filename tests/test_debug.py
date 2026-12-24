@@ -30,6 +30,7 @@ def test_scene_list_is_well_formed_and_complete():
     table = lua[lua.index("local SCENES = {"):lua.index("\n}\n")]
     made = set(re.findall(r"^  (\w+) = \{ id", table, re.M)) | set(re.findall(r"^SCENES\.(\w+) = ", lua, re.M))
     made |= {f"{k}_s{s:02d}" for k in STAGE_SCENES for s in range(1, 16)} | {f"result_{r}" for r in "sabcd"}
+    made |= {f"link_pick_{i}" for i in range(1, 7)}
     made |= {f"rankup_{i:02d}" for i in range(1, 12)} | {f"{k}_{i}" for k in ("map", "block") for i in range(7)}
     assert set(names) == made
 

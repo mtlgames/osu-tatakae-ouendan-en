@@ -3927,6 +3927,8 @@ id	op	where	style	text
 2d/mv/cm/ct07_1_a/bg4_s.screen	fill	21,79,4,2	#080000	-
 2d/mv/cm/ct07_1_a/bg4_s.screen	fill	22,81,3,2	#080000	-
 2d/mv/cm/ct07_1_a/bg4_s.screen	text	10,6,84,74	sfx:40-70:#fff600>#ff0000:#000000::7:6	IT!
+2d/mv/cm/ct07_1_a/bg4_s.screen	heal	88,32,9,7	#000000~120+1@tr	-
+2d/mv/cm/ct07_1_a/bg4_s.screen	fill	97,22,3,15	-	-
 2d/mv/cm/ct07_1_a/bg5_s.screen	fill	41,15,1,2	#d50000	-
 2d/mv/cm/ct07_1_a/bg5_s.screen	fill	35,36,1,1	#292029	-
 2d/mv/cm/ct07_1_a/bg5_s.screen	fill	34,37,1,1	#292029	-
@@ -6331,6 +6333,8 @@ id	op	where	style	text
 2d/mv/cm/ct07_1_a/bg9_s.screen	fill	26,81,2,1	#ffff7b	-
 2d/mv/cm/ct07_1_a/bg9_s.screen	fill	26,82,1,1	#ffff7b	-
 2d/mv/cm/ct07_1_a/bg9_s.screen	text	10,6,84,74	sfx:40-70:#fff600>#ff0000:#000000::7:6	IT!
+2d/mv/cm/ct07_1_a/bg9_s.screen	heal	71,77,13,4	#000000~120+1	-
+2d/mv/cm/ct07_1_a/bg9_s.screen	fill	98,24,4,12	-	-
 2d/mv/cm/ct01_1/bg6_s.screen	fill	59,3,1,1	#ff0000	-
 2d/mv/cm/ct01_1/bg6_s.screen	fill	58,4,2,3	#ff0000	-
 2d/mv/cm/ct01_1/bg6_s.screen	fill	58,7,1,1	#ff0000	-
@@ -6786,5 +6790,3 @@ id	op	where	style	text
 2d/mv/cm/ct01_1/bg7_s.screen	fill	64,75,3,1	#ffb400	-
 2d/mv/cm/ct01_1/bg7_s.screen	fill	63,76,4,1	#101010	-
 2d/mv/cm/ct01_1/bg7_s.screen	text	34,3,80,78	sfx:60-92:#fff600>#ff0000:#000000::10:6	1
-2d/mv/cm/ct07_1_a/bg4_s.screen	fill	97,22,3,15	-	-
-2d/mv/cm/ct07_1_a/bg9_s.screen	fill	98,24,4,12	-	-

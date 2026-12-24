@@ -76,6 +76,7 @@ id	op	where	style	text
 2d/mv/s14/OP_04/bg2_s.screen	fill	69,14,35,46	#ffffff	-
 2d/mv/s14/OP_04/bg2_s.screen	text	60,10,52,62	narrow:11	They're\nzapping\npeople\naway...\nJoe...
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,48,16,48	-	-
+2d/mv/s14/OP_04/bg2_s.screen	fill	16,48,2,6	-	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,96,11,12	-	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,108,1,2	#000000	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,110,1,6	#6294d5	-
@@ -112,9 +113,10 @@ id	op	where	style	text
 2d/mv/s14/OP_04/bg2_s.screen	fill	15,68,2,2	#000000	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	17,68,1,2	#504444	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	15,70,1,7	#000000	-
+2d/mv/s14/OP_04/bg2_s.screen	fill	15,77,2,18	#000000	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,115,36,29	#000000	-
 2d/mv/s14/OP_04/bg2_s.screen	fill	0,116,35,27	#ffffff	-
-2d/mv/s14/OP_04/bg2_s.screen	text	1,117,33,26	narrow:11-12:#000000	Aga...\ngaga...
+2d/mv/s14/OP_04/bg2_s.screen	text	1,117,33,26	narrow:11-12:#000000	Agh...\ngagh...
 2d/mv/s14/OP_04/bg1_m.screen	heal	103,9,10,10	#000000~110+1@tb	-
 2d/mv/s14/OP_04/bg0_m.screen	copy	3,5,53,5,3,0	-	-
 2d/mv/s14/OP_04/bg0_m.screen	copy	3,10,53,10,3,0	-	-
@@ -326,8 +328,8 @@ id	op	where	style	text
 2d/mv/s14/KNC_03/bg2_s.screen	text	10,20,48,40	bubble:14-16	That's\nit!!
 2d/mv/s14/PLD_01_GK/obj_s.cells	cell	4,-4,-40,48,40,0,272	-	-
 2d/mv/s14/PLD_01_GK/obj_s.cells	cell	5,-4,-36,48,40,56,272	-	-
-2d/mv/s14/PLD_01_GK/obj_s.cells	text	0,272,48,40	sfx:18-24:#e0ffff>#0050ff:#000000::3	GYE
-2d/mv/s14/PLD_01_GK/obj_s.cells	text	56,272,48,40	sfx:18-24:#e0ffff>#0050ff:#000000::3	EEH
+2d/mv/s14/PLD_01_GK/obj_s.cells	text	0,272,48,40	sfx:18-24:#e0ffff>#0050ff:#000000::3	GYA
+2d/mv/s14/PLD_01_GK/obj_s.cells	text	56,272,48,40	sfx:18-24:#e0ffff>#0050ff:#000000::3	AAH
 2d/mv/s14/PLD_01_GK/bg8_s.screen	fill	0,0,224,104	-	-
 2d/mv/s14/PLD_01_GK/bg8_s.screen	text	0,14,212,64	sfx:28-40:#ffffa0>#f01000:#000000::3:-6	FWOOOOOSH
 2d/mv/s14/ED_01/bg0_s.screen	fill	81,114,15,1	#fff618	-

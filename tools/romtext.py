@@ -21,6 +21,9 @@ TABLE = Path(__file__).resolve().parent.parent / "script/strings.tsv"
 COLUMNS = ["id", "place", "offset", "size", "jp", "en", "notes"]
 BANNER = 0x68  # header field: banner offset
 BANNER_CRC = 0x20, 0x840  # the part its CRC (at +2) covers
+# The English title of the trial version needs 58 bytes, its slot has 48. The description behind it has room to spare: it
+# starts 12 bytes later in the English build. {id: (offset, size, place of its pointer or None)}
+ENGLISH_SLOTS = {"dl_title": (0x897D8, 60, None), "dl_text": (0x89814, 60, 0x52B20)}
 
 
 def rows():
@@ -62,13 +65,20 @@ def crc16(data):
     return c
 
 
-def write(place, data, texts):
-    """`data` (the banner or the unpacked ARM9) with {id: text} written into its slots."""
+def slot(r, english):
+    """(offset, size, place of its pointer when it moved) of a row of the table."""
+    return english and ENGLISH_SLOTS.get(r["id"]) or (int(r["offset"], 16), int(r["size"]), None)
+
+
+def write(place, data, texts, english=False):
+    """`data` (the banner or the unpacked ARM9) with {id: text} written into its slots; english: into ENGLISH_SLOTS."""
     out = bytearray(data)
     for r in rows():
         if r["place"] == place and r["id"] in texts:
-            at, size = int(r["offset"], 16), int(r["size"])
+            at, size, pointer = slot(r, english)
             out[at:at + size] = encode(texts[r["id"]], size, place)
+            if pointer:
+                struct.pack_into("<I", out, pointer, ndsimage.ARM9_RAM + at)
     if place == "banner":
         struct.pack_into("<H", out, 2, crc16(out[slice(*BANNER_CRC)]))
     return bytes(out)

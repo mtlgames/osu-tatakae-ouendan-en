@@ -1,0 +1,66 @@
+id	text	reason
+2d/mv/block/b01_1/bg0_s.screen	Festival	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/block/b01_1/bg0_s.screen	Racetrack	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/cm/ct01_1/obj_s.cells	HERE WE GO!	the countdown panels slide over the shout, as in the original; the whole shout is shown before
+2d/mv/cm/ct01_1/obj_s.cells	LET'S GO!	the countdown panels slide over the shout, as in the original; the whole shout is shown before
+2d/mv/m03/KNC_04_BDa/bg1_s.screen	TWINKLE	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/m04/KNA_05_GDa/obj_s.cells	SMACK	the catcher's mitt is before the effect, as in the original
+2d/mv/m04/KNA_06_BDa/obj_s.cells	YEAAH	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/m04/KNC_04_BDa/obj_s.cells	EEEEEK	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/s01/IN_04/obj_m.cells	OSU!!	the screen is fading to black
+2d/mv/s01/OV_01/bg0_s.screen	Passing Numbers	above the panel's upper edge, as in the original: the shot starts below the heading
+2d/mv/s02/31/bg3.screen	100th Anniversary Gala	the banner is behind the dancer's hair, as in the original
+2d/mv/s03/OV_02/obj_s.cells	skyward	the last word of the poem touches the horse's ear, as the Japanese does; still readable
+2d/mv/s04/ED_03/bg0_sa.screen	Ice	outside the panel in this shot, as in the original
+2d/mv/s04/ED_05/bg0_s.screen	Candy\napples	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/ED_05/bg0_s.screen	Shaved\nice	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/ED_05/bg0_s.screen	Yakisoba	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/IN_03/bg0_s.screen	Candy\napples	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/KNA_01/bg0_s.screen	Shaved\nice	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/KNA_01/bg0_s.screen	Yakisoba	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/KNA_05_GD/bg1_s.screen	SUNRISE	a collar that runs off the panel, as in the original
+2d/mv/s04/KNA_06/bg1_s.screen	No way I'm losing!	false alarm: two versions of the layer share these tiles; the line reads clearly in the bubble
+2d/mv/s04/KNB_01/bg0_s.screen	Greengrocer	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s04/KNC_01/bg2_s.screen	No. 1	on a shirt that runs off the panel, as in the original
+2d/mv/s04/OV_03/bg1_s.screen	Candy\napples	outside the panel in this shot, as in the original
+2d/mv/s04/OV_03/bg1_s.screen	Ice	outside the panel in this shot, as in the original
+2d/mv/s05/IN_01/bg0_s.screen	Beer	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_01/bg0_s.screen	Trivia	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_01/bg0_s.screen	¥0	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_01/bg0_s.screen	¥270	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_02_a/bg0_s.screen	Menu	the title of the stage darkens the picture; as in the original
+2d/mv/s05/IN_02_a/bg1_s.screen	Menu	the title of the stage darkens the picture; as in the original
+2d/mv/s05/IN_02_a/bg2_s.screen	Menu	the title of the stage darkens the picture; as in the original
+2d/mv/s05/IN_03/bg0_s.screen	Cleaning	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_03/bg0_s.screen	Dragon Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_03/bg0_s.screen	Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s05/IN_03/obj_s.cells	CHATTER	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/s06/ED_02/bg0_s.screen	His masterpiece, Vase of the Goddess	small print of the newspaper behind TA-DAAAH!, as in the original
+2d/mv/s06/ED_02/bg0_s.screen	Seizan Furin-san	small print of the newspaper behind TA-DAAAH!, as in the original
+2d/mv/s06/PLA_01_GK/bg0_s.screen	Hooray\nfor Hot\nSprings	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/ED_06/bg0_s.screen	Civic Hall	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/IN_01/bg1_s.screen	Cleaning	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/IN_01/bg1_s.screen	Dragon Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/KNA_02/bg0_s.screen	Cleaning	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/KNA_02/bg0_s.screen	Dragon Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/KNA_02/bg0_s.screen	Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s09/KNB_03/bg2_s.screen	K-go\nJ-yama	the van's lamp touches the last letters of the truck's name; still readable, and the van moves
+2d/mv/s09/KNC_01/obj_s.cells	Iijima	the sash is behind the effect or the microphone, as in the original
+2d/mv/s09/OP_02/bg3_m.screen	POOF	a purple effect under a purple cloud, as in the original
+2d/mv/s09/PLA_01_GK/bg1_s.screen	Eisaku Iijima	the banner is behind the candidate and the BOOOO!, as in the original
+2d/mv/s09/PLB_01_GK/bg0_s.screen	Iijima	the sash is behind the effect or the microphone, as in the original
+2d/mv/s10/KNA_01/bg3_s.screen	They won't work!!	the next bubble (The Nile has flooded!) replaces it in the same place
+2d/mv/s10/KNA_01/obj_s.cells	SLACK...	fades out; whole in the first frames
+2d/mv/s10/KNA_04_GD/obj_s.cells	NOW I'M FIRED UP!	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/s10/KNC_03_GD/bg1_s.screen	THE SUN IS HERE!	only covered while the result mark (O or X) is stamped over the panel, as in the original; readable before it
+2d/mv/s10/OP_01/bg0_m.screen	Egypt\nchips	the bag of chips is behind BOOM! as in the original
+2d/mv/s11/OV_03/bg0_s.screen	Exit	the shot fades in from white
+2d/mv/s13/OP_01/bg1_m.screen	KABOOM!	the man's head is before the effect, as in the original
+2d/mv/s14/KNA_03_BD/bg1_s.screen	KEEP DRY	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s14/KNA_03_BD/bg1_s.screen	KEEP\nDRY	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s14/OV_01/bg0_s.screen	KEEP\nDRY	the robots' signs run off the lower edge of the panel, as in the original
+2d/mv/s14/PLA_01_GK/bg14_s.screen	KEEP DRY	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s14/PLD_01_GK/bg5_s.screen	KEEP\nDRY	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s15/PLA_01_GK/bg2_s.screen	Cleaning	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s15/PLA_01_GK/bg2_s.screen	Dragon Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original
+2d/mv/s15/PLA_01_GK/bg2_s.screen	Ramen	a sign in the background: people, bubbles or an effect stand before it, as in the original

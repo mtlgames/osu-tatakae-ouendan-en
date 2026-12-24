@@ -195,8 +195,8 @@ id	op	where	style	text
 2d/bg/stgsel_bg_cp.screen	fill	43,179,8,13	#ffffff	-
 2d/bg/stgsel_bg_cp.screen	fill	51,181,8,11	#ffffff	-
 2d/bg/stgsel_bg_cp.screen	text	15,174,45,18	bubble:9:#000000:::1:-11	The Ouendan\nParty
-2d/bg/sleep/bg0_s_a.screen	fill	0,0,48,96	-	-
-2d/bg/sleep/bg0_s_a.screen	text	0,2,48,92	narrow:14:#000000:#ffffff::1	Slacking\noff\nduring\ntraining!?
+2d/bg/sleep/bg0_s_a.screen	fill	0,0,48,96	#ffffff	-
+2d/bg/sleep/bg0_s_a.screen	text	0,2,48,92	narrow:14-15:#000000	Slacking\noff\nduring\ntraining!?
 2d/bg/sleep/bg0_s_b.screen	fill	0,0,48,104	#ffffff	-
 2d/bg/sleep/bg0_s_b.screen	text	0,2,48,100	sfx:14-18:#000000	What\nis the\nmeaning\nof\nthis!?
 2d/bg/sleep/bg0_s_c.screen	fill	0,0,56,96	-	-
@@ -2800,39 +2800,39 @@ id	op	where	style	text
 3d/menu/m_select.tex	fill	48,22,34,10	#ffffff	-
 3d/menu/m_select.tex	text	20,24,62,44	bubble:15-17:#000000:::1:11	Choose how to play!
 3d/menu/g_p.tex	fill	0,0,174,15	-	-
-3d/menu/g_p.tex	text	0,0,174,15	bubble:13-14:#ff0000:#ffa48b	2 more players can join.
+3d/menu/g_p.tex	text	0,0,174,15	bubble:13-14:#ff0000:#ffd5bd	2 more players can join.
 3d/menu/g_p.tex	fill	0,27,174,15	-	-
-3d/menu/g_p.tex	text	0,27,174,15	bubble:13-14:#ff0000:#ffa48b	Start the game?
+3d/menu/g_p.tex	text	0,27,174,15	bubble:13-14:#ff0000:#ffd5bd	Start the game?
 3d/menu/g_p.tex	fill	0,51,174,15	-	-
-3d/menu/g_p.tex	text	0,51,174,15	bubble:13-14:#ff0000:#ffa48b	1 more player can join.
+3d/menu/g_p.tex	text	0,51,174,15	bubble:13-14:#ff0000:#ffd5bd	1 more player can join.
 3d/menu/g_p.tex	fill	0,78,174,15	-	-
-3d/menu/g_p.tex	text	0,78,174,15	bubble:13-14:#ff0000:#ffa48b	Start the game?
+3d/menu/g_p.tex	text	0,78,174,15	bubble:13-14:#ff0000:#ffd5bd	Start the game?
 3d/menu/g_p.tex	fill	0,114,174,15	-	-
-3d/menu/g_p.tex	text	0,114,174,15	bubble:13-14:#ff0000:#ffa48b	Start the game?
+3d/menu/g_p.tex	text	0,114,174,15	bubble:13-14:#ff0000:#ffd5bd	Start the game?
 3d/menu/g_p.tex	fill	0,166,174,15	-	-
-3d/menu/g_p.tex	text	0,166,174,15	bubble:13-14:#ff0000:#ffa48b	Disband this game?
+3d/menu/g_p.tex	text	0,166,174,15	bubble:13-14:#ff0000:#ffd5bd	Disband the group?
 3d/menu/g_p.tex	fill	0,241,174,15	-	-
-3d/menu/g_p.tex	text	0,241,174,15	bubble:13-14:#ff0000:#ffa48b	Waiting for players to join.
+3d/menu/g_p.tex	text	0,241,174,15	bubble:13-14:#ff0000:#ffd5bd	Waiting for players to join.
 3d/menu/g_s.tex	fill	0,0,192,29	-	-
-3d/menu/g_s.tex	text	0,0,192,29	bubble:12-14:#ff0000:#ffa48b	Split into Part A and Part B\nand take turns.
+3d/menu/g_s.tex	text	0,0,192,29	bubble:12-14:#ff0000:#ffd5bd	Split into Part A and Part B\nand take turns.
 3d/menu/g_s.tex	fill	0,41,192,15	-	-
-3d/menu/g_s.tex	text	0,41,192,15	bubble:12-14:#ff0000:#ffa48b	Choose the part you want to play.
+3d/menu/g_s.tex	text	0,41,192,15	bubble:12-14:#ff0000:#ffd5bd	Choose the part you want to play.
 3d/menu/g_s.tex	fill	0,81,192,15	-	-
-3d/menu/g_s.tex	text	0,81,192,15	bubble:12-14:#ff0000:#ffa48b	Leave this game?
+3d/menu/g_s.tex	text	0,81,192,15	bubble:12-14:#ff0000:#ffd5bd	Leave this game?
 3d/menu/g_s.tex	fill	0,128,192,29	-	-
-3d/menu/g_s.tex	text	0,128,192,29	bubble:12-14:#ff0000:#ffa48b	The blue team and the red team\ncompete at cheering.
+3d/menu/g_s.tex	text	0,128,192,29	bubble:12-14:#ff0000:#ffd5bd	The blue team and the red team\ncompete at cheering.
 3d/menu/g_s.tex	fill	0,169,192,15	-	-
-3d/menu/g_s.tex	text	0,169,192,15	bubble:12-14:#ff0000:#ffa48b	Choose the team you want to join.
+3d/menu/g_s.tex	text	0,169,192,15	bubble:12-14:#ff0000:#ffd5bd	Choose the team you want to join.
 3d/menu/g_s.tex	fill	0,233,192,15	-	-
-3d/menu/g_s.tex	text	0,233,192,15	bubble:12-14:#ff0000:#ffa48b	You joined the blue team.
+3d/menu/g_s.tex	text	0,233,192,15	bubble:12-14:#ff0000:#ffd5bd	You joined the blue team.
 3d/menu/g_s.tex	fill	0,297,192,15	-	-
-3d/menu/g_s.tex	text	0,297,192,15	bubble:12-14:#ff0000:#ffa48b	You joined the red team.
+3d/menu/g_s.tex	text	0,297,192,15	bubble:12-14:#ff0000:#ffd5bd	You joined the red team.
 3d/menu/g_s.tex	fill	0,361,192,15	-	-
-3d/menu/g_s.tex	text	0,361,192,15	bubble:12-14:#ff0000:#ffa48b	You will play Part A.
+3d/menu/g_s.tex	text	0,361,192,15	bubble:12-14:#ff0000:#ffd5bd	You will play Part A.
 3d/menu/g_s.tex	fill	0,426,192,15	-	-
-3d/menu/g_s.tex	text	0,426,192,15	bubble:12-14:#ff0000:#ffa48b	You will play Part B.
+3d/menu/g_s.tex	text	0,426,192,15	bubble:12-14:#ff0000:#ffd5bd	You will play Part B.
 3d/menu/g_s.tex	fill	0,480,192,31	-	-
-3d/menu/g_s.tex	text	0,480,192,31	bubble:12-14:#ff0000:#ffa48b	Waiting for the\nother players.
+3d/menu/g_s.tex	text	0,480,192,31	bubble:12-14:#ff0000:#ffd5bd	Waiting for the\nother players.
 3d/menu/kettei.tex	rows	5,4,40,15	-	-
 3d/menu/kettei.tex	text	4,3,42,17	bubble:16:#ffffff	OK
 3d/menu/kettei.tex	rows	51,4,40,15	-	-
@@ -3066,6 +3066,7 @@ id	op	where	style	text
 3d/menu/opt_btn2.tex	text	136,11,76,20	bubble:16-17:#ffffff::r	Send Demo
 3d/menu/songtitle.tex	heal	9,6,140,21	#ffffff~210+1@lr	-
 3d/menu/songtitle.tex	text	8,6,142,21	bubble:14-17:#ffffff	Loop & Loop
+3d/menu/songtitle.tex	heal	14,38,25,21	*@l	-
 3d/menu/songtitle.tex	heal	9,38,140,21	#ffffff~210+1@lr	-
 3d/menu/songtitle.tex	text	8,38,142,21	bubble:14-17:#ffffff	Koi no Dance Site
 3d/menu/songtitle.tex	heal	9,70,140,21	#ffffff~210+1@lr	-
@@ -5098,11 +5099,9 @@ id	op	where	style	text
 3d/menu/rank_level.tex	copy	2,292,26,24,2,4	-	-
 3d/menu/rank_level.tex	copy	2,324,26,24,2,4	-	-
 3d/menu/rank_level.tex	copy	2,356,26,24,2,4	-	-
-3d/menu/songtitle.tex	heal	18,47,9,4	*@lr	-
 3d/menu/songtitle.tex	heal	52,421,20,6	#acc5a4~60	-
 3d/menu/songtitle.tex	heal	54,200,12,5	#acc5a4~60	-
 3d/menu/songtitle.tex	heal	9,404,5,4	*@lr	-
-3d/menu/songtitle.tex	copy	17,47,6,4,10,47	-	-
 2d/bg/multi_bg_02.screen	fill	80,80,32,16	#deeee6	-
 2d/bg/multi_bg_02.screen	fill	71,78,5,5	#deeee6	-
 2d/bg/m_l_bg_02.screen	fill	59,71,64,1	#eeeeee	-

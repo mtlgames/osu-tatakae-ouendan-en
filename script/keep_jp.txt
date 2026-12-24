@@ -100,8 +100,6 @@
 2d/mv/s04/IN_01_a/obj_s.cells marks nobody can read as text in the original
 2d/mv/s04/IN_04/obj_s.cells tiny lettering on a collar, unreadable at the game's size (D10)
 2d/mv/s04/KNA_04_BD/bg0_s.screen an emblem that is part of a costume or prop (D10)
-2d/mv/s04/KNA_05_BD/bg1_s.screen an emblem that is part of a costume or prop (D10)
-2d/mv/s04/KNA_06/bg2_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/KNB_01/bg1_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/KNB_01/bg2_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/KNC_01/bg0_s.screen an emblem that is part of a costume or prop (D10)

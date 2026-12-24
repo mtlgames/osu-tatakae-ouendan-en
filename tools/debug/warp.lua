@@ -60,6 +60,9 @@ local SCENES = {
   erase_yes = { id = 0x9, from = "logo", taps = { { 200, "t76,130", 6 } } },
   tutorial = { id = 0x101, from = "title", live = 0x100, diff = 4, want = { "s00/ST_01" } },
   pause = { id = 0x100, want = { "s01/IN_01n" }, life = 100, taps = { { 330, "start", 6 } } },
+  -- the DS closed during the tutorial and opened again: the telling-off of 2d/bg/sleep (elsewhere the game just goes on).
+  -- Each press of "lid" turns it over
+  sleep = { id = 0x101, from = "title", live = 0x100, after = 0x8, diff = 4, want = { "s00/ST_01" }, taps = { { 330, "lid", 5 }, { 450, "lid", 5 }, { 456, "-", 60 } } },
   ending = { id = 0x200, stage = 14, want = { "misc/end" } },
   staffroll = { id = 0x201, stage = 14, want = { "misc/endroll0" } },
   staffroll_all = { id = 0x201, stage = 14, all = true, want = { "misc/endroll1" } },
@@ -115,6 +118,12 @@ SCENES.map_extra = { id = 0x7, diff = 3 } -- the cheerleaders' messages
 for i, clears in ipairs({ 0, 1, 4, 8, 11, 12, 14 }) do
   SCENES["map_" .. (i - 1)] = { id = 0x7, clears = clears }
   SCENES["block_" .. (i - 1)] = { id = 0x107, clears = clears, want = { string.format("block/%d_n", i - 1) } }
+end
+-- versus previews with every song open: the four plates on the screen, 5 and 6 after scrolling down
+for i = 1, 6 do
+  local taps = { { 300, "t120," .. (62 + 36 * ((i - 1) % 4)), 8 } }
+  if i > 4 then table.insert(taps, 1, { 200, "t235,160", 60 }) end
+  SCENES["link_pick_" .. i] = { id = 0x7, mode = 2, link = true, all = true, taps = taps }
 end
 
 -- Game state and save ------------------------------------------------------------------------------------------------

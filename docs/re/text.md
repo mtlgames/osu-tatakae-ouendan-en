@@ -17,7 +17,8 @@ opens it.)
   MBGameRegistry. Not seen on screen: that needs a second DS. The SDK's limits are 48 characters for the title and 96
   for the description (guess: from the SDK, not from this game's code).
 - Pointers are plain u32 RAM addresses. The strings can grow in place only to 0x89808 and 0x89850; both have one
-  pointer, so relocating is easy.
+  pointer, so relocating is easy. The English build moves the description to 0x89814 (pointer at 0x52B20 changed), so
+  that each has 60 bytes: 29 letters and the end mark (`ENGLISH_SLOTS` in `tools/romtext.py`).
 - The banner's CRC16 (banner +2, over 0x20-0x83F) must be updated with the text.
 - `script/strings.tsv` holds them; `tools/romtext.py` extracts and writes them in place (round trip and banner CRC tested in
   `tests/test_extract.py`).

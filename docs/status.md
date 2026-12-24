@@ -2,13 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Phase 6 (translate) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_script.py` exits 0.
+- **Phase:** 8. QA in the emulator, not started. Phase 7 (insert, fit, check) passed 2026-12-24: its `check` in `docs/status.json` exits 0.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
     Download Play strings, all text is drawn. `script/graphics.tsv` lists every picture with Japanese, transcribed, with
     the files that hold it. `tools/nitro.py` unpacks the ROM and draws every picture.
-  - Phase 2: `tools/debug/`: `warp.lua` + `scenes.tsv` (151 scenes: every menu, stage card, intro, play, clear, game over,
+  - Phase 2: `tools/debug/`: `warp.lua` + `scenes.tsv` (158 scenes: every menu, stage card, intro, play, clear, game over,
     result, rank-up, ending, staff roll and wireless screen), `view.py` (any movie shot: 1518 of 1520, the
     other two are unused and broken on the cartridge itself), `save.py` (edited
     saves), `check.py` (all of it). Findings: `docs/re/screens.md`.
@@ -40,12 +40,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     father's head no longer covers his lines; the stammered bubble spells "G... Guys..." from left to right, with its sprites
     moved in the movie files (`gfx/places.tsv`, applied by `tools/omv.py`). Cheer Together: `multi_bg_t` had the wrong palette
     in `script/pictures.tsv`. Its minor points are in `docs/polish.md`.
-- **Next:** phase 7. Its `check` in `status.json` is a start (pictures, all tests); add the ROM checks and the ticked polish list
-  before you flip it. Work through `docs/polish.md` (small faults, by scene), then the checks: `romdiff.py` against
-  allowed ranges, control codes of the strings. Compare with `preview.py game SCENE` / `warp SCENE PLACE`. After a change of
-  sprites run `objcheck.py` (10 minutes). Reviews go by chapter file: a changed text makes its chapter's verdict stale, so
-  end with `batches.py chapters`, `qa_gate.py init`, and a new verdict (`work/qa/story/`, not in git: a fresh clone skips that
-  test). A changed picture needs `tools/review.py pictures` in the same way (`work/qa/pictures/`, not in git either).
+  - Phase 7: `docs/polish.md` is fully ticked: each point redone, or settled with its reason. `tests/test_build.py` proves that the build
+    changes nothing but the picture files, the moved sprite scripts, the strings and the banner (every other file is byte for byte the
+    original's) and that the strings keep their control codes. New: `tools/shotcheck.py` compares the ink of every text with
+    screenshots of all movie shots; 65 texts that something hides, as in the original, are in `script/hidden_ok.tsv`. The wireless,
+    Download Play, versus preview and sleep screens were looked at beside the original (warps `link_*`, `link_pick_1` to `_6`,
+    `dl_*`, `sleep`). All pictures and all 22 chapters have a current `ok` verdict.
+- **Next:** phase 8, QA in the emulator (SKILL.md; its `check` in `status.json` needs `work/qa/manifest.tsv` and verdicts). The screenshots of
+  all movie shots of the build are in `work/qa/view_en` (not in git; the command is at the top of `tools/shotcheck.py`, 2 to 25 minutes
+  depending on how many other emulators run). Not covered by any check yet: text over a playing song (score, spinners, combo), real play
+  with touches, a save made by the English build, a long run. After a change of lettering: build, `preview.py check`, `offscreen.py`,
+  the shots again and `shotcheck.py`, `objcheck.py` for sprites, `review.py pictures`; after a change of words also `review.py story`
+  and `qa_gate.py verdict` (`work/qa/` is not in git: a fresh clone skips those tests).
 - **Later phases, already known:**
   - `warp.lua` hooks fixed ARM9 addresses. A build that moves code must keep them or update the constants at its top.
   - About 80 movie shots are in no play list (`docs/re/screens.md`).

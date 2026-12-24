@@ -5,8 +5,8 @@ banner_3	banner	0x440	256	おす! たたかえ! おうえんだん\nNintendo	Osu
 banner_4	banner	0x540	256	おす! たたかえ! おうえんだん\nNintendo	Osu! Tatakae! Ouendan\nNintendo	title in the console menu, German
 banner_5	banner	0x640	256	おす! たたかえ! おうえんだん\nNintendo	Osu! Tatakae! Ouendan\nNintendo	title in the console menu, Italian
 banner_6	banner	0x740	256	おす! たたかえ! おうえんだん\nNintendo	Osu! Tatakae! Ouendan\nNintendo	title in the console menu, Spanish
-dl_title	arm9	0x897D8	48	おす! たたかえ! おうえんだん(おためし)	Osu! Tatakae! Ouendan	trial version's title in another DS's Download Play list; pointer at 0x52B1C
-dl_text	arm9	0x89808	72	しんにゅうだんいん、だいかんげい!\r\nためしにおうえんしてみるべし!!	Rookies welcome!\r\nTry the demo!	trial version's description there; pointer at 0x52B20
+dl_title	arm9	0x897D8	48	おす! たたかえ! おうえんだん(おためし)	Osu! Tatakae! Ouendan (Demo)	trial version's title in another DS's Download Play list; pointer at 0x52B1C
+dl_text	arm9	0x89808	72	しんにゅうだんいん、だいかんげい!\r\nためしにおうえんしてみるべし!!	Rookies welcome!\r\nCome cheer!	trial version's description there; pointer at 0x52B20
 lost_1a	arm9_tiles	0x89EA0	16	<80-8D>	The connection	line 1, upper half of 通信が途切れました; 15 letters in English (the lower half's line can stay empty); pointer at 0x5B324
 lost_1b	arm9_tiles	0x89EB0	16	<8E-9C>	was lost.	line 1, lower half
 lost_2a	arm9_tiles	0x89EE4	24	<9D-B3>	Please turn the power	line 2, upper half of 電源を切って終了してください; 23 letters; pointer at 0x5B328
