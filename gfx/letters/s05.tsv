@@ -41,7 +41,7 @@ id	op	where	style	text
 2d/mv/s05/OP_01/bg3_s.screen	fill	112,125,1,16	#585058	-
 2d/mv/s05/OP_01/bg3_s.screen	rows	5,0,31,71	-	-
 2d/mv/s05/OP_01/bg3_s.screen	rows	5,71,16,80	-	-
-2d/mv/s05/OP_01/bg3_s.screen	text	1,2,67,60	narrow:11-13:#000000:#ffffff::2	This is\nYasushi Tanaka,\nbetter known\nas Tan Yao.
+2d/mv/s05/OP_01/bg3_s.screen	text	1,2,67,60	narrow:11-13:#000000:#ffffff::2	Yasushi Tanaka\nis better known\nas Tan Yao.
 2d/mv/s05/OP_01/bg3_s.screen	fill	91,125,20,16	#ffffff	-
 2d/mv/s05/OP_01/bg3_s.screen	text	90,124,22,18	narrow:8:#901010	Dragon\nRamen
 2d/mv/s05/OP_01/bg3_s.screen	text	72,0,54,48	narrow:11:#000000:#ffffff::2	Not a single customer came to his restaurant.
@@ -294,7 +294,7 @@ id	op	where	style	text
 2d/mv/s05/PLC_01_GK/obj_s.cells	cell	2,-3,-94,80,80,0,176	-	-
 2d/mv/s05/PLC_01_GK/obj_s.cells	text	4,192,72,48	sfx:28-38:#ffffa0>#ff2000:#000000::3:12	TAAA!
 2d/mv/s05/PLC_01_NL/bg0_s.screen	fill	0,0,256,72	-	-
-2d/mv/s05/PLC_01_NL/bg0_s.screen	text	20,5,228,30	bubble:23-28:#000000:#ffffff::3:4	I must start over!
+2d/mv/s05/PLC_01_NL/bg0_s.screen	text	20,18,228,34	bubble:23-28:#000000:#ffffff::3:4	I must start over!
 2d/mv/s05/KNC_02/obj_s.cells	cell	0,-12,-63,80,72,0,72	-	-
 2d/mv/s05/KNC_02/obj_s.cells	text	0,88,62,40	sfx:20-24:#ffffa0>#ff2000:#000000::3:10	SLURP
 2d/mv/s05/KNC_03_BD/bg2_s.screen	fill	28,26,44,82	#ffffff	-

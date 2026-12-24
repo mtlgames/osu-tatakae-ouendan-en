@@ -69,3 +69,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - references/emulator-qa.md §Visual QA: a viewer that draws movie shots alone keeps the shot before it on the other screen. Reviewers report that as torn art; say it in their brief.
 - references/emulator-qa.md §Visual QA: what an effect no longer covers can look like a leftover of it (a yellow triangle on a shop sign). Compare with the backdrop's own picture before wiping it.
 - scripts/qa_gate.py verdict: "None. The three from round 1 are settled" under Important counts as a finding and turns an `ok` into `issue`. Take the line as empty when it starts with "None".
+- references/platform-nds.md, graphics.md §Survey: `.nsbmd` models can hold textures of their own (TEX0 block), which a survey of tile and texture files never shows. Two pictures with Japanese sat there until the playtest (a stamp shown for half a second). List every container's inner textures in the survey.
+- scripts/jp_left.py: finds text only. For a game whose words are pictures, compare each surveyed picture's pixels in the built image with the original's instead (tools/leftover.py here).
+- references/emulator-qa.md §QA tour: stills every 60 frames miss anything that shows for less than a second after a press. Add a run with stills every 5 frames for each button that starts a transition.
+- assets/playtester-brief.md: say how to scroll a touch map: chained touches with --gap 0 (`"t220,110*3" "t200,110*3" .. --gap 0`); every playtester lost calls to finding that out.
+- hooks/tsv_cols.py: an Edit whose old_string ends in a tab loses that tab in new_string; end the edit on the next column's text.

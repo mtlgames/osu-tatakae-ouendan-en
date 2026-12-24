@@ -141,9 +141,9 @@ id	op	where	style	text
 2d/mv/s08/OP_02/obj_s.cells	text	12,20,64,30	bubble:13-14	R-Ryuji!
 2d/mv/s08/OP_02/obj_s.cells	fill	88,4,42,88	#ffffff	-
 2d/mv/s08/OP_02/obj_s.cells	fill	96,90,9,6	#ffffff	-
-2d/mv/s08/OP_02/obj_s.cells	text	90,12,58,72	bubble:11-13	Come back\nin a\nmillion\nyears!
+2d/mv/s08/OP_02/obj_s.cells	text	85,8,61,50	bubble:11-13	You, with\nWakana-chan?
 2d/mv/s08/OP_02/obj_s.cells	clear	200,4,58,60	-	-
-2d/mv/s08/OP_02/obj_s.cells	text	188,14,80,46	bubble:12-13	You, with\nWakana-chan?
+2d/mv/s08/OP_02/obj_s.cells	text	188,14,80,46	bubble:12-13	Come back in a\nmillion years!
 2d/mv/s08/OP_02/bg2_s.screen	fill	0,10,28,50	-	-
 2d/mv/s08/OP_02/bg2_s.screen	fill	20,62,9,10	-	-
 2d/mv/s08/OP_02/bg2_s.screen	fill	22,72,9,8	-	-
@@ -373,6 +373,14 @@ id	op	where	style	text
 2d/mv/s08/OP_03/bg0_s.screen	fill	98,184,30,7	#000000	-
 2d/mv/s08/OP_03/bg0_s.screen	fill	101,173,13,12	#000000	-
 2d/mv/s08/OP_03/bg0_s.screen	fill	99,128,8,16	#000000	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	112,64,2,9	#f8e4d4	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	113,63,1,1	#f8e4d4	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	114,65,1,7	#382018	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	115,61,2,12	#f8e4d4	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	116,60,1,1	#f8e4d4	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	117,64,1,8	#382018	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	118,62,2,10	#e8c0a8	-
+2d/mv/s08/OP_03/bg0_s.screen	fill	119,61,1,1	#e8c0a8	-
 2d/mv/s08/OP_03/bg0_s.screen	text	84,95,50,50	bubble:12:#ffffff:#000000:r:1	It's all\nbecause\nI'm too\ncute...!
 2d/mv/s08/OP_03/bg0_s.screen	text	72,144,50,32	bubble:12-13:#ff0000:#ffffff::2	Oh,\nplease...
 2d/mv/s08/OP_01/obj_s.cells	text	-2,128,48,40	bubble:12:#ffffff	The class\nidol,\nWakana

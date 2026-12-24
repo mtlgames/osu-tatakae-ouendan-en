@@ -42,7 +42,7 @@ def test_the_shots_show_their_pictures():
 def test_boxes_seen_by_eye_are_few_and_described():
     rows = [r for r in box_rows() if r[4].startswith("by eye")]
     assert all(len(r[4]) > 20 for r in rows)
-    assert len(rows) <= 12
+    assert len(rows) <= 15  # 12, and the three textures inside the map's models: turned and scaled, so no marker can be read
 
 
 def test_every_movie_script_is_read_to_its_last_byte():

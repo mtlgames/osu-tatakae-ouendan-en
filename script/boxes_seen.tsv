@@ -11,3 +11,6 @@ id	shot	line_max	note
 3d/hk/thumb/s09.tex	work/qa/boxes/eye/thumb_s09.png	22	three thumbnails of 50x38; green sign on the van in the first, 22x12, not readable
 3d/map/FieldTex.tex	work/qa/boxes/eye/map.png	25	signs painted on the town map: station name at 47,231 25x7, yellow shop sign 花田金物店 at 133,266 about 25x7
 3d/roll_base.tex	work/qa/boxes/eye/spinner.png	166	spinner disc at 46,208 166x166, it turns with the pen; three letters of about 40x40, 120 degrees apart
+3d/map/st_model.nsbmd_/Icon.tex	work/qa/boxes/eye/stamp.png	57	stamp on the person after OK, at 120,231 57x44 at stage 1, up for half a second (scene start_s01)
+3d/map/st_model.nsbmd_/Icon.tex@2	work/qa/boxes/eye/stamp_space.png	42	the same on the globe of stage 15, at 104,268 42x34 (scene map_space)
+3d/map/st15_model.nsbmd_/KanTex.tex	work/qa/boxes/eye/done.png	31	badge on the globe when stage 15 is cleared, at 111,251 31x31 (scene map_space_done)

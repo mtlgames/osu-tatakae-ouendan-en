@@ -1396,3 +1396,5 @@ id	kind	tiles	used	jp	notes
 3d/start_s.tex	label	3d/start_s.ntft_	no	タッチでスタート	white pixel font on a red bar
 3d/text_mawase.tex	label	3d/text_mawase.ntft_	yes	回せ！	light blue with blue outline
 3d/touch_s.tex	label	3d/touch_s.ntft_	yes	スキップ	tiny red letters over a yellow arrow, 23 pixels wide
+3d/map/st_model.nsbmd_/Icon.tex	label	3d/map/st_model.nsbmd_/Icon.ntft_ 3d/map/st15_model.nsbmd_/Icon.ntft_	yes	押忍	inside the 3D models of the stage map: black brush on a red burst, stamped on the person after OK; beside it HELP!, English in the original
+3d/map/st15_model.nsbmd_/KanTex.tex	label	3d/map/st15_model.nsbmd_/KanTex.ntft_	yes	完	inside the 3D model of the last stage's map: black on a red tile, 32x32

@@ -17,7 +17,18 @@ What it does not guarantee:
   listed them, some left them out. They are costume marks, not sentences: rule on them once before redrawing.
 - `unclear` rows are marks that might be lettering. Look at them in motion in phase 8.
 
+What it missed (found by the playtesters of phase 9): **textures inside the 3D models**. `.nsbmd_` files end in a `TEX0` block with
+textures of their own, which no render showed: the 押忍 stamp of the stage map (`Icon`, in both map models) and the 完 badge on
+the globe (`KanTex`). All 42 textures of the 8 models have been looked at since (`tools/model.py extract`); the others are
+faces, clothes with the squad's crest, people on the map, lights and stars. The files left are palettes, animations
+(`NANR`, `NMCR`, `NMAR`, `nsbca`, `nsbtp`), movie scripts, sound and the two icons (the crest).
+
 ## How a picture is put together
+- **Textures in a model** (verified: changed and seen in the game): `BMD0`, block offsets from +16. `TEX0`: +0x0E list of textures,
+  +0x14 pixels, +0x24 pixels of format 5, +0x28 its block palettes, +0x34 list of palettes, +0x38 palettes. A list: count at +1,
+  entries from +6, then names of 16 bytes. A texture's entry: u32 = place / 8 in bits 0-15, width 20-22, height 23-25 (8 << n),
+  format 26-28, colour 0 transparent 29. A palette's: u16 = place / 8. The tools give them paths like
+  `3d/map/st_model.nsbmd_/Icon.ntft_` (`tools/model.py`).
 - **Screens** (verified: whole scenes render correctly): `NSCR` (map) + `NCGR` (8x8 tiles, 4 or 8 bpp) + `NCLR`. Maps are
   256x256, 512x256 or 256x512, in blocks of 256x256. A few have affine 8-bit entries.
 - **Sprites** (verified the same way): `NCER` cells + `NCGR` + `NCLR`. Take the tile mapping from the **NCGR** (0 = 2D,
@@ -49,7 +60,8 @@ same files unchanged) and in the game by the marker build (148 scenes, 1,309 sho
   Where a movie puts a sprite is in the movie file: `gfx/places.tsv` moves it there (`omv.moved()`, same file size).
 - Every map belongs to one tile file, but 30 tile files serve several maps; all of a file's pictures go in together
   (`script/users.tsv`).
-- Not supported: lettering in format 5 (4x4 block) textures; the only one with Japanese (`3d/map/FieldTex`) stays as drawn.
+- Not supported: lettering in format 5 (4x4 block) texture files; the only one with Japanese (`3d/map/FieldTex`) stays as drawn.
+  Inside a model it works (`KanTex`): redrawn blocks get the two colours that most blocks have.
   Colours can only be ones the palette rows already have. The same colour can stand under two numbers, and the game may change
   only one of them, so `letter.py` prefers the numbers the picture uses.
 - A screen map can name only 1,024 tiles, though some tile files are longer: `insert.py` keeps new tiles below that.

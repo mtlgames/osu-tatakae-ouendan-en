@@ -1365,3 +1365,6 @@
 3d/skip.tex	px	16	work/qa/boxes/1603.png	at 232,362 16x8
 3d/text_mawase.tex	px	64	work/qa/boxes/1605.png	at 96,320 64x32
 3d/touch_s.tex	px	16	work/qa/boxes/1606.png	at 232,362 16x8
+3d/map/st_model.nsbmd_/Icon.tex	px	57	work/qa/boxes/eye/stamp.png	by eye: stamp on the person after OK, at 120,231 57x44 at stage 1, up for half a second (scene start_s01)
+3d/map/st_model.nsbmd_/Icon.tex@2	px	42	work/qa/boxes/eye/stamp_space.png	by eye: the same on the globe of stage 15, at 104,268 42x34 (scene map_space)
+3d/map/st15_model.nsbmd_/KanTex.tex	px	31	work/qa/boxes/eye/done.png	by eye: badge on the globe when stage 15 is cleared, at 111,251 31x31 (scene map_space_done)

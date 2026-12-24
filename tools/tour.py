@@ -38,6 +38,7 @@ import fresh  # noqa: E402
 import gfx  # noqa: E402
 import letter  # noqa: E402
 import marker  # noqa: E402
+import model  # noqa: E402
 import movies  # noqa: E402
 import save  # noqa: E402
 import shotcheck  # noqa: E402
@@ -55,6 +56,7 @@ ROMS = {"en": view.ROM, "jp": next((REPO / "rom").glob("*.nds"))}
 AGENT = "claude:claude-opus-5-6:high"
 WAIVED, CENTRED = REPO / "docs/text_unshown.tsv", REPO / "script/centred.tsv"
 SONG = 17000  # frames that the longest song with its result screen stays under
+STAMP = {"start_s01": (440, 490, 500, 505), "map_space": (820, 960, 990, 1000)}  # frames of the stamp on the map
 
 
 def scene_rows():
@@ -75,6 +77,9 @@ def runs():
     for name, (scene, frames, options) in boxtour.MORE.items():
         out[f"more/{name}"] = scene, frames, {"STILLS": 20, **options}, None, 6
     out["more/easy"] = "play_s01", 1300, {"STILLS": 20, "DIFF": 0, "GOD": 1}, None, 6
+    # the stamp on the person after OK stands for less than a second (missed until the playtests of phase 9)
+    out["more/stamp"] = "start_s01", 1300, {"STILLS": 5}, None, STAMP["start_s01"]
+    out["more/stamp_space"] = "map_space", 1900, {"STILLS": 5}, None, STAMP["map_space"]
     pics = {p.id: p for p in gfx.pictures()}
     for name in boxtour.SWAPPED:
         p = pics[f"2d/bg/{name}.screen"]
@@ -165,7 +170,10 @@ def stills(folder):
 
 
 def pick(paths, n, even):
-    """n frames of {frame: path}, the last one always: spread evenly, or those that differ most from each other."""
+    """n frames of {frame: path}, the last one always: spread evenly, or those that differ most from each other. n may also be
+    the frames themselves."""
+    if isinstance(n, tuple):
+        return sorted({min(paths, key=lambda f: abs(f - want)) for want in n}) if paths else []
     small = {}
     for f, p in sorted(paths.items()):
         with Image.open(p) as im:
@@ -328,7 +336,7 @@ def cover_logs(seen):
         bare = {Path(f).stem for f in files}
         files |= {f + "_" for f in files}  # the game names compressed files without their last letter
         logs[name] = [n for n, p in use.items() if (p.tiles.lower() in files and p.map.lower() in files if p.kind != "tex"
-                                                    else Path(p.tiles).stem.lower() in bare)]
+                                                    else Path(model.real(p.tiles)).stem.lower() in bare)]
     for name, numbers in logs.items():
         (COVER / name).mkdir(parents=True)
         (COVER / name / "log.txt").write_text("".join(f"TEXT {n:x}\n" for n in numbers), encoding="utf-8", newline="\n")

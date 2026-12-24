@@ -136,3 +136,6 @@ syucyu_line	2	128	syucyu_line.ntfp_	loader
 text_mawase	3	64	text_mawase.ntfp_	loader
 touch_s	2	32	touch_s.ntfp_	loader
 wave_ring	3	64	wave_ring01.ntfp_	loader
+map/st_model.nsbmd_/Icon	3	128	Icon.ntfp_	model
+map/st15_model.nsbmd_/Icon	3	128	Icon.ntfp_	model
+map/st15_model.nsbmd_/KanTex	5	32	KanTex.ntfp_	model

@@ -1,0 +1,13 @@
+# Cold boot with a save that has "Daring Cheer" open: title, Cheer Alone, map, stage 1 from its story to the results, then on to
+# the map (the results are saved). With --script tools/debug/warp.lua --var GOD=1 --var HIT=0 the song plays itself.
+900 -
+6 t128,96
+420 -
+6 t110,45
+540 -
+6 t232,184
+700 -
+6 t165,75
+200 -
+6 t232,184
+15000 -

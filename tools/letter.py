@@ -40,6 +40,7 @@ from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 import gfx
 import insert
+import model
 import nitro
 from gfx import REPO, DoesNotFit
 
@@ -406,7 +407,7 @@ def letter(pic, ops):
 
 
 def _snap_texture(pic, px, colours, before, after):
-    if nitro.textures()[pic.tiles.removeprefix("3d/").removesuffix(".ntft_")][0] == 5:
+    if nitro.textures()[pic.tiles.removeprefix("3d/").removesuffix(".ntft_")][0] == 5 and model.INSIDE not in pic.tiles:
         raise DoesNotFit(f"{pic.id}: compressed texture, not supported yet")
     changed = (before != after).any(-1)
     want = after[changed].astype(int)

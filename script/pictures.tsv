@@ -1605,3 +1605,6 @@ id	copy	kind	map	tiles	palette
 3d/start_s.tex	1	tex	-	3d/start_s.ntft_	3d/start_s.ntfp_
 3d/text_mawase.tex	1	tex	-	3d/text_mawase.ntft_	3d/text_mawase.ntfp_
 3d/touch_s.tex	1	tex	-	3d/touch_s.ntft_	3d/touch_s.ntfp_
+3d/map/st_model.nsbmd_/Icon.tex	1	tex	-	3d/map/st_model.nsbmd_/Icon.ntft_	3d/map/st_model.nsbmd_/Icon.ntfp_
+3d/map/st_model.nsbmd_/Icon.tex	2	tex	-	3d/map/st15_model.nsbmd_/Icon.ntft_	3d/map/st15_model.nsbmd_/Icon.ntfp_
+3d/map/st15_model.nsbmd_/KanTex.tex	1	tex	-	3d/map/st15_model.nsbmd_/KanTex.ntft_	3d/map/st15_model.nsbmd_/KanTex.ntfp_

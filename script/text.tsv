@@ -211,7 +211,7 @@ id	scene	shot	jp	en
 2d/mv/s03/KNB_03_BD/obj_s.cells	s03	s03/KNB_03_BD 0-198	ビリドン転倒です！ | おおっと/なんと！	Biridon is down! | Oh no, what's this!?
 2d/mv/s03/KNB_02/bg2_s.screen	s03	s03/KNB_03_GD 0-198	5 | ビリドン	~ | ~
 2d/mv/s03/IN_04/bg3_sc.screen	s03	s03/KNB_05 0-3	ドロボーに/追いつくんだ!!	Catch up to that thief!!
-2d/mv/s03/PLC_01_GK/obj_s.cells	s03	s03/PLC_01_GK 0-24	ド	THUD
+2d/mv/s03/PLC_01_GK/obj_s.cells	s03	s03/PLC_01_GK 0-24	ド	VROOM
 2d/mv/s03/PLC_01_NL/obj_s.cells	s03	s03/PLC_01_NL 0-90	バシャ	SPLASH
 2d/mv/s03/KNC_01_BD/bg2_s.screen	s03	s03/KNC_01_BD 0-3	おおっと！/ビリドン溺れている！	Oh no! Biridon is drowning!
 2d/mv/s03/KNC_01_GD/obj_s.cells	s03	s03/KNC_01_GD 0-3	ビリドンなんと/クロールだぁーっ!!	Biridon is... doing the crawl!?
@@ -248,7 +248,7 @@ id	scene	shot	jp	en
 2d/mv/s04/OP_02/bg1_m.screen	s04	s04/OP_02 750-948	隣町の屈強な面々	The tough guys from the next town over
 2d/mv/s04/OP_02/obj_m.cells	s04	s04/OP_02 813-948	カッカッカ	HAR HAR HAR
 2d/mv/s04/OP_03/bg0_s.screen	s04	s04/OP_03 0-1200	てやんでぃ | 夕日町	Why, you...! | Sunset Town
-2d/mv/s04/OP_03/obj_s.cells	s04	s04/OP_03 0-9	こっちだって/負けねーぜ！ | なー！/おめー達！	We won't lose to you! | Right, boys!?
+2d/mv/s04/OP_03/obj_s.cells	s04	s04/OP_03 0-9	こっちだって/負けねーぜ！ | なー！/おめー達！	We won't lose to you! | Who's with me!?
 2d/mv/s04/OP_03/bg1_s.screen	s04	s04/OP_03 147-1200	夕日町	Sunset Town
 2d/mv/s04/OP_03/bg2_s.screen	s04	s04/OP_03 297-1200	?ー | むりー	Eeek! | No way!
 2d/mv/s04/OP_03/bg3_s.screen	s04	s04/OP_03 462-1200	って・・・/あら	Wait... huh?
@@ -338,7 +338,7 @@ id	scene	shot	jp	en
 2d/mv/s04/IN_03/bg2_s.screen	s04	s04/IN_03 0-3	一人でかつげる/のかー!?	Can he carry it by himself!?
 2d/mv/s05/OP_01/bg0_s.screen	s05	s05/OP_01 0-1050	どよーん | ドラゴンラーメン	GLOOOM | Dragon Ramen
 2d/mv/s05/OP_01/bg2_s.screen	s05	s05/OP_01 132-1050	ガラーン	DESERTED
-2d/mv/s05/OP_01/bg3_s.screen	s05	s05/OP_01 297-1050	彼は田中ヤスシ　通称タン・ヤオ | 彼の店には、/客がまるで入っていなかった | ドラゴン/ラーメン	This is Yasushi Tanaka, better known as Tan Yao. | Not a single customer came to his restaurant. | Dragon Ramen
+2d/mv/s05/OP_01/bg3_s.screen	s05	s05/OP_01 297-1050	彼は田中ヤスシ　通称タン・ヤオ | 彼の店には、/客がまるで入っていなかった | ドラゴン/ラーメン	Yasushi Tanaka is better known as Tan Yao. | Not a single customer came to his restaurant. | Dragon Ramen
 2d/mv/s05/OP_01/obj_s.cells	s05	s05/OP_01 627-1050	夜逃げか!?	Skipping town!?
 2d/mv/s05/OP_01/bg0_m.screen	s05	s05/OP_01 747-1050	ガラ	RATTLE
 2d/mv/s05/OP_01/bg1_m.screen	s05	s05/OP_01 837-1050	お客様/アルー♥	A customer!
@@ -428,7 +428,7 @@ id	scene	shot	jp	en
 2d/mv/s06/KNA_05_BD/bg1_s.screen	s06	s06/IN_03 0-90	どよーん	GLOOOOM
 2d/mv/s06/IN_04/bg2_s.screen	s06	s06/IN_04e 0-147	スランプだー！	I'm in a slump!
 2d/mv/s06/IN_05/bg0_s.screen	s06	s06/IN_05 0-180	先生	Sensei...
-2d/mv/s06/IN_05/bg1_s.screen	s06	s06/IN_05 0-180	気分転換に/温泉に行かれ/たら・・・・	Perhaps a hot spring, for a change of pace...?
+2d/mv/s06/IN_05/bg1_s.screen	s06	s06/IN_05 0-180	気分転換に/温泉に行かれ/たら・・・・	Perhaps a break at a hot spring...?
 2d/mv/s06/PLA_01_GK/bg0_m.screen	s06	s06/PLA_01_GK 0-132	温泉万歳	Hooray for Hot Springs
 2d/mv/s06/PLA_01_GK/bg0_s.screen	s06	s06/PLA_01_GK 0-132	温泉万歳	Hooray for Hot Springs
 2d/mv/s06/PLA_01_GK/obj_s.cells	s06	s06/PLA_01_GK 0-132	ウォォォォ	UOOOOH
@@ -452,7 +452,7 @@ id	scene	shot	jp	en
 2d/mv/s06/KNB_05_GD/bg1_s.screen	s06	s06/KNB_05_GD 0-90	命名 | 美筋のカップ	Title | Cup of Beautiful Muscle
 2d/mv/s06/IN_05/bg3_s.screen	s06	s06/KNB_08 0-180	若者から/刺激を受けて/みては・・・・	Why not let young people inspire you...?
 2d/mv/s06/PLC_01_GK/obj_s.cells	s06	s06/PLC_01_GK 0-219	ウォォォォ | どよーん	UOOOOH | GLOOOM
-2d/mv/s06/KNC_01/bg3_s.screen	s06	s06/KNC_01 0-150	陶芸だって | リズム/DA/YO!	Even pottery | is rhythm, yo!
+2d/mv/s06/KNC_01/bg3_s.screen	s06	s06/KNC_01 0-150	陶芸だって | リズム/DA/YO!	Even pottery! | It's all rhythm, yo!
 2d/mv/s06/KNC_03/bg3_s.screen	s06	s06/KNC_03 0-180	うぉ | おぉぉ	UOO | OOOH
 2d/mv/s06/KNC_04_GD/bg1_s.screen	s06	s06/KNC_04_GD 0-105	命名 | 漆黒の音皿	Title | Jet-Black Sound Plate
 2d/mv/s06/ED_01/bg0_s.screen	s06	s06/ED_01 0-93	風林静山展 | 大日本美術館	Seizan Furin Exhibition | Great Japan Art Museum
@@ -535,7 +535,7 @@ id	scene	shot	jp	en
 2d/mv/s08/OP_01/bg1_m.screen	s08	s08/OP_01 852-1137	えっ!?	Huh!?
 2d/mv/s08/OP_01/obj_m.cells	s08	s08/OP_01 987-1137	ちょっと/まったー!!	Hold it right there!!
 2d/mv/s08/OP_02/bg0_s.screen	s08	s08/OP_02 0-198	フフン	HMPH
-2d/mv/s08/OP_02/obj_s.cells	s08	s08/OP_02 69-1083	りゅ/龍二！ | 100万年/早ぇーんだよ！ | オマエに/わかな/ちゃんは	R-Ryuji! | Come back in a million years! | You, with Wakana-chan?
+2d/mv/s08/OP_02/obj_s.cells	s08	s08/OP_02 69-1083	りゅ/龍二！ | 100万年/早ぇーんだよ！ | オマエに/わかな/ちゃんは	R-Ryuji! | You, with Wakana-chan? | Come back in a million years!
 2d/mv/s08/OP_02/bg2_s.screen	s08	s08/OP_02 483-1083	うぐぐ…	GRRR...
 2d/mv/s08/OP_02/bg0_m.screen	s08	s08/OP_02 588-1083	まぁー…/このオレ様に | こいつで/勝ったら/許して/やらぁ！	Well... since I'm so generous... | beat me at this, and I'll allow it!
 2d/mv/s08/OP_02/obj_m.cells	s08	s08/OP_02 588-1083	クククク	HEH HEH
@@ -814,7 +814,7 @@ id	scene	shot	jp	en
 2d/mv/s11/OV_03/bg0_s.screen	s11	s11/OV_03 0-150	?口 | 3	Exit | ~
 2d/mv/s11/OV_04/bg0_s.screen	s11	s11/OV_04 0-360	トイレは / きれいに / 使いましょう	Please keep the restroom clean
 2d/mv/s11/OV_04/obj_s.cells	s11	s11/OV_04 54-360	トイレにてソリストの夢途中下車	Here in the restroom the soloist's dream gets off before its last stop
-2d/mv/s12/OP_01/obj_s.cells	s12	s12/OP_01 237-240	石田さん / どうされ / ました？ | 石田徹(27) / バイク事故で / 死亡―― | 頼む！ / 戻らせて / くれ！ | 離せっ！	What's the matter, Mr. Ishida? | Toru Ishida (27), killed in a motorcycle accident | Please! Let me go back! | Let go of me!
+2d/mv/s12/OP_01/obj_s.cells	s12	s12/OP_01 237-240	石田さん / どうされ / ました？ | 石田徹(27) / バイク事故で / 死亡―― | 頼む！ / 戻らせて / くれ！ | 離せっ！	What's the matter, Mr. Ishida? | Toru Ishida (27) was killed in a motorcycle accident | Please! Let me go back! | Let go of me!
 2d/mv/s12/OP_01/bg0_m.screen	s12	s12/OP_01 897-1680	頼む！ / 地上に戻ら / せてくれー / ――！	Please! Let me go back down there!!
 2d/mv/s12/OP_01/obj_m.cells	s12	s12/OP_01 1077-1680	妻と… | ケンカして / そのまま / だから……	My wife... | We had a fight and never made up, so...
 2d/mv/s12/OP_01/bg1_m.screen	s12	s12/OP_01 1347-1680	もう一度 / 愛していると / 伝えたいんだっ！ | …。	Just once more, I want to tell her I love her! | ...
@@ -900,7 +900,7 @@ id	scene	shot	jp	en
 2d/mv/s14/OP_01/bg2_s.screen	s14	s14/OP_01 402-1545	まったくだぜ、/ジョー。	Sure is, Joe.
 2d/mv/s14/OP_01/obj_s.cells	s14	s14/OP_01 636-1545	警官コンビ/ジョーと/ダン/活躍の場が/全然ない/毎日/――	Police partners Joe and Dan: never a chance to shine, day after day...
 2d/mv/s14/OP_01/obj_m.cells	s14	s14/OP_01 1107-1545	む？	Hm?
-2d/mv/s14/OP_01/bg1_m.screen	s14	s14/OP_01 1197-1545	お手柄/ゲットだぞ！ | もしかして/事件!?	Time to be heroes! | Could it be a case!?
+2d/mv/s14/OP_01/bg1_m.screen	s14	s14/OP_01 1197-1545	お手柄/ゲットだぞ！ | もしかして/事件!?	Could it be a case!? | Time to be heroes!
 2d/mv/s14/OP_02/bg2_s.screen	s14	s14/OP_02 162-630	おい！/ありゃ、ゆ、ゆ、/ゆ――……	Hey! It's a U... a U... a U...
 2d/mv/s14/OP_02/bg3_s.screen	s14	s14/OP_02 372-630	ありゃUFO/だぜジョー	That's a UFO, Joe.
 2d/mv/s14/OP_03/bg0_m.screen	s14	s14/OP_03 0-480	水濡厳禁/100V	KEEP DRY ~
@@ -1043,7 +1043,7 @@ id	scene	shot	jp	en
 2d/mv/cm/ct01_1/bg7_s.screen	cm	cmn/ct02_3h 0-168	壱	1
 2d/mv/cm/ct04_1/obj_s.cells	cm	cmn/ct04e 0-210	押忍!! | GO!	OSU!! | GO!
 2d/mv/cm/cm2_s/cm2_s.screen	cm	s01/IN_01e 117-300	バァーン	B A A A M
-2d/mv/cm/ct07_1_a/obj_s.cells	cm	cmn/ct07_2_a 66-240	応援	CHEER
+2d/mv/cm/ct07_1_a/obj_s.cells	cm	cmn/ct07_2_a 66-240	応援	CHEER!
 2d/mv/cm/ct07_1_a/bg2_s.screen	cm	cmn/ct07_2_a 135-240	大	WE
 2d/mv/cm/ct07_1_a/bg5_s.screen	cm	cmn/ct07_2_a 162-240	成	DID
 2d/mv/cm/ct07_1_a/bg4_s.screen	cm	cmn/ct07_2_b 0-198	功	IT!
@@ -1339,6 +1339,8 @@ id	scene	shot	jp	en
 3d/menu/songtitle.tex	menu	-	ループ&ループ | 恋のダンスサイト | ガッツだぜ！！ | メロディー | リンダ リンダ | ココロオドル | 熱き鼓動の果て | スリル | 大切なもの | 狙いうち | One Night Carnival | Over The Distance | 太陽が燃えている | 上海ハニー | READY STEADY GO	Loop & Loop | Koi no Dance Site | Guts da ze!! | Melody | Linda Linda | Kokoro Odoru | Atsuki Kodo no Hate | Thrill | Taisetsu na Mono | Neraiuchi | One Night Carnival | Over The Distance | Taiyo ga Moeteiru | Shanghai Honey | READY STEADY GO
 3d/menu/songtitle_b.tex	menu	-	ループ&ループ | 恋のダンスサイト | ガッツだぜ！！ | メロディー | リンダ リンダ | ココロオドル | 熱き鼓動の果て | スリル | 大切なもの | 狙いうち | One Night Carnival | Over The Distance | 太陽が燃えている | 上海ハニー | READY STEADY GO	Loop & Loop | Koi no Dance Site | Guts da ze!! | Melody | Linda Linda | Kokoro Odoru | Atsuki Kodo no Hate | Thrill | Taisetsu na Mono | Neraiuchi | One Night Carnival | Over The Distance | Taiyo ga Moeteiru | Shanghai Honey | READY STEADY GO
 3d/osu_text.tex	menu	-	押忍！ GO！	OSU! GO!
+3d/map/st_model.nsbmd_/Icon.tex	menu	-	押忍	OSU
+3d/map/st15_model.nsbmd_/KanTex.tex	menu	-	完	DONE
 3d/pause.tex	menu	-	応援再開 | やりなおす | 中止	Resume | Retry | Quit
 3d/ren.tex	menu	-	連	HIT
 3d/roll_base.tex	menu	-	応 | 援 | 団	OU | EN | DAN

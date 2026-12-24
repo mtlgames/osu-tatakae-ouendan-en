@@ -2,13 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: done 2026-12-24, `tools/tour.py check` exits 0 on build `c02c81a8f4be`. Next: phase 9, release.
+- **Phase:** 9. Release: done 2026-12-24, `tools/release.py --version 1.0 --force` exits 0. The zip is built and checked; publishing it is up to the user.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
     Download Play strings, all text is drawn. `script/graphics.tsv` lists every picture with Japanese, transcribed, with
     the files that hold it. `tools/nitro.py` unpacks the ROM and draws every picture.
-  - Phase 2: `tools/debug/`: `warp.lua` + `scenes.tsv` (158 scenes: every menu, stage card, intro, play, clear, game over,
+  - Phase 2: `tools/debug/`: `warp.lua` + `scenes.tsv` (160 scenes: every menu, stage card, intro, play, clear, game over,
     result, rank-up, ending, staff roll and wireless screen), `view.py` (any movie shot: 1518 of 1520, the
     other two are unused and broken on the cartridge itself), `save.py` (edited
     saves), `check.py` (all of it). Findings: `docs/re/screens.md`.
@@ -54,8 +54,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     asking about in `docs/visual-qa-brief.md`. In the last round the reviewer still flagged 27 sheets; the working agent looked at them and
     overruled the finding, each with its reason (`work/qa/verdicts/ruling_8.tsv`, D25). On the same build: `shotcheck.py` 0 hard to read,
     `offscreen.py` 0 cut words, `objcheck.py` 158 of 158 scenes clean, all pictures and all 22 chapters with a current `ok`. `tools/fresh.py` knows which shots a change touches, so only those are taken again.
-- **Next:** phase 9, release. Not covered by any check yet: real play with touches from start to end (the playtesters of phase 9), a save
-  made by the English build, a long run. After a change of lettering: build, `view.py --stale`, `shotcheck.py`,
+  - Phase 9: six agent playtesters played all 15 stages, the ending with the staff roll, the tutorial, the options and the menus on build
+    `c02c81a8`. No crash, no blocker; 36 report lines, each fixed or ruled with its reason in `docs/bugs.md`. The largest find: two
+    pictures inside the map's 3D models (押忍, 完), which the survey could not see (`tools/model.py`, `docs/re/graphics.md`); now OSU and
+    DONE. `tools/leftover.py` finds no picture that still looks like the original without a ruling. Saves: stage 1 played from a cold
+    boot on both ROMs gives the same save file byte for byte, and each opens the other's. What was touched was built, toured and reviewed
+    again on build `1562fdda`. `tools/release.py --version 1.0` makes `release/Osu_Tatakae_Ouendan_EN_v1.0.zip` (patch and README).
+- **Next:** nothing is left but publishing, which is the user's: `gh release create` was not run and the repo is still private.
+  Not covered by any check: a real DS or flash card, wireless play between two consoles, songs played by hand with the pen (the
+  playtesters used the debug tool's cheat for them; the tutorial was tapped for real). After a change of lettering: build, `view.py --stale`, `shotcheck.py`,
   `offscreen.py`, `objcheck.py`, `review.py pictures`, `tour.py run`, `sheets`, `review`, `check`, in that order; after a change of
   words also `qa_gate.py verdict` for the chapter (`work/qa/` is not in git: a fresh clone skips those tests).
 - **Later phases, already known:**

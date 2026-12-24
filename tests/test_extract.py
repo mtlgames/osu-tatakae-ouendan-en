@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
 import gfx
+import model
 import ndsimage
 import nitro
 import romtext
@@ -119,10 +120,30 @@ def test_rgb_png_is_refused(tmp_path):
 
 def test_every_texture_has_a_format(pics):
     have = {p.relative_to(gfx.SRC / "3d").as_posix().removesuffix(".ntft_") for p in (gfx.SRC / "3d").rglob("*.ntft_")}
-    assert set(nitro.textures()) == have
+    inside = {n for n in nitro.textures() if model.INSIDE in n}
+    assert set(nitro.textures()) - inside == have
     for name, (fmt, width, pal) in nitro.textures().items():
-        pixels = (gfx.SRC / "3d" / (name + ".ntft_")).stat().st_size * 8 // nitro.TEX_BITS[fmt]
-        assert pixels % width == 0 and (gfx.SRC / "3d" / name).with_name(pal).is_file(), name
+        pixels = len(gfx.read(f"3d/{name}.ntft_")) * 8 // nitro.TEX_BITS[fmt]
+        assert pixels % width == 0 and gfx.read(f"{('3d/' + name).rsplit('/', 1)[0]}/{pal}"), name
+        if name in inside:
+            x = model.find(gfx.read(model.real(f"3d/{name}")), name.split(model.INSIDE)[1])
+            assert (x.format, x.width) == (fmt, width), name
+
+
+def test_a_texture_goes_back_into_its_model():
+    """Two textures of one model at once; everything else in the file stays."""
+    m = "3d/map/st15_model.nsbmd_"
+    old = gfx.read(m)
+    assert len(model.textures(old)) == 11
+    files = {f"{m}/{n}.ntft_": bytes(b ^ 1 for b in gfx.read(f"{m}/{n}.ntft_")) for n in ("Icon", "KanTex")}
+    new = model.fold(files, gfx.read)
+    assert list(new) == [m] and len(new[m]) == len(old)
+    allowed = set()
+    for name in files:
+        x = model.find(old, name.split("/")[-1].split(".")[0])
+        allowed |= set(range(x.at, x.at + x.size)) | (set(range(x.blocks, x.blocks + x.size // 2)) if x.format == 5 else set())
+    assert {i for i, (a, b) in enumerate(zip(new[m], old)) if a != b} <= allowed
+    assert [model.part(new[m], n.split("/")[-1]) for n in files] == list(files.values())
 
 
 # Strings

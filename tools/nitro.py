@@ -462,6 +462,7 @@ def render_all(src, out):
 
 def render_folder(job):
     """Pair a non-movie folder's files by name (the ARM9 loads them by path, one stem per set)."""
+    import model  # it uses this module
     src, out, folder = job
     rows, errors = [], []
     tex_table = textures()
@@ -525,6 +526,10 @@ def render_folder(job):
                 save(render_texture(p, fmt, w, p.with_name(pal)), f"{rel}/{stem}.tex.png", "tex", f"{p.name} {pal}")
             except Exception as e:
                 errors.append(f"{rel}/{p.name}: {type(e).__name__}: {e}")
+        for p in kinds[".nsbmd"]:
+            data = p.read_bytes()
+            for x in model.textures(data):
+                save(model.picture(data, x), f"{rel}/{p.name}/{x.name}.tex.png", "tex", f"{x.name}.ntft_ {x.name}.ntfp_")
     return rows, errors
 
 

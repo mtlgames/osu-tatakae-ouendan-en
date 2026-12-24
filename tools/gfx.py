@@ -14,7 +14,9 @@ PNG pixels are the game's own colour numbers, so nothing is lost:
                  transparent. A cell bank is a grid of its cells; sprites that overlap inside a cell sit side by side as
                  layers, front one first, so no pixel hides another.
   tex            the texel value; in formats with translucency it holds colour and alpha (nitro.texel_colours).
-  tex, format 5  the 2-bit value inside each 4x4 block, in grey: the .ntfi_ says which colours those are.
+  tex, format 5  the 2-bit value inside each 4x4 block, in grey: the .ntfi_ says which colours those are (inside a 3D
+                 model: in the colours that most blocks have).
+Textures inside 3D models have paths like 3d/map/st_model.nsbmd_/Icon.ntft_ (tools/model.py).
 """
 import argparse
 import collections
@@ -28,6 +30,7 @@ from typing import NamedTuple
 import numpy as np
 from PIL import Image
 
+import model
 import nitro
 
 REPO = Path(__file__).resolve().parent.parent
@@ -65,6 +68,9 @@ def pictures():
 
 
 def read(name):
+    """A file under data/, or a texture inside a 3D model (tools/model.py)."""
+    if model.INSIDE in name:
+        return model.part(read(model.real(name)), name.split(model.INSIDE)[1])
     return (SRC / name).read_bytes()
 
 
@@ -341,6 +347,9 @@ def decode(pic):
     if pic.kind == "tex":
         fmt, w, _ = nitro.textures()[pic.tiles.removeprefix("3d/").removesuffix(".ntft_")]
         px = nitro.unpack_bits(read(pic.tiles), nitro.TEX_BITS[fmt])
+        if fmt == 5 and model.INSIDE in pic.tiles:
+            four = nitro.bgr555(read(pic.palette))
+            return blocks_to_rows(px, w), np.column_stack([four[np.arange(256) % 4], np.full(256, 255)]).astype(np.uint8)
         if fmt == 5:
             grey = np.minimum(np.arange(256) * 85, 255)
             return blocks_to_rows(px, w), np.stack([grey, grey, grey, np.full(256, 255)], 1).astype(np.uint8)
@@ -453,6 +462,8 @@ def extract(ids):
 def index_pictures():
     """{render name: (sha of its pixels, Picture without id)} of everything tools/nitro.py render drew."""
     real = {p.relative_to(SRC).as_posix().lower(): p.relative_to(SRC).as_posix() for p in SRC.rglob("*") if p.is_file()}
+    for m in [n for n in real.values() if n.endswith(".nsbmd_")]:
+        real |= {n.lower(): n for x in model.textures(read(m)) for n in (f"{m}/{x.name}.ntft_", f"{m}/{x.name}.ntfp_")}
     out = {}
     for name, kind, files, _, sha, _ in table(SURVEY):
         if kind == "sheet" or not sha:

@@ -28,6 +28,7 @@ from typing import NamedTuple
 import numpy as np
 
 import gfx
+import model
 import nitro
 import omv
 from gfx import REPO, SRC, DoesNotFit, Obj
@@ -401,7 +402,7 @@ def insert(edits):
             continue
         files.update(maps)
         files[name] = data
-    return files, bad
+    return model.fold(files, gfx.read), bad
 
 
 def _write_users():

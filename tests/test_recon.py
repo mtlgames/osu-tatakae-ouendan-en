@@ -43,9 +43,10 @@ def test_inventory_covers_every_story_stage():
 
 
 def test_inventory_files_exist(rom):
+    from model import real
     from nitro import rom_names
     have = {n.lower() for n in rom_names(rom).values()}
-    assert [t for r in rows() for t in r[2].split(" ") if f"data/{t}".lower() not in have] == []
+    assert [t for r in rows() for t in r[2].split(" ") if f"data/{real(t)}".lower() not in have] == []
 
 
 def test_download_play_strings(rom):

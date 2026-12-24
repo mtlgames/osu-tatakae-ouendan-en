@@ -15,10 +15,10 @@ id	op	where	style	text
 2d/mv/s14/OP_01/bg1_m.screen	fill	4,51,24,47	#ffffff	-
 2d/mv/s14/OP_01/bg1_m.screen	fill	4,98,11,8	#ffffff	-
 2d/mv/s14/OP_01/bg1_m.screen	fill	4,106,9,13	#ffffff	-
-2d/mv/s14/OP_01/bg1_m.screen	text	1,52,30,56	narrow:11	Time\nto be\nheroes!
+2d/mv/s14/OP_01/bg1_m.screen	text	1,52,30,56	narrow:11	Could\nit be a\ncase!?
 2d/mv/s14/OP_01/bg1_m.screen	fill	145,62,23,48	#ffffff	-
 2d/mv/s14/OP_01/bg1_m.screen	fill	145,83,24,27	#ffffff	-
-2d/mv/s14/OP_01/bg1_m.screen	text	141,60,32,54	narrow:11	Could\nit be a\ncase!?
+2d/mv/s14/OP_01/bg1_m.screen	text	144,63,32,50	narrow:11	Time\nto be\nheroes!
 2d/mv/s14/OP_02/bg2_s.screen	fill	11,15,49,81	#ffffff	-
 2d/mv/s14/OP_02/bg2_s.screen	fill	29,9,18,93	#ffffff	-
 2d/mv/s14/OP_02/bg2_s.screen	fill	9,19,52,27	#ffffff	-

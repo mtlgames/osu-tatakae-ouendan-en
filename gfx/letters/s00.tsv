@@ -202,7 +202,7 @@ id	op	where	style	text
 2d/mv/s00/HR1_01/obj_s.cells	cell	16,-62,-20,128,24,382,426	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	382,426,128,24	bubble:15:#181418:#ffffff	Now, if the end
 2d/mv/s00/HR1_01/obj_s.cells	cell	17,-55,-20,104,24,0,492	-	-
-2d/mv/s00/HR1_01/obj_s.cells	text	0,492,104,24	bubble:15:#181418:#ffffff	is an arrow,
+2d/mv/s00/HR1_01/obj_s.cells	text	0,494,104,22	bubble:15:#181418:#ffffff	is an arrow,
 2d/mv/s00/HR1_01/obj_s.cells	cell	18,-34,-20,72,24,106,492	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	106,492,72,24	bubble:15:#1818ff:#ffffff	the ball
 2d/mv/s00/HR1_01/obj_s.cells	cell	19,-14,-20,136,24,180,492	-	-

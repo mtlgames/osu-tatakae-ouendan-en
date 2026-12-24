@@ -13,6 +13,7 @@ import build
 import check_rom
 import gfx
 import insert
+import model
 import ndsimage
 import nitro
 import omv
@@ -24,6 +25,7 @@ needs_rom = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/"
 HEADER = {i for at, size in ((0x2C, 4), (0x30, 4), (0x40, 4), (0x48, 4), (0x68, 4), (0x80, 4), (0xBE, 2)) for i in range(at, at + size)}
 # What a picture is made of: tiles, screen, sprite cells, texture. Never a palette, a song or a beat map.
 DRAWN = re.compile(r"data/(2d/.+\.(NCGR|NSCR|NCER)_|3d/.+\.ntft_)", re.I)
+MODELS = {"data/3d/map/st_model.nsbmd_", "data/3d/map/st15_model.nsbmd_"}  # hold two redrawn textures: see the last test
 
 
 def test_listing_names_the_dump_the_build_reads():
@@ -101,7 +103,7 @@ def test_nothing_else_changed(built):
     assert part(out, 0x40, 0x44) == part(orig, 0x40, 0x44)  # the file names
 
     moved = {"data/" + n for n in omv.moved()}
-    assert [n for n in files if not DRAWN.fullmatch(n) and n not in moved] == []
+    assert [n for n in files if not DRAWN.fullmatch(n) and n not in moved | MODELS] == []
     ids, was, now = ndsimage.file_ids(orig), ndsimage.spans(orig), ndsimage.spans(out)
     assert len(was) == len(now)
     touched = {ids[n]: data for n, data in files.items()}
@@ -111,3 +113,14 @@ def test_nothing_else_changed(built):
             assert ndsimage.unpack_file(names[i], out[slice(*b)]) == touched[i], names[i]
         else:
             assert out[slice(*b)] == orig[slice(*a)], names.get(i, i)
+
+
+@needs_rom
+def test_only_two_textures_of_the_models_changed(built):
+    for name in MODELS:
+        old, new, allowed = gfx.read(name.removeprefix("data/")), built[2][name], set()
+        for x in model.textures(old):
+            if x.name in ("Icon", "KanTex"):
+                allowed |= set(range(x.at, x.at + x.size)) | (set(range(x.blocks, x.blocks + x.size // 2)) if x.format == 5 else set())
+        assert len(old) == len(new)
+        assert {i for i, (a, b) in enumerate(zip(old, new)) if a != b} <= allowed, name

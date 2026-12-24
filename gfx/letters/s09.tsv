@@ -3244,7 +3244,7 @@ id	op	where	style	text
 2d/mv/s09/KNC_01/obj_s.cells	fill	361,64,4,2	-	-
 2d/mv/s09/KNC_01/obj_s.cells	text	280,8,52,46	bubble:14-16:#000000:#ffffff::2:12	Way\nto go!
 2d/mv/s09/KNC_01/obj_s.cells	text	347,8,40,46	bubble:13-16:#000000:#ffffff::2:12	Iijima!
-2d/mv/s09/ED_03/bg0_s.screen	text	134,0,66,12	bubble:11:#808078	Civic Hall
+2d/mv/s09/ED_03/bg0_s.screen	text	134,0,66,9	bubble:11:#808078	Civic Hall
 2d/mv/s09/ED_06/bg0_s.screen	text	126,39,82,16	bubble:13:#808078	Civic Hall
 2d/mv/s09/PLB_01_NL/bg0_s.screen	fill	226,90,1,1	#ffffff	-
 2d/mv/s09/PLB_01_NL/bg0_s.screen	fill	224,91,1,1	#4a4a4a	-

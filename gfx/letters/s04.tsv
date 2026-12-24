@@ -728,7 +728,7 @@ id	op	where	style	text
 2d/mv/s04/OP_03/obj_s.cells	cell	0,-8,0,32,64,0,60	-	-
 2d/mv/s04/OP_03/obj_s.cells	text	0,61,28,62	narrow:11-12:#000000:#ffffff::2	We won't lose to you!
 2d/mv/s04/OP_03/obj_s.cells	cell	1,-6,0,32,48,36,60	-	-
-2d/mv/s04/OP_03/obj_s.cells	text	36,61,30,46	narrow:12-13:#000000:#ffffff::2	Right, boys!?
+2d/mv/s04/OP_03/obj_s.cells	text	36,61,30,46	narrow:12-13:#000000:#ffffff::2	Who's with me!?
 2d/mv/s04/OP_03/bg1_s.screen	fill	20,64,7,9	#100808	-
 2d/mv/s04/OP_03/bg1_s.screen	fill	19,73,7,9	#100808	-
 2d/mv/s04/OP_03/bg1_s.screen	fill	17,82,7,9	#100808	-

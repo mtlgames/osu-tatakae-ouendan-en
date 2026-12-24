@@ -116,6 +116,10 @@ for i, score in ipairs(RANK_AT) do
   SCENES[string.format("rankup_%02d", i)] = { id = 0x106, score = score, settle = 300, want = { string.format("rnk/LV_%02d", i) } }
 end
 SCENES.map_extra = { id = 0x7, diff = 3 } -- the cheerleaders' messages
+-- stage 15 has a map of its own, the globe, behind the red arrow: calling for help (then its card and OK), and done
+SCENES.map_space = { id = 0x7, clears = 14, after = 0x102, want = { "intro/s15*" },
+                     taps = { { 200, "t50,95", 6 }, { 560, "t128,96", 6 }, { 760, "t230,184", 6 } } }
+SCENES.map_space_done = { id = 0x7, clears = 15, taps = { { 200, "t50,95", 6 }, { 560, "t128,96", 6 } } }
 for i, clears in ipairs({ 0, 1, 4, 8, 11, 12, 14 }) do
   SCENES["map_" .. (i - 1)] = { id = 0x7, clears = clears }
   SCENES["block_" .. (i - 1)] = { id = 0x107, clears = clears, want = { string.format("block/%d_n", i - 1) } }

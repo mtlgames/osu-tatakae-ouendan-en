@@ -174,7 +174,7 @@ id	op	where	style	text
 2d/mv/s03/KNB_03_BD/obj_s.cells	fill	0,376,120,16	#000000	-
 2d/mv/s03/KNB_03_BD/obj_s.cells	text	2,376,116,16	bubble:11-14:#ffffff::l	Biridon is down!
 2d/mv/s03/PLC_01_GK/obj_s.cells	cell	1,-4,0,56,80,104,0	-	-
-2d/mv/s03/PLC_01_GK/obj_s.cells	text	104,8,56,64	sfx:22-28:#ffff60>#e81000:#000000::3:-35	THUD
+2d/mv/s03/PLC_01_GK/obj_s.cells	text	106,10,52,60	sfx:16-24:#ffff60>#e81000:#000000::2:-42	VROOM
 2d/mv/s03/PLC_01_NL/obj_s.cells	cell	0,0,0,64,56,0,64	-	-
 2d/mv/s03/PLC_01_NL/obj_s.cells	text	0,70,64,44	sfx:18-24:#ffff40>#f04000:#000000::2:10	SPLASH
 2d/mv/s03/KNC_01_GD/obj_s.cells	copy	64,80,8,32,274,0	-	-

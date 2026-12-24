@@ -8,7 +8,7 @@ id	op	where	style	text
 2d/mv/cm/ct04_1/obj_s.cells	cell	1,-47,-72,120,72,128,80	-	-
 2d/mv/cm/ct04_1/obj_s.cells	text	136,88,104,56	sfx:36-52:#ffffa0>#ff1000:#000000::4:7	GO!
 2d/mv/cm/ct07_1_a/obj_s.cells	cell	0,-91,-80,176,80,0,168	-	-
-2d/mv/cm/ct07_1_a/obj_s.cells	text	0,168,176,80	sfx:40-68:#ffffa0>#ff1000:#000000::5:6	CHEER
+2d/mv/cm/ct07_1_a/obj_s.cells	text	0,168,176,80	sfx:40-68:#ffffa0>#ff1000:#000000::5:6	CHEER!
 2d/mv/cm/cm2_s/cm2_s.screen	fill	0,0,256,256	-	-
 2d/mv/cm/cm2_s/cm2_s.screen	text	38,4,40,35	sfx:37:#ffff52>#ff1000:#000000::3:5	B
 2d/mv/cm/cm2_s/cm2_s.screen	text	69,3,40,35	sfx:37:#ffff52>#ff1000:#000000::3:5	A
