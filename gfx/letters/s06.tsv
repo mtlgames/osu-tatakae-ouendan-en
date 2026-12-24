@@ -218,7 +218,7 @@ id	op	where	style	text
 2d/mv/s06/ED_03/bg1_s.screen	fill	4,0,56,90	#ffffff	-
 2d/mv/s06/ED_03/bg1_s.screen	text	2,8,68,74	bubble:13-16	Sensei! A few words, please!
 2d/mv/s06/ED_03/obj_s.cells	cell	0,0,0,40,40,0,48	-	-
-2d/mv/s06/ED_03/obj_s.cells	cell	1,-4,0,40,40,48,48	-	-
+2d/mv/s06/ED_03/obj_s.cells	cell	1,-7,0,40,40,48,48	-	-
 2d/mv/s06/ED_03/obj_s.cells	text	0,56,40,22	bubble:12-14:#000000::::18	CHEER
 2d/mv/s06/ED_03/obj_s.cells	text	48,56,40,22	bubble:12-14:#000000::::-18	CHEER
 2d/mv/s06/ED_04/bg2_s.screen	fill	40,0,30,110	#ffffff	-

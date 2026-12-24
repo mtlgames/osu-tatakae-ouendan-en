@@ -3,6 +3,7 @@
 --   scene names: tools/debug/scenes.tsv; what the numbers mean: docs/re/screens.md
 --   options, each --var NAME=1: GOD (life bar stays full), FAIL (life bar stays empty: game over)
 --   HIT=0..3: every note counts as 300, 100, 50, miss without touching; SPIN=1: the pen keeps circling (spinners)
+--   LIFE=n: life bar pinned to n % (low: the sad scenes of a song); NAMECHAR=0x57: the made-up players' names are ten W
 --   DIFF=0..3 (easy, normal, hard, extra) and STAGE=0..14 override a scene's difficulty and stage
 -- Shot viewer: any movie shots by name, in the game's own player, one after another in one boot:
 --   --var "VIEW='s01/OP_01 s05/IN_01x'" [--var HOLD=60] [--var EVERY=30]
@@ -161,7 +162,7 @@ local function fake_link()
     wb(g + 0x124 + i, i)
     local p = g + 0x194 + i * 0x18
     wb(p, 1)
-    for k = 0, 9 do ww(p + 4 + 2 * k, 0x41 + i) end
+    for k = 0, 9 do ww(p + 4 + 2 * k, NAMECHAR or 0x41 + i) end
   end
 end
 
@@ -352,7 +353,7 @@ L.on_frame(function(n)
   if STILLS and n % STILLS == 0 and (phase == "load" or phase == "there") then L.shot(string.format("s_%05d.png", n)) end
   if scene and scene.link and (phase == "walk" and step > 2 or phase == "load" or phase == "there") then fake_link() end
   if scene and phase == "there" then
-    if id == 0x100 and (scene.life or GOD or FAIL) then set_life(FAIL and 0 or scene.life or 100) end
+    if id == 0x100 and (scene.life or GOD or FAIL or LIFE) then set_life(FAIL and 0 or LIFE or scene.life or 100) end
     if not arrived then
       arrived = n
       local t = 0
@@ -361,7 +362,7 @@ L.on_frame(function(n)
         L.press(tap[2], tap[3])
         t = tap[1] + tap[3]
       end
-      for i = 1, SPIN and 6000 or 0 do -- a circle in 10 steps of 1 frame
+      for i = 1, SPIN and 14000 or 0 do -- a circle in 10 steps of 1 frame
         L.press(string.format("t%d,%d", 128 + 55 * math.cos(i * 0.628), 100 + 55 * math.sin(i * 0.628)), 1)
       end
     end

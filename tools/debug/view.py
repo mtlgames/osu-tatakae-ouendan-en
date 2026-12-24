@@ -4,12 +4,15 @@
     python -X utf8 tools/debug/view.py --all --hold 10
 
 Names and wildcards as in `tools/movies.py --list`. --hold: frames of each shot to play, 0 = the whole shot. Pictures:
-OUT/<block>/v_<shot>_<frame of the shot>.png, --every frames apart plus the last. Exit 1 lists every shot that did not
+OUT/<block>/v_<shot>_<frame of the shot>.png, --every frames apart plus the last; <block>/rom.sha1 = the ROM they show. A
+second run into the same OUT needs its own --tag, which goes before the block numbers. After a new build, --stale takes only the
+shots again that load a file it changed. Exit 1 lists every shot that did not
 open, or whose length in the game is not the length in its file. Needs `tools/nitro.py unpack`.
 """
 import argparse
 import concurrent.futures
 import fnmatch
+import hashlib
 import pathlib
 import re
 import subprocess
@@ -17,6 +20,7 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.append(str(HERE.parent))
+import fresh  # noqa: E402
 import movies  # noqa: E402
 from skill import SKILL  # noqa: E402
 
@@ -34,6 +38,10 @@ def view(rom, names, lengths, out, hold, every):
             sys.exit(f"odd shot name: {n!r}")
     holds = hold if isinstance(hold, dict) else {n: hold for n in names}
     frames = 900 + sum(LOAD + min(holds[n] or lengths[n], lengths[n]) for n in names)
+    for old in out.glob("v_*.png"):  # another block's pictures, or another build's
+        old.unlink()
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "rom.sha1").write_text(hashlib.sha1(pathlib.Path(rom).read_bytes()).hexdigest() + "\n", encoding="utf-8")
     view_list = " ".join(f"{n}:{holds[n]}" for n in names)
     p = subprocess.run([sys.executable, "-X", "utf8", str(pathlib.Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(out),
                         "--script", str(HERE / "warp.lua"), "--var", f"VIEW='{view_list}'",
@@ -46,6 +54,22 @@ def view(rom, names, lengths, out, hold, every):
     if p.returncode and not bad:
         bad[names[-1]] = f"emu.py exit {p.returncode} ({out})"
     return bad
+
+
+def stale(folder, rom=ROM):
+    """(names of the shots in folder whose pictures no longer show what `rom` would, those pictures)"""
+    now, names, gone = fresh.parts(str(rom)), set(), []
+    real = {n.replace("/", "-"): n for n in fresh.shot_files()}
+    for block in sorted({p.parent for p in folder.glob("*/v_*.png")}):
+        mark = block / "rom.sha1"
+        old = fresh.known(mark.read_text(encoding="utf-8").strip()) if mark.exists() else {}
+        by_shot = {}
+        for p in block.glob("v_*.png"):
+            by_shot.setdefault(real[p.stem[2:].rsplit("_", 1)[0]], []).append(p)
+        for n in fresh.stale_shots(by_shot, old, now):
+            names.add(n)
+            gone += by_shot[n]
+    return sorted(names), gone
 
 
 def pick(patterns, lengths):
@@ -68,17 +92,29 @@ def main():
     ap.add_argument("--out", type=pathlib.Path, default=ROOT / "work/qa/view")
     ap.add_argument("--jobs", type=int, default=10)
     ap.add_argument("--block", type=int, default=50, help="shots per boot")
+    ap.add_argument("--stale", action="store_true", help="only the shots in OUT that a newer build changed: removes and retakes them")
+    ap.add_argument("--tag", default="", help="before the block numbers, so that a second run adds to the first")
     a = ap.parse_args()
     lengths = movies.shots()
     if not lengths:
         sys.exit("no shots: run tools/nitro.py unpack")
-    if not (a.all or a.shots):
-        ap.error("give shot names or --all")
+    if not (a.all or a.shots or a.stale):
+        ap.error("give shot names, --all or --stale")
     names = [n for n in lengths if n not in BROKEN] if a.all else pick(a.shots, lengths)
+    sha1 = hashlib.sha1(a.rom.read_bytes()).hexdigest()
+    fresh.parts(str(a.rom))  # remembers this build, to tell later which pictures still hold
+    if a.stale:
+        names, gone = stale(a.out, a.rom)
+        for p in gone:
+            p.unlink()
+        a.tag += sha1[:6] + "_"  # folders of their own beside those that stay
+        if not names:
+            print("every shot is current")
+            return 0
     blocks = [names[i:i + a.block] for i in range(0, len(names), a.block)]
     bad = {}
     with concurrent.futures.ThreadPoolExecutor(a.jobs) as pool:
-        for r in pool.map(lambda b: view(a.rom.resolve(), b[1], lengths, a.out.resolve() / f"{b[0]:02d}", a.hold, a.every),
+        for r in pool.map(lambda b: view(a.rom.resolve(), b[1], lengths, a.out.resolve() / f"{a.tag}{b[0]:02d}", a.hold, a.every),
                           enumerate(blocks)):
             bad.update(r)
     print(f"{len(names) - len(bad)}/{len(names)} shots shown -> {a.out}")

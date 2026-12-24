@@ -48,3 +48,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - references/graphics.md (Edit and re-import): a repair step placed after the text step smears the new letters (the K of a song title). Repairs first, text last.
 - references/platform-nds.md: in DeSmuME `lid` is a switch: one press closes the DS, a second one opens it. Try it in the tutorial and in play; a game can have its own pictures for it.
 - scripts/qa_gate.py verdict: a report whose Minor section says "None. The earlier points are settled" counts as one Minor and an `issue`. Ask the reviewer for a bare "None."
+- references/platform-nds.md: movie or layout scripts can count y on from the top screen to the bottom one (the bottom screen begins at 192). A position check that takes such a sprite for "off the screen" skips it without a word: count what a check skips, and measure the offset against screenshots.
+- references/emulator-qa.md: a check that looks only at places where text rests misses text that never stops (shaking effects, falling cries). Test those at their best place, layer by layer and sprite by sprite, not picture by picture.
+- references/emulator-qa.md: write the ROM's sha1 beside every set of screenshots and let the checks refuse old ones.

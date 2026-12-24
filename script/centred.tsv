@@ -1,0 +1,11 @@
+# Buttons and boxes whose words must stand in the middle: run of tools/tour.py, x,y,w,h inside the border on the 256x384 double
+# screen, colour of the letters, what. Measured by `tools/tour.py boxes`.
+menus/erase	48,313,56,22	255,255,255	Yes
+menus/erase	145,313,56,22	255,255,255	No
+menus/pause	71,238,114,22	255,190,0	Resume
+menus/pause	71,278,114,22	255,190,0	Retry
+menus/pause	71,318,114,22	255,190,0	Quit
+menus/config	140,223,42,24	255,255,0	Left
+menus/config	140,298,42,24	255,255,0	ON
+wireless/link_role	40,302,66,28	255,255,0	Host
+wireless/link_role	148,302,66,28	255,255,0	Guest

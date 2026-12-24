@@ -109,7 +109,7 @@ id	op	where	style	text
 2d/mv/s02/01/obj0_u1.cells	cell	0,-1,-79,80,80,0,96	-	-
 2d/mv/s02/01/obj0_u1.cells	cell	1,-127,-69,256,88,0,184	-	-
 2d/mv/s02/01/obj0_u1.cells	text	0,100,80,70	bubble:13-16:#000000:#ffffff	You do\nALL of the\nwork!!
-2d/mv/s02/01/obj0_u1.cells	text	4,188,248,76	sfx:40-64:#ffe860>#e81000:#000000::3:5	OUENDAAAN!!
+2d/mv/s02/01/obj0_u1.cells	text	2,188,248,76	sfx:40-64:#ffe860>#e81000:#000000::3:5	OUENDAAAN!!
 2d/mv/s02/01/bg14.screen	fill	0,37,31,42	#000000	-
 2d/mv/s02/01/bg14.screen	fill	24,50,8,12	#000000	-
 2d/mv/s02/01/bg14.screen	fill	96,14,4,8	-	-
@@ -183,7 +183,7 @@ id	op	where	style	text
 2d/mv/s02/14gd/bg3.screen	fill	143,6,18,39	-	-
 2d/mv/s02/14gd/bg3.screen	text	94,0,66,16	bubble:12-13:#000000:#ffc000::2:6	FRAZZLED
 2d/mv/s02/15bd/obj0_t.cells	cell	0,-114,-73,248,88,0,96	-	-
-2d/mv/s02/15bd/obj0_t.cells	text	6,100,236,80	sfx:36-58:#ffe060>#f82000:#000000::3:6	KYAHAHAHA
+2d/mv/s02/15bd/obj0_t.cells	text	3,100,236,80	sfx:36-58:#ffe060>#f82000:#000000::3:6	KYAHAHAHA
 2d/mv/s02/15gd/obj.cells	cell	3,-12,-78,48,40,0,120	-	-
 2d/mv/s02/15gd/obj.cells	cell	4,0,-101,48,104,64,120	-	-
 2d/mv/s02/15gd/obj.cells	text	2,122,44,36	bubble:12-14:#000000:#ffffff::2	Thank you.

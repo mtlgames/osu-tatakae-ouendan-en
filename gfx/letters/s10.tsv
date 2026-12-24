@@ -481,7 +481,7 @@ id	op	where	style	text
 2d/mv/s10/KNA_03_GD/obj_s.cells	cell	3,0,-96,48,96,0,96	-	-
 2d/mv/s10/KNA_03_GD/obj_s.cells	copy	0,96,24,96,92,0	-	-
 2d/mv/s10/KNA_03_GD/obj_s.cells	fill	19,162,15,30	-	-
-2d/mv/s10/KNA_03_GD/obj_s.cells	text	6,156,56,20	bubble:11-12:#000000:#ffffff::2:-76	GWEEEH!
+2d/mv/s10/KNA_03_GD/obj_s.cells	text	1,156,56,20	bubble:11-12:#000000:#ffffff::2:-76	GWEEEH!
 2d/mv/s10/KNA_04_BD/bg3_s.screen	fill	0,0,256,256	-	-
 2d/mv/s10/KNA_04_BD/bg3_s.screen	text	2,2,142,56	sfx:24-32:#ffffff>#ffe860:#000000::3:-4	WISH I HADN'T
 2d/mv/s10/KNA_04_BD/bg3_s.screen	text	2,108,142,52	sfx:26-34:#ff3020>#a00000:#000000::3:4	SEEN THAT...

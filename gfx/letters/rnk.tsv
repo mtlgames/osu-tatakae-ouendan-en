@@ -306,7 +306,7 @@ id	op	where	style	text
 2d/mv/rnk/LV_01/bg1_m.screen	heal	6,8,120,42	#101010~340+1@tb	-
 2d/mv/rnk/LV_01/bg1_m.screen	rows	84,63,44,18	-	-
 2d/mv/rnk/LV_01/bg1_m.screen	text	84,54,40,30	bubble:11-12:#101010	points\nor more
-2d/mv/rnk/LV_01/obj_m.cells	text	0,80,256,32	bubble:18-22:#ffffff:#000000::3	You are the pride of the Ouendan!
+2d/mv/rnk/LV_01/obj_m.cells	text	0,80,250,32	bubble:18-22:#ffffff:#000000::3	You are the pride of the Ouendan!
 2d/mv/rnk/LV_01/obj_m.cells	cell	0,-128,-28,256,32,0,80	-	-
 2d/mv/rnk/LV_01/bg1_m.screen	fill	11,10,1,6	#ffe6c5	-
 2d/mv/rnk/LV_01/bg1_m.screen	fill	32,10,1,7	#ffdec5	-

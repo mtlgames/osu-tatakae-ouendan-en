@@ -261,7 +261,7 @@ id	op	where	style	text
 2d/mv/s05/KNB_02/bg3_s.screen	fill	42,28,28,58	#ffffff	-
 2d/mv/s05/KNB_02/bg3_s.screen	text	6,32,76,68	bubble:14-17	Your ramen is served!!
 2d/mv/s05/KNB_03/obj_s.cells	cell	0,-21,-74,72,72,0,80	-	-
-2d/mv/s05/KNB_03/obj_s.cells	text	4,96,64,40	sfx:24-32:#ffffa0>#ff2000:#000000::3:10	GULP
+2d/mv/s05/KNB_03/obj_s.cells	text	8,96,64,40	sfx:24-32:#ffffa0>#ff2000:#000000::3:10	GULP
 2d/mv/s05/KNB_04_BD/bg2_s.screen	fill	42,30,30,86	#ffffff	-
 2d/mv/s05/KNB_04_BD/bg2_s.screen	text	16,58,66,28	bubble:13-14	Disgusting!!
 2d/mv/s05/KNB_04_GD/bg1_s.screen	fill	30,28,52,92	#ffffff	-
@@ -278,7 +278,7 @@ id	op	where	style	text
 2d/mv/s05/PLC_01_NL/bg0_s.screen	fill	0,0,256,72	-	-
 2d/mv/s05/PLC_01_NL/bg0_s.screen	text	20,14,228,46	bubble:26-32:#000000:#ffffff::2:4	I must start over!
 2d/mv/s05/KNC_02/obj_s.cells	cell	0,-12,-63,80,72,0,72	-	-
-2d/mv/s05/KNC_02/obj_s.cells	text	4,88,72,40	sfx:24-34:#ffffa0>#ff2000:#000000::3:10	SLURP
+2d/mv/s05/KNC_02/obj_s.cells	text	0,88,62,40	sfx:20-24:#ffffa0>#ff2000:#000000::3:10	SLURP
 2d/mv/s05/KNC_03_BD/bg2_s.screen	fill	28,26,44,82	#ffffff	-
 2d/mv/s05/KNC_03_BD/bg2_s.screen	text	14,30,58,82	narrow:13-15	Are these noodles or rubber bands!?
 2d/mv/s05/KNC_03_BD/obj_s.cells	cell	0,-2,-102,112,80,0,136	-	-

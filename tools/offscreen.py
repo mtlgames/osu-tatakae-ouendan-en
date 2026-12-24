@@ -3,10 +3,14 @@ the screen is cut there, and a layer shows it again at the other side.
 
   python -X utf8 tools/offscreen.py [SCENE..]
 
-Takes the places from the movie scripts (tools/omv.py): every place where a picture rests for HOLD frames or more. A text
-is named when it is partly on the screen there and at least CUT pixels of its ink (outline included) are not. Texts drawn
-across the edge in the original (a shout that is meant to be cut) and accepted ones are in OK, with the reason. Pictures that
-are not in a movie (menus, warps) are not covered: look at those in the game."""
+Takes the places from the movie scripts (tools/omv.py), for every layer and sprite of a shot by itself:
+  rests   it stands still for HOLD frames or more: named when the text is partly on the screen there and at least CUT pixels of
+          its ink (outline included) are not
+  moves   it never rests with the text on the screen: named when the text is not whole at any of its places, so that nobody
+          can read all of it
+Texts drawn across the edge in the original (a shout that is meant to be cut) and accepted ones are in OK, with the reason.
+Not covered, the last line counts them: pictures that are in no movie (menus, warps) and multi cells. Look at those in the
+game. Turning and stretching is not taken into account."""
 import collections
 import struct
 import sys
@@ -32,13 +36,14 @@ OK = {  # {id: reason}
 ROLL = "misc/end/endroll"  # the staff roll moves up through the screen
 
 
-def rests(keys, start, end):
-    """The places (x, y) where a track stands still long enough between two frames."""
+def stops(keys, start, end):
+    """{(x, y, does it stand still there long enough)} of a track between two frames."""
     keys = [k for k in keys if k[0] <= end] or [(0, 0, 0)]
     out = set()
     for k, after in zip(keys, keys[1:] + [(end,)]):
-        if min(after[0], end) - max(k[0], start) >= HOLD:
-            out.add(k[1:3])
+        time = min(after[0], end) - max(k[0], start)
+        if time > 0:
+            out.add((*k[1:3], time >= HOLD))
     return out
 
 
@@ -60,8 +65,8 @@ def animations(name):
 
 
 def places():
-    """{(map file, tiles file): {(shot, cell or None, x, y)}}, names in small letters."""
-    out = collections.defaultdict(set)
+    """{(map file, tiles file): {(shot, cell or None, layer or sprite): {(x, y, rests)}}}, file names in small letters."""
+    out = collections.defaultdict(lambda: collections.defaultdict(set))
     for s in omv.shots(english=True).values():
         if s.name == ROLL:
             continue
@@ -72,9 +77,9 @@ def places():
                     for (e, v), f in zip(on, [k[0] for k in on[1:]] + [s.length]):
                         lo, hi = max(a, c, e), min(b, d, f)
                         if v & 1 and hi > lo:
-                            for right, up in rests(y.scroll, lo, hi):
-                                out[f"2d/{m}.nscr_".lower(), f"2d/{t}.ncgr_".lower()].add((s.name, None, right, -up))
-        for p in s.sprites:
+                            out[f"2d/{m}.nscr_".lower(), f"2d/{t}.ncgr_".lower()][s.name, None, f"{y.screen} bg{y.bg}"] |= {
+                                (right, -up, still) for right, up, still in stops(y.scroll, lo, hi)}
+        for i, p in enumerate(s.sprites):
             if p.type > 1 or not p.cells:
                 continue
             on = p.tracks[1] or [(0, 1)]
@@ -86,10 +91,10 @@ def places():
                     if hi <= lo:
                         continue
                     cells = animations(f"2d/{p.names[0]}.NANR_").get(n & 0xFF, ()) if p.type else (n & 0xFF,)
-                    for x, y in rests(p.tracks[2], lo, hi):
-                        for c in cells:
-                            out[f"2d/{p.cells}.ncer_".lower(), f"2d/{p.tiles}.ncgr_".lower()].add((s.name, c, x >> 12, y >> 12))
-    return out
+                    for c in cells:
+                        out[f"2d/{p.cells}.ncer_".lower(), f"2d/{p.tiles}.ncgr_".lower()][s.name, c, f"sprite {i}"] |= {
+                            (*p.place(x, y), still) for x, y, still in stops(p.tracks[2], lo, hi)}
+    return {k: dict(v) for k, v in out.items()}
 
 
 def ink(pic, ops):
@@ -109,9 +114,9 @@ def ink(pic, ops):
     return new, texts
 
 
-def cut(mask, x, y):
-    """(pixels of the mask on the screen, off the screen) with the picture's corner at x, y"""
-    ys, xs = np.nonzero(mask)
+def cut(ink_at, x, y):
+    """(pixels of ink on the screen, off the screen, how far off at each side) with the picture's corner at x, y"""
+    ys, xs = ink_at
     xs, ys = xs + x, ys + y
     on = (xs >= 0) & (xs < WIDE) & (ys >= 0) & (ys < HIGH)
     return int(on.sum()), int((~on).sum()), int(max(0, -xs.min())), int(max(0, xs.max() - WIDE + 1)), \
@@ -128,40 +133,51 @@ def _job(job):
         rebuilt = new.boxes if isinstance(new, insert.Boxes) else []
     for op, mask in texts:
         worst = None
-        for shot, c, x, y in where:
-            corners = [(x, y, mask)]
+        for (shot, c, who), track in where.items():
+            m, ways = mask, [(0, 0)]
             if pic.kind == "screen":
                 h, w = mask.shape  # the layer repeats: take the copy that shows most of the text
-                corners = [(x + i * w, y + j * h, mask) for i in (-1, 0, 1) for j in (-1, 0, 1)]
+                ways = [(i * w, j * h) for i in (-1, 0, 1) for j in (-1, 0, 1)]
             elif c is not None and c < len(cells):
                 parts = [b[1:7] for b in rebuilt if b[0] == c] or \
                         [(*o.box, *spots[c, k]) for k, o in enumerate(cells[c]) if (c, k) in spots]
-                whole = np.zeros((512, 512), bool)
+                m, ways = np.zeros((512, 512), bool), [(-256, -256)]
                 for ox, oy, w, h, px, py in parts:
-                    whole[oy + 256:oy + 256 + h, ox + 256:ox + 256 + w] |= mask[py:py + h, px:px + w]
-                if not whole.any():
+                    m[oy + 256:oy + 256 + h, ox + 256:ox + 256 + w] |= mask[py:py + h, px:px + w]
+                if not m.any():
                     continue
-                corners = [(x - 256, y - 256, whole)]
-            best = max((cut(m, a, b) for a, b, m in corners), key=lambda r: r[0])
-            if best[0] and max(best[2:]) >= CUT and (worst is None or max(best[2:]) > max(worst[1][2:])):
-                worst = shot, best
+            ink_at = np.nonzero(m)
+            seen = {(x, y, still): max((cut(ink_at, x + a, y + b) for a, b in ways), key=lambda r: r[0]) for x, y, still in track}
+            seen = {k: r for k, r in seen.items() if r[0]}  # partly on the screen, at least
+            if not seen:
+                continue
+            if any(still for _, _, still in seen):
+                how, got = "rests", max((r for k, r in seen.items() if k[2]), key=lambda r: max(r[2:]))
+            else:
+                how, got = "moves", min(seen.values(), key=lambda r: max(r[2:]))
+            if max(got[2:]) >= CUT and (worst is None or max(got[2:]) > max(worst[1][2:])):
+                worst = f"{shot} {who} {how}", got
         if worst:
-            out.append((pic.id, op.text, worst[0], worst[1]))
+            out.append((pic.id, op.text, *worst))
     return out
 
 
 def main():
     scenes, where, ops = set(sys.argv[1:]), places(), letter.operations()
-    jobs = []
+    jobs, others = [], 0
     for p in {p.id: p for p in gfx.pictures()}.values():
         at = where.get((p.map.lower(), p.tiles.lower()))
-        if p.id in ops and at and (not scenes or scenes & set(p.id.split("/"))):
-            jobs.append((p, ops[p.id], sorted(at, key=str)))
+        if p.id in ops and (not scenes or scenes & set(p.id.split("/"))):
+            if at:
+                jobs.append((p, ops[p.id], at))
+            else:
+                others += 1
     bad = [r for found in gfx.for_all(_job, jobs) for r in found if r[0] not in OK]
     for name, text, shot, (on, off, left, right, top, bottom) in bad:
         sides = ", ".join(f"{n} px {side}" for side, n in (("left", left), ("right", right), ("top", top), ("bottom", bottom)) if n)
         print(f"{name}\t{shot}\t{100 * off // (on + off)}% cut: {sides}\t{text!r}")
-    print(f"{len(jobs)} pictures, {len(bad)} texts run off the screen")
+    print(f"{len(jobs)} pictures, {len(bad)} texts run off the screen; not covered: {others} lettered pictures in no movie or "
+          "in multi cells")
     return 1 if bad else 0
 
 

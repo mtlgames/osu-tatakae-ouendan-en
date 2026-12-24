@@ -143,7 +143,7 @@ id	op	where	style	text
 2d/mv/s01/OP_01/bg2_m~2.screen	fill	52,6,45,43	#ffffff	-
 2d/mv/s01/OP_01/bg2_m~2.screen	text	3,3,100,66	bubble:15-18:#101010	I can't\nstudy at all\nin here!
 2d/mv/s01/OP_01/obj_m.cells	cell	0,-8,-63,80,64,0,72	-	-
-2d/mv/s01/OP_01/obj_m.cells	text	0,72,80,64	sfx:22-28:#101010:#ffffff::3	SHUT\nUUUP!!
+2d/mv/s01/OP_01/obj_m.cells	text	0,72,76,64	sfx:22-28:#101010:#ffffff::3	SHUT\nUUUP!!
 2d/mv/s01/OP_02/obj_s.cells	cell	0,-24,-45,64,32,0,72	-	-
 2d/mv/s01/OP_02/obj_s.cells	text	0,72,64,32	bubble:12-13:#101010:#ffffff	Y-You\npeople...
 2d/mv/s01/OP_02/obj_s.cells	cell	1,-12,-44,64,48,66,72	-	-

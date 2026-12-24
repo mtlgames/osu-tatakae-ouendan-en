@@ -30,7 +30,7 @@ id	op	where	style	text
 2d/mv/s07/OP_02/bg0_s.screen	text	50,163,26,18	bubble:12-13	shi
 2d/mv/s07/OP_02/bg0_s.screen	clear	181,142,14,21	-	-
 2d/mv/s07/OP_02/bg0_s.screen	text	174,143,26,18	bubble:12-13	shi
-2d/mv/s07/OP_02/obj_s.cells	cell	0,-14,28,72,32,0,104	-	-
+2d/mv/s07/OP_02/obj_s.cells	cell	0,-16,28,72,32,0,104	-	-
 2d/mv/s07/OP_02/obj_s.cells	cell	1,-12,32,72,32,80,104	-	-
 2d/mv/s07/OP_02/obj_s.cells	text	0,104,72,32	bubble:13-15:#ff2000:#ffffff:::8	CHATTER
 2d/mv/s07/OP_02/obj_s.cells	text	80,104,72,32	bubble:13-15:#ff2000:#ffffff:::-8	CHATTER

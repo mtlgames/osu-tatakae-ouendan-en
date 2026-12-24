@@ -11,7 +11,7 @@ Layout, from the game's own reader (ARM9 0x0202CC84), all little-endian:
     backgrounds 2 and 3 also: turn track, scale track of three words
   u32 count, then per sprite: u32 screen (1 main, 2 sub), u32 type (0 cells, 1 animated cells, 3 multi cells), names (the
     animations of types 1 and 3 first, then cells, tiles, palette), tracks: cell or animation number, shown, position,
-    turn, scale, unknown
+    turn, scale, unknown. Position in 1/4096 pixels; the main (bottom) screen begins at y 192 (measured, Sprite.place)
   track: u8 flag, u32 count, then count keys, each beginning with its frame number (u32)
 A name that starts with "0" or "~", or is empty, means nothing.
 """
@@ -55,6 +55,10 @@ class Sprite(NamedTuple):
     @property
     def tiles(self):
         return self.names[-2] if self.names else ""
+
+    def place(self, x, y):
+        """Pixels on its own screen for x, y of the position track, where y counts on from the sub (top) screen to the main one."""
+        return x >> 12, (y >> 12) - (192 if self.head == 1 else 0)
 
 
 class Shot(NamedTuple):

@@ -126,7 +126,7 @@ def cells_on_screen(pic):
             if frame is None:
                 continue
             n = omv.at(p.tracks[0], frame)[1] & 0xFF if p.tracks[0] else 0
-            x, y = (v >> 12 for v in omv.at(p.tracks[2], s.length)[1:3]) if p.tracks[2] else (0, 0)
+            x, y = p.place(*omv.at(p.tracks[2], s.length)[1:3]) if p.tracks[2] else (0, 0)
             screen = "top" if p.head == 2 else "bottom"
             if p.type:
                 out.append(f"moving sprite {n} (its cells: the .NANR file): {s.name} from frame {frame}, {screen} screen, centre {x},{y}")

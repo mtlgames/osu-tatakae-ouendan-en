@@ -816,7 +816,7 @@ id	scene	shot	jp	en
 2d/mv/s11/OV_04/obj_s.cells	s11	s11/OV_04 54-360	トイレにてソリストの夢途中下車	Here in the restroom the soloist's dream gets off before its last stop
 2d/mv/s12/OP_01/obj_s.cells	s12	s12/OP_01 237-240	石田さん / どうされ / ました？ | 石田徹(27) / バイク事故で / 死亡―― | 頼む！ / 戻らせて / くれ！ | 離せっ！	What's the matter, Mr. Ishida? | Toru Ishida (27), killed in a motorcycle accident | Please! Let me go back! | Let go of me!
 2d/mv/s12/OP_01/bg0_m.screen	s12	s12/OP_01 897-1680	頼む！ / 地上に戻ら / せてくれー / ――！	Please! Let me go back down there!!
-2d/mv/s12/OP_01/obj_m.cells	s12	s12/OP_01 1077-1680	妻と… | ケンカして / そのまま / だから……	My wife... | We had a fight, and I never got to...
+2d/mv/s12/OP_01/obj_m.cells	s12	s12/OP_01 1077-1680	妻と… | ケンカして / そのまま / だから……	My wife... | We had a fight, and I never...
 2d/mv/s12/OP_01/bg1_m.screen	s12	s12/OP_01 1347-1680	もう一度 / 愛していると / 伝えたいんだっ！ | …。	Just once more, I want to tell her I love her! | ...
 2d/mv/s12/OP_02/bg0_s.screen	s12	s12/OP_02 0-1320	分かりました。 / ３時間だけ / 時間を / あげましょう。	Very well. I will give you three hours.
 2d/mv/s12/OP_02/bg1_s.screen	s12	s12/OP_02 207-1320	時間には / 戻ります！ | ありがとう！	I'll be back in time! | Thank you!
@@ -833,7 +833,7 @@ id	scene	shot	jp	en
 2d/mv/s12/KNA_06_BD/bg1_s.screen	s12	s12/KNA_06_BD 0-210	ブロロ	VROOM
 2d/mv/s12/KNA_07_BD/bg4_s.screen	s12	s12/KNA_07_BD 0-228	まぎらわ / しーわね！	Don't get my hopes up!
 2d/mv/s12/KNA_07_BD/bg3_s.screen	s12	s12/KNA_07_GD 0-228	あの人が / 励ましてくれてる / みたい・・・	It's like he's cheering me up...
-2d/mv/s12/KNC_01/obj_s.cells	s12	s12/KNB_02 0-180	カチャ | ガタ	CLINK | RATTLE
+2d/mv/s12/KNC_01/obj_s.cells	s12	s12/KNB_02 0-180	カチャ | ガタ	CLACK | RATTLE
 2d/mv/s12/KNB_05/bg1_s.screen	s12	s12/KNB_05 0-90	ガシャ	CRASH
 2d/mv/s12/KNB_06_BD/bg2_s.screen	s12	s12/KNB_06_BD 0-150	あぢ―― / ――！！	HOTTT!!
 2d/mv/s12/KNC_05/bg0_s.screen	s12	s12/KNC_05 0-90	?	

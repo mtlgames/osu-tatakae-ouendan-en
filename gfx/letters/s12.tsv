@@ -14,8 +14,8 @@ id	op	where	style	text
 2d/mv/s12/OP_01/obj_m.cells	clear	8,65,10,5	-	-
 2d/mv/s12/OP_01/obj_m.cells	clear	40,5,5,12	-	-
 2d/mv/s12/OP_01/obj_m.cells	clear	93,4,12,40	-	-
-2d/mv/s12/OP_01/obj_m.cells	text	2,6,49,68	bubble:11-12	My wife... We had a fight,
-2d/mv/s12/OP_01/obj_m.cells	text	87,5,26,36	narrow:9	and I\nnever\ngot to...
+2d/mv/s12/OP_01/obj_m.cells	text	2,6,49,68	bubble:11-12	My wife... We had a fight, and
+2d/mv/s12/OP_01/obj_m.cells	text	87,5,26,36	narrow:11-13	I\nnever...
 2d/mv/s12/OP_01/bg0_m.screen	clear	72,125,57,49	-	-
 2d/mv/s12/OP_01/bg0_m.screen	clear	78,172,51,20	-	-
 2d/mv/s12/OP_01/bg0_m.screen	text	71,130,56,58	bubble:11-13	Please! Let me go back down there!!
@@ -79,7 +79,7 @@ id	op	where	style	text
 2d/mv/s12/KNA_07_BD/bg3_s.screen	text	20,16,70,90	bubble:12-14	It's like he's cheering me up...
 2d/mv/s12/KNC_01/obj_s.cells	cell	0,0,-24,64,24,0,0	-	-
 2d/mv/s12/KNC_01/obj_s.cells	fill	0,0,64,24	-	-
-2d/mv/s12/KNC_01/obj_s.cells	text	2,1,58,20	sfx:15-18:#000000:#ffffff::2:-8	CLINK
+2d/mv/s12/KNC_01/obj_s.cells	text	2,1,58,20	sfx:15-18:#000000:#ffffff::2:-8	CLACK
 2d/mv/s12/KNC_01/obj_s.cells	cell	2,0,-40,64,40,104,0	-	-
 2d/mv/s12/KNC_01/obj_s.cells	fill	138,0,28,26	-	-
 2d/mv/s12/KNC_01/obj_s.cells	fill	150,24,16,16	-	-
