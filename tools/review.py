@@ -2,7 +2,7 @@
 
   python -X utf8 tools/review.py story [CHAPTER..] [--jobs 5]   review the chapters without a current verdict (or these:
                                                  parts of file names); reports in work/qa/story/reports/
-Afterwards: qa_gate.py verdict REPORT CHAPTER.tsv for each, fix, run it again. Gate: tests/test_script.py.
+Afterwards: qa_gate.py verdict REPORT work/qa/story/verdicts/CHAPTER.tsv for each, fix, run it again. Gate: tests/test_script.py.
 
   python -X utf8 tools/review.py pictures [PART..] [--jobs 8] [--passes 1]   original and English of every lettered
         picture side by side (preview.py pairs), judged by docs/pictures-brief.md: Japanese left over, cut-off English,

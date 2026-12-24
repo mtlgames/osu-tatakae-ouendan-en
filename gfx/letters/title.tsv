@@ -1,9 +1,15 @@
 id	op	where	style	text
-2d/mv/title/obj_m.cells	fill	0,344,128,16	#ff1010	-
-2d/mv/title/obj_m.cells	text	0,344,128,16	bubble:11-13:#000000	Osu! Tatakae! Ouendan
+2d/mv/title/obj_m.cells	fill	5,346,118,12	#ff1008	-
+2d/mv/title/obj_m.cells	text	0,344,128,16	bubble:13:#000000	Osu! Tatakae! Ouendan
 2d/mv/title/obj_m.cells	cell	6,-20,-12,128,16,0,344	-	-
-2d/mv/title/obj_m.cells	fill	8,368,112,18	#ffc500	-
-2d/mv/title/obj_m.cells	fill	4,370,120,14	#ffc500	-
-2d/mv/title/obj_m.cells	fill	2,373,124,8	#ffc500	-
+2d/mv/title/obj_m.cells	fill	9,369,110,1	#ffc500	-
+2d/mv/title/obj_m.cells	fill	7,370,114,1	#ffc500	-
+2d/mv/title/obj_m.cells	fill	6,371,116,1	#ffc500	-
+2d/mv/title/obj_m.cells	fill	5,372,118,2	#ffc500	-
+2d/mv/title/obj_m.cells	fill	4,374,120,7	#ffc500	-
+2d/mv/title/obj_m.cells	fill	5,381,118,2	#ffc500	-
+2d/mv/title/obj_m.cells	fill	6,383,116,1	#ffc500	-
+2d/mv/title/obj_m.cells	fill	7,384,114,1	#ffc500	-
+2d/mv/title/obj_m.cells	fill	9,385,110,1	#ffc500	-
 2d/mv/title/obj_m.cells	text	4,369,120,17	bubble:15:#000000	Touch to Start
-2d/mv/title/obj_m.cells	cell	9,0,-17,128,24,0,368	-	-
+2d/mv/title/obj_m.cells	cell	9,-4,-17,128,24,0,368	-	-

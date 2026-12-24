@@ -28,11 +28,22 @@ A defect that repeats is an `issue` on every sheet it shows on. "Minor" or "syst
 - anything that looks the same in the original beside it: a text half covered by a head or cut by a panel in both, small print
   nobody can read in either;
 - things kept Japanese on purpose: the title logo; the squad's emblems, crests, armbands, flags, uniforms and headbands; the kanji
-  calligraphy on the squad's coats; signs and print too small or too slanted to read in the original; music or art without text;
+  calligraphy on the squad's coats; single-kanji emblems on other costumes and props (鉄 on the robot's chest, 善 on the bacteria
+  heroes, 祭 on festival coats) and the horse's tiny name on its number cloth (decision D10); signs and print too small or too slanted to read in the original; music or art without text;
 - the two sides being a few frames apart, so a fade, flash, zoom, falling letter or counting score is at another point; a text that is
   up on one side and gone on the other for that reason; animations at another step;
-- in `movies` and `plain`: a screen that is black, grey, striped or left over from an earlier shot in BOTH halves (the shot
-  viewer shows only the screens the shot uses), and a shot shown on the screen that the game would use otherwise;
+- in `movies` and `plain`: a screen that is black, grey, striped or left over from an earlier shot, also when the two halves
+  differ in it (the shot viewer draws only the screens the shot uses; e.g. `preview/s15` below: a squad member on green), and a shot shown on the screen that the game would use otherwise;
 - in `menus`, `flow`, `more`, `swapped`: screens entered in an unusual way, so an odd backdrop, a flat colour or empty lists in BOTH;
 - the made-up player names AAAAAAAAAA to DDDDDDDDDD and WWWWWWWWWW;
 - the story preview pictures, whole comic pages shrunk to one screen: their letters are as small as the Japanese there.
+- settled after a look at full size and at the neighbouring frames (rulings in `work/qa/verdicts/ruling_*.tsv`), `ok`:
+  - `preview/s08`, `preview/s09`, `preview/s14` and the stage cards that show them: strokes of a sound effect in a panel a few pixels high,
+    and yellow strokes at the riders in `card_s03` (sparks, part of the drawing);
+  - the purple candidate poster on the election board (`block/b03_*`) and the caption on the small TV in `s09` game over: a blur in the
+    original too;
+  - `wireless/link_pick_*`, `link_songs_vs` at frame 280 and `flow/play_*` at frame 400: one frame of a change of screen, half loaded;
+  - `swapped/titleDL_02`: a title picture that the game never shows, torn in the original too;
+  - speed lines behind the squad that are up on one side only: they flicker;
+  - "Full-Fledged Member" on the small rank plate: one pixel clear on both sides; "Eisaku Iijima!!" in its narrow bubble (`s09/OP_01`);
+  - "Shi-" in `s07/OP_02`: the end of the name Hiroshi, not of "Shut" (D21); all of D25 in `docs/decisions.md`.

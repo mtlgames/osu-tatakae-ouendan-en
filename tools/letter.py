@@ -18,12 +18,15 @@ drawn alike. Places are x,y,w,h in the PNG that `gfx.py extract` writes.
   poly   x,y,x,y..  #rrggbb   paint the area between these points (two points: a line), for art the lettering had covered
   text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. Text that does
                               not fit the rectangle at the smallest size is an error.
+  drawn  rect  #rrggbb  text  draws nothing: says that `fill` lines have set this word there pixel by pixel in this colour.
+                              Counts as a text for every check; an error if the finished picture hasn't got its pixels.
   cell   n,x,y,w,h,px,py      sprites only: cell n gets a box of w x h at x,y from its centre, drawn at px,py of the picture
                               (use a place outside the original picture: the canvas grows). The cell's old sprites go.
 Style: name:size:colour:outline colour:place:outline width:angle, any of them empty or left out at the end.
   size    14, or 11-14 = the largest of these that fits. Empty: bubble 11-14, narrow 14-16, sfx 18-48.
   colour  #rrggbb, or #rrggbb>#rrggbb = from the top of the letters to their foot (the big effects)
-  place   letters out of l r (left, right), t b (top, bottom), o (keep inside the oval that fills the rectangle: bubbles)
+  place   letters out of l r (left, right), t b (top, bottom), o (keep inside the oval that fills the rectangle: bubbles),
+          w (transparent here but white in the game: soft edges are mixed with white; without it they come out jagged)
   angle   degrees, turned to the left around the middle of the rectangle
   e.g. `bubble`, `bubble::::o`, `bubble:12:#ffffff:#000000:l`, `sfx:20-40:#ffe000>#ff4000:#000000::2:8`.
 """
@@ -55,7 +58,8 @@ STYLES = {
     "narrow": Style("MouseMemoirs-Regular.ttf", "14-16", 0.95),  # columns under about 45 pixels
     "sfx": Style("Bangers-Regular.ttf", "18-48", 0.95),  # below 18 pixels it fills in: use bubble
 }
-WHERE = {"clear": 4, "rows": 4, "fill": 4, "heal": 4, "text": 4, "copy": 6, "cell": 7}  # numbers under `where`
+WHERE = {"clear": 4, "rows": 4, "fill": 4, "heal": 4, "text": 4, "drawn": 4, "copy": 6, "cell": 7}  # numbers under `where`
+TEXTS = "text", "drawn"
 
 
 class Op(NamedTuple):
@@ -98,7 +102,7 @@ def unlettered(scenes=None):
     for r in story.rows():
         if scenes and r["scene"] not in scenes:
             continue
-        texts = [o.text for o in ops.get(r["id"], ()) if o.op == "text"]
+        texts = [o.text for o in ops.get(r["id"], ()) if o.op in TEXTS]
         have = " ".join(texts)
         once = " ".join({tuple(words(t)): t for t in texts}.values())  # the script names a sign once, the art may repeat it
         if r["id"] in kept:
@@ -214,17 +218,17 @@ def _draw_text(im, op):
         px = np.array(paint)
         px[..., :3] = np.round(a + (b - a) * t[:, None])[:, None]
         paint = Image.fromarray(px, "RGBA")
-    layer = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    if edge:
-        layer.paste(Image.new("RGBA", im.size, outline), (0, 0), rim)
-        solid = np.array(layer)
-        solid[..., 3] = np.array(rim)
-        layer = Image.fromarray(solid, "RGBA")
+    if edge:  # the full colour also where the rim is half there: mixed with black it leaves grey specks round light rims
+        layer = Image.merge("RGBA", (*Image.new("RGB", im.size, outline).split(), rim))
         layer.alpha_composite(Image.merge("RGBA", (*paint.split()[:3], ink)))
     else:
         layer = Image.merge("RGBA", (*paint.split()[:3], ink))
     if angle:
         layer = layer.rotate(float(angle), Image.BICUBIC, center=(x + w / 2, y + h / 2))
+    if "w" in side:
+        px = np.array(im)
+        px[(np.array(layer)[..., 3] > 40) & (px[..., 3] < 128)] = 255
+        im.paste(Image.fromarray(px, "RGBA"))
     im.alpha_composite(layer)
 
 
@@ -303,6 +307,15 @@ def _edge_colour(im, rect):
     return tuple(int(v) for v in colours[count.argmax()])
 
 
+def drawn(rgba, op):
+    """Mask of the pixels of a `drawn` word in this picture: its colour, or the palette's nearest to it, in its rectangle."""
+    x, y, w, h = op.where
+    mask = np.zeros(rgba.shape[:2], bool)
+    part = rgba[y:y + h, x:x + w].astype(int)
+    mask[y:y + h, x:x + w] = (np.abs(part[..., :3] - ImageColor.getrgb(op.style)).sum(-1) < 60) & (part[..., 3] >= 128)
+    return mask
+
+
 def letter(pic, ops):
     """The picture with the operations done: what insert() takes."""
     px, colours = gfx.decode(pic)
@@ -333,7 +346,7 @@ def letter(pic, ops):
                 ImageDraw.Draw(im).line(op.where, fill=op.style)
             else:
                 ImageDraw.Draw(im).polygon(op.where, fill=op.style)
-        elif op.op != "cell":
+        elif op.op not in ("cell", "drawn"):
             x, y, bw, bh = op.where
             if op.op == "rows":
                 for y1 in range(y, y + bh):
@@ -351,6 +364,9 @@ def letter(pic, ops):
             colour = _edge_colour(im, op.where) if op.op == "clear" else (0, 0, 0, 0) if fill == "-" else ImageColor.getrgb(fill)
             ImageDraw.Draw(im).rectangle((x, y, x + bw - 1, y + bh - 1), fill=colour, outline=frame or None)
     after = np.array(im)
+    for op in ops:
+        if op.op == "drawn" and drawn(after, op).sum() < 3 * len(op.text.replace(" ", "")):
+            raise DoesNotFit(f"{op.line}: {op.text!r} is not there in {op.style}")
     if pic.kind == "tex":
         return _snap_texture(pic, px, colours, before, after)
     bpp = gfx.read_tiles(gfx.read(pic.tiles)).bpp

@@ -113,8 +113,8 @@ id	op	where	style	text
 2d/mv/end/endroll/bg06_s.screen	clear	0,219,256,16	-	-
 2d/mv/end/endroll/bg06_s.screen	text	1,0,254,16	bubble:11-14:#ffffff	Masahiro Shiraishi
 2d/mv/end/endroll/bg06_s.screen	text	1,32,254,16	bubble:11-14:#ffffff	<Motion Capture>
-2d/mv/end/endroll/bg06_s.screen	text	1,49,254,16	bubble:11-14:#ffffff	Naoto Oshima, Naruhito Kirihara, Masaya Uemura
-2d/mv/end/endroll/bg06_s.screen	text	1,67,254,16	bubble:11-14:#ffffff	Kanae Uehiro, MICO
+2d/mv/end/endroll/bg06_s.screen	text	1,49,254,16	bubble:11-14:#ffffff	Naoto Oshima, Naruhito Kirihara,
+2d/mv/end/endroll/bg06_s.screen	text	1,67,254,16	bubble:11-14:#ffffff	Masaya Uemura, Kanae Uehiro, MICO
 2d/mv/end/endroll/bg06_s.screen	text	1,98,254,16	bubble:11-14:#ffffff	<Sound Design>
 2d/mv/end/endroll/bg06_s.screen	text	1,116,254,16	bubble:11-14:#ffffff	Taiyo Asari
 2d/mv/end/endroll/bg06_s.screen	text	1,147,254,16	bubble:11-14:#ffffff	<Sound Authoring>
@@ -308,7 +308,7 @@ id	op	where	style	text
 2d/mv/end/endroll/bg15_s.screen	text	1,33,254,16	bubble:11-14:#ffffff	<Voice Coordination>
 2d/mv/end/endroll/bg15_s.screen	text	1,51,254,16	bubble:11-14:#ffffff	Toritori Office
 2d/mv/end/endroll/bg15_s.screen	text	1,83,254,16	bubble:11-14:#ffffff	<Voices>
-2d/mv/end/endroll/bg15_s.screen	text	1,101,254,16	bubble:11-14:#ffffff	Yukie Abe, Daisuke Ishikawa, Toru Inamura
+2d/mv/end/endroll/bg15_s.screen	text	24,101,208,16	bubble:11-14:#ffffff	Yukie Abe, Daisuke Ishikawa, Toru Inamura
 2d/mv/end/endroll/bg15_s.screen	text	1,121,254,16	bubble:11-14:#ffffff	Mai Goto, Daisuke Sasaki, Maya Tanaka
 2d/mv/end/endroll/bg15_s.screen	text	1,139,254,16	bubble:11-14:#ffffff	Satoshi Tsuruoka, Hitoshi Kamibeppu, Ryo Majima
 2d/mv/end/endroll/bg15_s.screen	text	1,172,254,16	bubble:11-14:#ffffff	<Development Support>
@@ -327,7 +327,7 @@ id	op	where	style	text
 2d/mv/end/endroll/bg16_s.screen	text	1,19,254,16	bubble:11-14:#ffffff	<Debugging>
 2d/mv/end/endroll/bg16_s.screen	text	1,38,254,16	bubble:11-14:#ffffff	Nobuo Matsumiya, Yoshinori Oie
 2d/mv/end/endroll/bg16_s.screen	text	1,55,254,16	bubble:11-14:#ffffff	Super Mario Club
-2d/mv/end/endroll/bg16_s.screen	text	1,88,254,16	bubble:11-14:#ffffff	<Project Management / Ouendan Supervision>
+2d/mv/end/endroll/bg16_s.screen	text	1,88,254,16	bubble:11:#ffffff	<Project Management / Ouendan Supervision>
 2d/mv/end/endroll/bg16_s.screen	text	1,106,254,16	bubble:11-14:#ffffff	Hiroshi Sato
 2d/mv/end/endroll/bg16_s.screen	text	1,142,254,16	bubble:11-14:#ffffff	<Special Thanks>
 2d/mv/end/endroll/bg16_s.screen	text	1,160,254,16	bubble:11-14:#ffffff	Tokyo School of Music
@@ -335,5 +335,5 @@ id	op	where	style	text
 2d/mv/end/endroll/bg16_s.screen	text	1,199,254,16	bubble:11-14:#ffffff	Shigeki Yoshida, Hiroshi Fukaya
 2d/mv/end/next/obj_s.cells	cell	0,-52,-24,112,24,0,24	-	-
 2d/mv/end/next/obj_s.cells	text	0,26,104,20	bubble:13-15:#ffffff:#000000	To Be Continued
-2d/mv/end/fin/obj_m.cells	cell	0,-8,-59,72,64,0,64	-	-
+2d/mv/end/fin/obj_m.cells	cell	0,-8,-65,72,64,0,64	-	-
 2d/mv/end/fin/obj_m.cells	text	0,64,72,64	sfx:28-34:#e00000:#ffffff::3	The\nEnd

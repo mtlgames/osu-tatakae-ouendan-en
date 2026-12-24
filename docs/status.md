@@ -2,11 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress. `tools/tour.py` (commands at its top) plays the build and the original in the same
-  places and makes paired sheets; the review agent judges them (`docs/visual-qa-brief.md`, verdicts in `work/qa/verdicts/`). First
-  round 2026-12-24: menus, wireless, saves and s09 reviewed (issues: `work/qa/issues1.txt`), the rest under review
-  (`work/qa/review2.log`). Lettering of the issues is being redone in `gfx/letters/`. Then: build, `view.py --stale` and `shotcheck.py`,
-  `review.py pictures`, `tour.py run`, `sheets`, `review` until `tour.py check` exits 0.
+- **Phase:** 8. QA in the emulator: done 2026-12-24, `tools/tour.py check` exits 0 on build `c02c81a8f4be`. Next: phase 9, release.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
@@ -50,12 +46,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     screenshots of all movie shots; 65 texts that something hides, as in the original, are in `script/hidden_ok.tsv`. The wireless,
     Download Play, versus preview and sleep screens were looked at beside the original (warps `link_*`, `link_pick_1` to `_6`,
     `dl_*`, `sleep`). All pictures and all 22 chapters have a current `ok` verdict.
-- **Next:** phase 8, QA in the emulator (SKILL.md; its `check` in `status.json` needs `work/qa/manifest.tsv` and verdicts). The screenshots of
-  all movie shots of the build are in `work/qa/view_en` (not in git; the command is at the top of `tools/shotcheck.py`, 2 to 25 minutes
-  depending on how many other emulators run). Not covered by any check yet: text over a playing song (score, spinners, combo), real play
-  with touches, a save made by the English build, a long run. After a change of lettering: build, `preview.py check`, `offscreen.py`,
-  the shots again and `shotcheck.py`, `objcheck.py` for sprites, `review.py pictures`; after a change of words also `review.py story`
-  and `qa_gate.py verdict` (`work/qa/` is not in git: a fresh clone skips those tests).
+  - Phase 8: `tools/tour.py` plays the build and the original in the same places (436 runs: story flow, menus, songs, wireless, Download
+    Play, five kinds of saves, all movie shots) and pairs them on about 1,000 sheets; the review agent judged every sheet, round after round until
+    only settled points were left.
+    `tour.py check` puts it all together: smoke, a verdict for every sheet, 1,366 of 1,366 texts seen on the screen (`cover`), centred
+    buttons (`boxes`). Findings were redrawn, or answered with a reason: decisions D20 on in `docs/decisions.md`, the cases reviewers keep
+    asking about in `docs/visual-qa-brief.md`. In the last round the reviewer still flagged 27 sheets; the working agent looked at them and
+    overruled the finding, each with its reason (`work/qa/verdicts/ruling_8.tsv`, D25). On the same build: `shotcheck.py` 0 hard to read,
+    `offscreen.py` 0 cut words, `objcheck.py` 158 of 158 scenes clean, all pictures and all 22 chapters with a current `ok`. `tools/fresh.py` knows which shots a change touches, so only those are taken again.
+- **Next:** phase 9, release. Not covered by any check yet: real play with touches from start to end (the playtesters of phase 9), a save
+  made by the English build, a long run. After a change of lettering: build, `view.py --stale`, `shotcheck.py`,
+  `offscreen.py`, `objcheck.py`, `review.py pictures`, `tour.py run`, `sheets`, `review`, `check`, in that order; after a change of
+  words also `qa_gate.py verdict` for the chapter (`work/qa/` is not in git: a fresh clone skips those tests).
 - **Later phases, already known:**
   - `warp.lua` hooks fixed ARM9 addresses. A build that moves code must keep them or update the constants at its top.
   - About 80 movie shots are in no play list (`docs/re/screens.md`).

@@ -26,6 +26,15 @@ def test_only_the_shots_with_the_changed_picture_are_stale(now):
     assert not fresh.stale_shots(fresh.shot_files(), now, now)
 
 
+def test_the_players_own_label_is_on_every_shot(now):
+    for label in ("data/3d/skip.ntft_", "data/3d/touch_s.ntft_"):
+        assert label in now
+        old = {**now, label: "another"}
+        assert fresh.stale_shots(fresh.shot_files(), old, now) == set(fresh.shot_files())
+        assert fresh.stale_run("SHOT s12/KNC_01\n", old, now)
+        assert not fresh.stale_run("FILE data/2d/bg/opt_bg1.NCGR_\n", old, now)
+
+
 def test_changed_code_or_an_unknown_build_makes_all_stale(now):
     everything = set(fresh.shot_files())
     assert fresh.stale_shots(everything, {}, now) == everything

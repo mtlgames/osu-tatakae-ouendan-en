@@ -42,7 +42,6 @@
 2d/mv/s01/KNB_01_a/bg1_s.screen marks nobody can read as text in the original
 2d/mv/s01/OP_02/bg0_s.screen marks nobody can read as text in the original
 2d/mv/s01/PLA_01_NL/bg0_m.screen marks nobody can read as text in the original
-2d/mv/s01/PLC_01_GK/bg3_s.screen a wall of dozens of small overlapping blurred labels, English would be a smear (D10)
 2d/mv/s01/PLD_01_GK/bg0_m.screen marks nobody can read as text in the original
 2d/mv/s02/01/bg9.screen marks nobody can read as text in the original
 2d/mv/s02/08a_1/bg0_s.screen marks nobody can read as text in the original
@@ -52,14 +51,11 @@
 2d/mv/s02/08c_1/bg5_c.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s02/08c_1/bg6_c.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s02/11/bg1_u.screen marks nobody can read as text in the original
-2d/mv/s03/ED_07/bg1_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/ED_11/bg1_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/IN_02_a/bg0_m.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s03/IN_02_a/bg1_s.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s03/IN_02_a/bg2_m.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s03/IN_02_a/bg2_s.screen the squad crest on a costume, badge or flag: a logo (D10)
 2d/mv/s03/IN_02_a/bg3_m.screen the squad crest on a costume, badge or flag: a logo (D10)
-2d/mv/s03/IN_03/bg1_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/IN_05/obj_s.cells tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/KNA_02/bg1_sa.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/KNA_02/bg1_sb.screen tiny lettering on a race bib, unreadable at the game's size (D10)
@@ -67,13 +63,9 @@
 2d/mv/s03/KNA_02/bg1_sd.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/KNA_03_BD/bg0_sa.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/KNA_03_BD/bg0_sb.screen tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/KNA_04/bg2_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/KNA_07/obj_s.cells tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/KNB_02/bg2_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/KNB_03_BD/bg2_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/OP_01/bg2_m.screen marks nobody can read as text in the original
 2d/mv/s03/OP_02/bg1_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/OV_02/bg1_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLA_01_GK/bg2_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLA_01_GK/bg3_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLA_01_GK/bg4_s.screen marks nobody can read as text in the original
@@ -84,8 +76,6 @@
 2d/mv/s03/PLA_01_NL/bg11_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLA_01_NL/bg12_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLB_01_GK/bg0_s.screen marks nobody can read as text in the original
-2d/mv/s03/PLD_01_GK/bg5_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
-2d/mv/s03/PLD_01_GK/bg6_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLD_01_GK/bg7_s.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLD_01_KT/bg7_sb.screen tiny lettering on a race bib, unreadable at the game's size (D10)
 2d/mv/s03/PLD_01_KT/bg8_sb.screen tiny lettering on a race bib, unreadable at the game's size (D10)
@@ -97,7 +87,6 @@
 2d/mv/s04/ED_03/bg0_sb.screen marks nobody can read as text in the original
 2d/mv/s04/ED_04/bg0_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/ED_05/bg1_s.screen tiny lettering on collars, unreadable at the game's size (D10)
-2d/mv/s04/IN_01_a/obj_s.cells marks nobody can read as text in the original
 2d/mv/s04/IN_04/obj_s.cells tiny lettering on a collar, unreadable at the game's size (D10)
 2d/mv/s04/KNA_04_BD/bg0_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/KNB_01/bg1_s.screen an emblem that is part of a costume or prop (D10)
@@ -114,26 +103,14 @@
 2d/mv/s04/PLB_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s04/PLC_01_GK/bg1_s.screen an emblem that is part of a costume or prop (D10)
 2d/mv/s05/IN_02_a/bg1_m.screen the squad crest on a costume, badge or flag: a logo (D10)
-2d/mv/s05/IN_05/obj_s.cells tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/KNA_01/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/KNB_01/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/KNB_02/bg2_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/OP_02/bg0_m.screen tiny name tag on a coat, unreadable at the game's size (D10)
 2d/mv/s05/PLA_01_GK/bg4_s.screen tiny wall poster, unreadable at the game's size (D10)
-2d/mv/s05/PLA_01_NL/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/PLB_01_GK/bg1_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/PLB_01_KT/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/PLC_01_KT/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
-2d/mv/s05/PLC_01_NL/bg1_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
 2d/mv/s06/IN_02_a/bg0_s.screen the squad crest on a costume, badge or flag: a logo (D10)
-2d/mv/s09/ED_04/bg1_s.screen tiny lettering on a van, unreadable at the game's size (D10)
 2d/mv/s09/IN_02_a/bg1_s.screen marks nobody can read as text in the original
 2d/mv/s09/IN_02_a/bg2_m.screen marks nobody can read as text in the original
 2d/mv/s09/IN_02_a/bg2_s.screen marks nobody can read as text in the original
 2d/mv/s09/IN_04/obj_s.cells a sliver of a sash behind flames (D10)
 2d/mv/s09/KNA_05_BD/bg1_s.screen marks nobody can read as text in the original
 2d/mv/s09/KNC_03_BD/bg0_s.screen tiny lettering on a sash, unreadable at the game's size (D10)
-2d/mv/s09/OP_03/bg2_s.screen a sliver of a sash, mostly hidden (D10)
 2d/mv/s09/OV_02/bg0_s.screen tiny lettering on posters and a TV, unreadable at the game's size (D10)
 2d/mv/s09/PLA_01_GK/bg2_s.screen tiny lettering on a sash, unreadable at the game's size (D10)
 2d/mv/s09/PLA_01_GK/bg3_s.screen tiny lettering on a sash, unreadable at the game's size (D10)
@@ -169,7 +146,6 @@
 2d/mv/s13/IN_01/bg0_s.screen marks nobody can read as text in the original
 2d/mv/s13/IN_01/bg0_sb.screen marks nobody can read as text in the original
 2d/mv/s14/KNA_01_a/bg0_s.screen marks nobody can read as text in the original
-2d/mv/s14/KNA_03_GD/obj_s.cells tiny signs on distant robots, unreadable at the game's size (D10)
 2d/mv/s14/KNA_04/obj_s.cells tiny signs on distant robots, unreadable at the game's size (D10)
 2d/mv/s15/IN_05_a/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
 2d/mv/s15/IN_05_b/bg0_s.screen tiny name tag on a coat, unreadable at the game's size (D10)
@@ -200,4 +176,5 @@
 3d/cbf22.tex the squad crest on a costume, badge or flag: a logo (D10)
 3d/hk/thumb/s09.tex marks nobody can read as text in the original
 3d/map/FieldTex.tex lettering too small to read in the original too (D10)
-3d/roll_base.tex the squad crest on a costume, badge or flag: a logo (D10)
+2d/mv/s05/OP_02/bg0_m.screen tiny name tag, two red marks of a few pixels, the rest behind the fist and the counter
+2d/mv/s05/PLA_01_NL/bg0_s.screen tiny slanted name tag on the chef's coat, unreadable at the game's size; no room for English beside beard and collar (D10)

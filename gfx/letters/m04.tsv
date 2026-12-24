@@ -100,7 +100,7 @@ id	op	where	style	text
 2d/mv/m04/PLA_01_KT/obj_s.cells	fill	86,474,1,1	-	-
 2d/mv/m04/PLA_01_KT/obj_s.cells	fill	82,475,1,2	-	-
 2d/mv/m04/PLA_01_KT/obj_s.cells	fill	79,478,1,1	-	-
-2d/mv/m04/PLA_01_KT/obj_s.cells	text	14,404,80,36	sfx:18-26:#000000:#ffffff::2:0	EEEEEK
+2d/mv/m04/PLA_01_KT/obj_s.cells	text	8,404,80,36	sfx:18-26:#000000:#ffffff::2:0	EEEEEK
 2d/mv/m04/PLA_01_KT/obj_s.cells	cell	24,-24,0,88,96,120,384	-	-
 2d/mv/m04/PLA_01_KT/obj_s.cells	copy	188,448,16,32,320,140	-	-
 2d/mv/m04/PLA_01_KT/obj_s.cells	copy	120,448,24,32,288,140	-	-
@@ -979,7 +979,7 @@ id	op	where	style	text
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	0,728,16,32,157,381	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	0,696,16,32,157,349	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	64,648,8,8,221,301	-	-
-2d/mv/m04/PLB_01_KT/obj_s.cells	copy	56,656,32,32,213,309	-	-
+2d/mv/m04/PLB_01_KT/obj_s.cells	copy	64,656,24,32,221,309	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	42,648,13,5	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	36,649,6,9	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	55,649,1,3	-	-
@@ -1199,7 +1199,7 @@ id	op	where	style	text
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	137,740,1,1	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	135,742,1,1	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	text	116,670,124,54	sfx:18-30:#000000:#ffffff::2:28	HRAAAH!
-2d/mv/m04/PLB_01_KT/obj_s.cells	cell	24,-16,0,96,104,264,648	-	-
+2d/mv/m04/PLB_01_KT/obj_s.cells	cell	24,-27,0,96,104,264,648	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	296,744,11,8,196,514	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	339,744,21,8,207,514	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	copy	264,712,43,32,164,482	-	-
@@ -1268,7 +1268,7 @@ id	op	where	style	text
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	345,731,2,3	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	345,734,1,16	-	-
 2d/mv/m04/PLB_01_KT/obj_s.cells	fill	339,740,1,4	-	-
-2d/mv/m04/PLB_01_KT/obj_s.cells	text	284,664,56,48	sfx:18-22:#000000:#ffffff::2:0	STOP\nIT!
+2d/mv/m04/PLB_01_KT/obj_s.cells	text	280,664,56,48	sfx:18:#000000:#ffffff::2:0	STOP\nIT!
 2d/mv/m04/KNA_04/obj_s.cells	cell	0,-12,-72,120,152,0,152	-	-
 2d/mv/m04/KNA_04/obj_s.cells	text	-12,198,144,56	sfx:34-48:#ffffc0>#ff2000:#000000::3:-60	FLASH
 2d/mv/m04/KNA_05_BDa/obj_s.cells	cell	0,-12,-74,104,136,0,136	-	-
@@ -1283,7 +1283,7 @@ id	op	where	style	text
 2d/mv/m04/KNA_05_GDa/obj_s~2.cells	text	-14,134,100,36	sfx:24-32:#ffffc0>#ff2000:#000000::3:-64	SMACK
 2d/mv/m04/KNA_05_GDa/obj_s~2.cells	cell	1,-12,0,64,104,80,104	-	-
 2d/mv/m04/KNA_05_GDa/obj_s~2.cells	text	82,126,58,56	sfx:20-24:#000000:#ffffff::2:0	NO\nWAY!
-2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	0,-8,0,48,128,0,128	-	-
+2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	0,-12,0,48,128,0,128	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	copy	8,128,32,64,0,0	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	copy	8,192,32,64,0,64	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	fill	18,128,5,6	-	-
@@ -1365,7 +1365,7 @@ id	op	where	style	text
 2d/mv/m04/KNA_06_BDa/obj_s.cells	fill	26,231,1,3	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	fill	33,232,1,3	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	text	1,140,46,86	sfx:18-20:#000000:#ffffff::2:0	LOOK\nAT\nME!
-2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	1,-12,0,48,48,56,128	-	-
+2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	1,-16,0,48,48,56,128	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	copy	84,160,8,16,52,32	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	copy	68,160,16,16,36,32	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	copy	84,128,8,32,52,0	-	-
@@ -1395,8 +1395,8 @@ id	op	where	style	text
 2d/mv/m04/KNA_06_BDa/obj_s.cells	fill	87,157,2,5	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	fill	89,158,1,4	-	-
 2d/mv/m04/KNA_06_BDa/obj_s.cells	text	61,134,38,28	sfx:18-20:#000000:#ffffff::2:0	AHA!
-2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	2,-8,0,64,104,112,128	-	-
-2d/mv/m04/KNA_06_BDa/obj_s.cells	text	92,158,104,44	sfx:28-38:#ffffc0>#ff2000:#000000::3:-72	YEAAH
+2d/mv/m04/KNA_06_BDa/obj_s.cells	cell	2,-14,0,64,104,112,128	-	-
+2d/mv/m04/KNA_06_BDa/obj_s.cells	text	92,158,104,44	sfx:24-30:#ffffc0>#ff2000:#000000::3:-72	YEAAH
 2d/mv/m04/KNB_05_GDa/obj_s.cells	cell	0,-16,-8,72,96,0,80	-	-
 2d/mv/m04/KNB_05_GDa/obj_s.cells	text	-14,110,100,36	sfx:24-32:#ffffc0>#ff2000:#000000::3:-64	SMACK
 2d/mv/m04/KNB_05_GDa/obj_s.cells	cell	1,-8,0,48,48,80,80	-	-
@@ -2590,12 +2590,14 @@ id	op	where	style	text
 2d/mv/m04/IN_02_b/bg0_m.screen	fill	6,164,2,1	#cdcdde	-
 2d/mv/m04/IN_02_b/bg0_m.screen	fill	9,164,1,1	#dedee6	-
 2d/mv/m04/IN_03/bg2_s.screen	fill	14,16,72,58	#ffffff	-
-2d/mv/m04/IN_03/bg2_s.screen	fill	14,74,58,56	#ffffff	-
+2d/mv/m04/IN_03/bg2_s.screen	fill	14,74,58,52	#ffffff	-
+2d/mv/m04/IN_03/bg2_s.screen	fill	24,126,48,4	#ffffff	-
+2d/mv/m04/IN_03/bg2_s.screen	fill	52,128,15,3	#ffffff	-
 2d/mv/m04/IN_03/bg2_s.screen	text	12,22,72,106	bubble:13-16:::o	The World Series finale is underway!
 2d/mv/m04/IN_04/bg1_s.screen	fill	4,12,98,24	#ffffff	-
 2d/mv/m04/IN_04/bg1_s.screen	text	2,10,102,30	bubble:18-24	Play ball!
 2d/mv/m04/PLA_01_GKa/bg4_s.screen	fill	0,0,112,72	-	-
-2d/mv/m04/PLA_01_GKa/bg4_s.screen	text	0,0,108,64	sfx:28-42:#ffffc0>#ff2000:#000000::3:10	SMACK
+2d/mv/m04/PLA_01_GKa/bg4_s.screen	text	0,0,108,64	sfx:28-42:#ffee31>#f60000:#000000::3:10	SMACK
 2d/mv/m04/PLA_01_GKb/bg4_s.screen	fill	0,0,152,80	-	-
 2d/mv/m04/PLA_01_GKb/bg4_s.screen	text	0,4,144,70	sfx:30-48:#ffffc0>#ff2000:#000000::3:18	CRACK!
 2d/mv/m04/KNA_01/bg2_s.screen	fill	13,18,70,101	#ffffff	-
@@ -2633,7 +2635,7 @@ id	op	where	style	text
 2d/mv/m04/ED_02_b/bg2_s.screen	fill	16,18,66,108	#ffffff	-
 2d/mv/m04/ED_02_b/bg2_s.screen	text	14,22,70,100	bubble:13-16:::o	The final showdown: Johnston versus Janet!
 2d/mv/m04/ED_03/bg0_s.screen	fill	193,6,60,90	#ffffff	-
-2d/mv/m04/ED_03/bg0_s.screen	text	184,12,56,90	bubble:13-16	Baby, this win is mine!
+2d/mv/m04/ED_03/bg0_s.screen	text	189,12,56,90	bubble:13-16	Baby, this win is mine!
 2d/mv/m04/ED_04/bg1_s.screen	fill	12,6,52,102	#ffffff	-
 2d/mv/m04/ED_04/bg1_s.screen	text	8,14,64,90	bubble:14-18:::o	No, this win is OURS!
 2d/mv/m04/ED_07/bg1_s.screen	fill	0,0,80,160	-	-
@@ -2641,6 +2643,7 @@ id	op	where	style	text
 2d/mv/m04/ED_10_a/bg2_s.screen	fill	12,15,72,94	#ffffff	-
 2d/mv/m04/ED_10_a/bg2_s.screen	text	12,18,70,92	bubble:13-16:::o	It's gone! Janet with a walk-off home run!
 2d/mv/m04/ED_10_b/bg2_s.screen	fill	18,14,62,112	#ffffff	-
+2d/mv/m04/ED_10_b/bg2_s.screen	fill	63,125,6,4	#ffffff	-
 2d/mv/m04/ED_10_b/bg2_s.screen	text	14,22,68,96	bubble:13-16:::o	Johnston strikes her out!
 2d/mv/m04/KNB_03/bg1_s.screen	fill	0,6,76,136	-	-
 2d/mv/m04/KNB_03/bg1_s.screen	fill	209,4,27,44	-	-

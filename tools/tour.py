@@ -3,8 +3,9 @@
   python -X utf8 tools/tour.py run [PART..]    warp both ROMs through RUNS below (menus, wireless, stage flow, swapped backdrops,
                                                edited saves, whole songs); a run is skipped while the script and the
                                                files of the ROM that it loads stay the same (tools/fresh.py)
-  python -X utf8 tools/tour.py sheets          contact sheets work/qa/tour/<group>/<name>.png and, same names, the original's in
-                                               work/qa/tour_jp/; also the coverage logs in work/qa/cover/
+  python -X utf8 tools/tour.py sheets          contact sheets work/qa/tour/<group>/<name>_<n>.png, the build on the left, the
+                                               original on the right; also the coverage logs in work/qa/cover/
+                                               (parts, e.g. `movies/ plain/`: only those, without the logs; not during `run`)
   python -X utf8 tools/tour.py cover           textcover.py: every picture with text was on one of the sheets' scenes, or is
                                                waived in docs/text_unshown.tsv
   python -X utf8 tools/tour.py boxes           are the words of the buttons in script/centred.tsv centred?
@@ -14,10 +15,12 @@
 
 PART: only runs or sheets with this in the name. The movie sheets come from the screenshots of tools/shotcheck.py (command at
 its top; take them first): for every shot the fewest frames that show each of its texts at its best. `sheets` needs them.
-Sheets: two moments side by side at double size (songs and shots without lettering: more, at the game's size).
+Sheets: two columns of moments at double size (songs and shots without lettering: more, at the game's size). A screen that is
+blank in the build and the original is left out.
 """
 import argparse
 import collections
+import concurrent.futures
 import hashlib
 import re
 import shutil
@@ -46,7 +49,8 @@ sys.path.append(SCRIPTS)
 import pool  # noqa: E402
 
 QA = REPO / "work/qa"
-RAW, OUT, COVER, SAVES = QA / "tour_run", {"en": QA / "tour", "jp": QA / "tour_jp"}, QA / "cover", REPO / "work/saves"
+RAW, OUT, COVER, SAVES = QA / "tour_run", QA / "tour", QA / "cover", REPO / "work/saves"
+JP_CLOSE = QA / "view_jp_close"  # the original at the frames that story.SHOTS (every 20th) does not have
 ROMS = {"en": view.ROM, "jp": next((REPO / "rom").glob("*.nds"))}
 AGENT = "claude:claude-opus-5-6:high"
 WAIVED, CENTRED = REPO / "docs/text_unshown.tsv", REPO / "script/centred.tsv"
@@ -70,6 +74,7 @@ def runs():
         out[f"{group}/{name}"] = name, frames + 300, {**flag, "SETTLE": 400, "STILLS": 20}, None, 4
     for name, (scene, frames, options) in boxtour.MORE.items():
         out[f"more/{name}"] = scene, frames, {"STILLS": 20, **options}, None, 6
+    out["more/easy"] = "play_s01", 1300, {"STILLS": 20, "DIFF": 0, "GOD": 1}, None, 6
     pics = {p.id: p for p in gfx.pictures()}
     for name in boxtour.SWAPPED:
         p = pics[f"2d/bg/{name}.screen"]
@@ -85,15 +90,17 @@ def runs():
     # A sample: the interface is the same in all, and the story in every song is on the movie sheets, shot by shot.
     # good = 300s on normal; bad = 50s with little life on hard, so the sad scenes come; extra = the cheerleaders
     end = {"UNTIL": 0x105, "STAY": 500, "STILLS": 60}
-    for s in (1, 8, 15):
+    for s in (1, 8):
         out[f"songs/s{s:02d}_good"] = f"play_s{s:02d}", SONG, {**end, "HIT": 0, "SPIN": 1}, None, 12
-    for s in (5, 11):
-        out[f"songs/s{s:02d}_bad"] = f"play_s{s:02d}", SONG, {**end, "HIT": 2, "LIFE": 12, "DIFF": 2}, None, 12
+    # stage 15 is longer, and with SPIN's pen it stands still in the break before its last part (docs/re/screens.md)
+    out["songs/s15_good"] = "play_s15", 24000, {**end, "HIT": 0, "GOD": 1}, None, 12
+    for s in (5, 11):  # these end in the game over
+        out[f"songs/s{s:02d}_bad"] = f"play_s{s:02d}", SONG, {**end, "UNTIL": 0x104, "HIT": 2, "LIFE": 12, "DIFF": 2}, None, 12
     out["songs/s03_extra"] = "play_s03", SONG, {**end, "HIT": 1, "SPIN": 1, "DIFF": 3}, None, 12
     out["songs/tutorial"] = "tutorial", 6000, {"HIT": 0, "SPIN": 1, "STILLS": 60}, None, 12
     for s in (0, 3):
         out[f"songs/versus_{s + 1}"] = "link_start", SONG, {"UNTIL": 0x89, "STAY": 500, "STILLS": 60, "HIT": 0, "GOD": 1, "STAGE": s}, None, 12
-    out["songs/coop"] = "link_play_coop", SONG, {"UNTIL": 0x89, "STAY": 500, "STILLS": 60, "HIT": 0, "GOD": 1}, None, 12
+    out["songs/coop"] = "link_play_coop", SONG, {"UNTIL": 0x105, "STAY": 500, "STILLS": 60, "HIT": 0, "GOD": 1}, None, 12
     return out
 
 
@@ -121,7 +128,7 @@ def run(parts):
                              str(frames), "--script", str(REPO / "tools/debug/tourlog.lua"), *given, "--timeout", "400",
                              *(["--sav", str(SAVES / f"{sav}.dsv")] if sav else [])], str(folder(n)) + ".log", 3600)
         log = text(folder(n) / "log.txt")
-        if code or f"WARP {scene} " not in log and scene != "title":
+        if code or f"WARP {scene} " not in log and "SCENE_OK" not in log:  # title and menu are on the way: no warp
             return code or 5
         return 6 if "SCENE_FLAG" in options and "SCENE_OK" not in log or "UNTIL" in options and "UNTIL_OK" not in log else 0
 
@@ -184,18 +191,51 @@ def nearest(paths, f):
     return paths[min(paths, key=lambda g: abs(g - f))] if paths else None
 
 
-def draw(target, moments, cols, zoom):
-    """moments: [(label, screenshot or None)] onto one sheet"""
-    w, h = 256 * zoom + 6, 384 * zoom + 18
-    sheet = Image.new("RGB", (cols * w, -(-len(moments) // cols) * h), "#303848")
+def screens(*paths):
+    """Which screens of these shots are worth a look, (0,) top, (1,) bottom or both: one that is of a single colour in all of
+    them, the skip button aside, is left out."""
+    busy = set()
+    for p in filter(None, paths):
+        with Image.open(p) as im:
+            a = np.array(im.convert("L"), dtype=float)
+        a[352:, 224:] = a[383, 0]
+        busy |= {k for k in (0, 1) if a[192 * k:192 * k + 192].std() > 3}
+    return tuple(sorted(busy)) or (0, 1)
+
+
+def pack(moments, cols, lines):
+    """Moments with the screens to show, spread over sheets: [[(column, screens above it, moment, screens)]]"""
+    out, room = [], 2 * lines  # screens in one column
+    col, used = cols, 0
+    for m in moments:
+        show = screens(*m[1:])
+        if used + len(show) > room or col == cols:
+            col, used = (col + 1, 0) if col < cols - 1 else (0, 0)
+            if col == 0:
+                out.append([])
+        out[-1].append((col, used, m, show))
+        used += len(show)
+    return out
+
+
+def draw(target, cells, cols, zoom):
+    """One sheet: the build's columns on the left, the original's on the right"""
+    w, h, top = 256 * zoom + 6, 192 * zoom + 2, 14
+    high = max(above * h + (above + 1) * top + len(show) * h for _, above, _, show in cells)
+    sheet = Image.new("RGB", (2 * cols * w + 12, high), "#303848")
     d = ImageDraw.Draw(sheet)
-    for i, (label, path) in enumerate(moments):
-        x, y = i % cols * w, i // cols * h
-        d.text((x + 3, y + 2), label[:42 * zoom], fill="#ffff00")
-        if path:
-            with Image.open(path) as im:
-                sheet.paste(im.convert("RGB").resize((256 * zoom, 384 * zoom), Image.Resampling.NEAREST), (x + 3, y + 15))
-            d.line((x + 3, y + 15 + 192 * zoom, x + 2 + 256 * zoom, y + 15 + 192 * zoom), fill="#00a0ff")
+    for side in (0, 1):
+        for col, above, m, show in cells:
+            x, y = side * (cols * w + 12) + col * w, above * (h + top)
+            d.text((x + 3, y + 1), f"{('EN', 'JP')[side]} {m[0]}"[:42 * zoom], fill="#ffff00")
+            if m[1 + side]:
+                with Image.open(m[1 + side]) as im:
+                    for i, k in enumerate(show):
+                        part = im.convert("RGB").crop((0, 192 * k, 256, 192 * k + 192)).resize((256 * zoom, 192 * zoom), Image.Resampling.NEAREST)
+                        sheet.paste(part, (x + 3, y + top + i * h))
+            if len(show) == 2:
+                d.line((x + 3, y + top + h - 1, x + 2 + 256 * zoom, y + top + h - 1), fill="#00a0ff")
+    d.rectangle((cols * w + 2, 0, cols * w + 8, high), fill="#ffffff")
     target.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(target)
 
@@ -208,8 +248,10 @@ def movie_moments():
     for i, _, shot, _, best in rows:
         if best:
             good[shot].append((i, set(best[4])))
-    lettered, seen = set(letter.operations()), {i for i, _, _, _, best in rows if best}
-    for i in sorted(lettered - seen):  # turned, stretched, in multi cells: three moments of its longest time
+    lettered, seen = letter.operations(), {i for i, _, _, _, best in rows if best}
+    read = {r[:2] for r in rows if r[4]}
+    blind = {i for i, ops in lettered.items() if any(o.op in letter.TEXTS and (i, o.text) not in read for o in ops)}
+    for i in sorted(blind):  # a text of it is turned, stretched, in multi cells: three moments of the picture's longest time
         for shot, a, b in sorted(up.get(i, ()), key=lambda r: r[1] - r[2])[:1]:
             have = frames.get(shot.replace("/", "-").lower(), {})
             for q in (1, 2, 3):
@@ -221,16 +263,36 @@ def movie_moments():
     for shot, texts in good.items():
         left, out[shot] = list(texts), []
         while left:
-            f = max(sorted(set().union(*(s for _, s in left))), key=lambda f: sum(f in s for _, s in left))
+            every = sorted(set().union(*(s for _, s in left)))
+            most = max(sum(f in s for _, s in left) for f in every)
+            every = [f for f in every if sum(f in s for _, s in left) == most]
+            f = every[len(every) // 2]  # not the first: it may still be fading in
             out[shot].append(f)
             left = [t for t in left if f not in t[1]]
         out[shot].sort()
     return out, seen, frames
 
 
+def same_frames(moments):
+    """{shot: {frame: screenshot of the original}}. Effects and titles move, so every moment is taken at the very same frame."""
+    def have():
+        out = story.screenshots(story.SHOTS)
+        for shot, got in story.screenshots(JP_CLOSE).items():
+            out[shot].update(got)
+        return out
+    old = have()
+    lack = sorted(s for s, f in moments.items() if set(f) - set(old.get(s.replace("/", "-").lower(), ())))
+    if lack:
+        tag = f"{len(list(JP_CLOSE.glob('*')))}_" if JP_CLOSE.exists() else ""
+        subprocess.run([sys.executable, "-X", "utf8", str(REPO / "tools/debug/view.py"), *lack, "--rom", str(ROMS["jp"]), "--hold", "0",
+                        "--every", "3", "--out", str(JP_CLOSE), "--tag", tag], cwd=REPO, check=True)
+        old = have()
+    return old
+
+
 def movie_sheets(emit):
     moments, seen, frames = movie_moments()
-    old, rank = story.screenshots(story.SHOTS), story.play_order()
+    old, rank = same_frames(moments), story.play_order()
     by_scene, plain = collections.defaultdict(list), []
     names = {s.replace("/", "-").lower(): s for s in movies.shots()}
     shown = {s.lower(): f for s, f in moments.items()}
@@ -264,6 +326,7 @@ def cover_logs(seen):
         files = {line.split(" ", 1)[1].removeprefix("data/").lower() for line in text(RAW / "en" / name / "log.txt").splitlines()
                  if line.startswith(("FILE ", "TEX "))}
         bare = {Path(f).stem for f in files}
+        files |= {f + "_" for f in files}  # the game names compressed files without their last letter
         logs[name] = [n for n, p in use.items() if (p.tiles.lower() in files and p.map.lower() in files if p.kind != "tex"
                                                     else Path(p.tiles).stem.lower() in bare)]
     for name, numbers in logs.items():
@@ -271,38 +334,37 @@ def cover_logs(seen):
         (COVER / name / "log.txt").write_text("".join(f"TEXT {n:x}\n" for n in numbers), encoding="utf-8", newline="\n")
 
 
-def sheets():
-    made = {lang: set() for lang in OUT}
+def sheets(parts=()):
+    made, jobs = set(), []
 
     def emit(name, moments, cols, zoom, lines):
-        size = cols * lines
-        for i in range(0, len(moments), size):
-            part = moments[i:i + size]
-            end = f"_{i // size + 1:03d}" if len(moments) > size else ""
-            for lang, k in (("en", 1), ("jp", 2)):
-                draw(OUT[lang] / f"{name}{end}.png", [(m[0], m[k]) for m in part], cols, zoom)
-                made[lang].add(OUT[lang] / f"{name}{end}.png")
-    missing = []
-    for name, (*_, n) in runs().items():
+        for i, cells in enumerate(pack(moments, cols, lines), 1):
+            made.add(OUT / f"{name}_{i:03d}.png")
+            jobs.append((OUT / f"{name}_{i:03d}.png", cells, cols, zoom))
+    missing, all_runs = [], runs()
+    for name in wanted(all_runs, parts):
+        n = all_runs[name][-1]
         en, jp = stills(RAW / "en" / name), stills(RAW / "jp" / name)
-        if not en or not jp:
+        if not all((RAW / lang / name / "done").exists() for lang in ROMS):
             missing.append(name)
             continue
         song = name.startswith("songs/")
         moments = [(f"{name} {f}", en[f], jp.get(f) or nearest(jp, f)) for f in pick(en, n, song)]
         emit(name, moments, *((3, 1, 2) if song else (2, 2, 1)))
+    seen = movie_sheets(emit) if not parts or wanted(["movies/", "plain/"], parts) else None
+    # every old sheet goes first: if drawing fails, no picture of an earlier build is left to be judged
+    for p in OUT.rglob("*.png"):
+        if wanted([p.relative_to(OUT).as_posix()], parts):
+            p.unlink()
+    with concurrent.futures.ThreadPoolExecutor(4) as pool_:
+        list(pool_.map(lambda j: draw(*j), jobs))
+    if not parts:
+        cover_logs(seen)
+    count = collections.Counter(p.parent.name for p in made)
+    print(f"{len(made)} sheets: {', '.join(f'{k} {v}' for k, v in sorted(count.items()))}")
     if missing:
-        print(f"no screenshots (tour.py run): {' '.join(missing)}")
-        return 1
-    seen = movie_sheets(emit)
-    for lang, paths in made.items():  # sheets of an earlier tour that no longer exist
-        for p in OUT[lang].rglob("*.png"):
-            if p not in paths:
-                p.unlink()
-    cover_logs(seen)
-    count = collections.Counter(p.parent.name for p in made["en"])
-    print(f"{len(made['en'])} sheets: {', '.join(f'{k} {v}' for k, v in sorted(count.items()))}")
-    return 0
+        print(f"not run yet, so left out (tour.py run): {' '.join(missing)}")
+    return 1 if missing else 0
 
 
 def tool(script, *args):
@@ -335,7 +397,7 @@ def boxes():
 
 def review(parts, passes, jobs):
     manifest, verdicts, chunks = QA / "manifest.tsv", QA / "verdicts", QA / "chunks"
-    if tool("qa_gate.py", "init", manifest, OUT["en"], "--glob", "*.png", "--build", view.ROM.relative_to(REPO)):
+    if tool("qa_gate.py", "init", manifest, OUT, "--glob", "*.png", "--build", view.ROM.relative_to(REPO)):
         return 1
     shutil.rmtree(chunks, ignore_errors=True)
     tool("qa_gate.py", "todo", manifest, verdicts, "--size", 48, "--out-dir", chunks)
@@ -349,7 +411,7 @@ def review(parts, passes, jobs):
         print("every sheet has a current verdict")
         return 0
     return tool("vqa.py", AGENT, *files, "--verdicts", verdicts, "--brief", "docs/visual-qa-brief.md", "--glossary", "glossary.md",
-                "--jp", OUT["jp"], "--jobs", jobs, "--passes", passes)
+                "--jobs", jobs, "--passes", passes)
 
 
 def check():
@@ -370,7 +432,9 @@ def main():
     a = ap.parse_args()
     if a.cmd == "review":
         return review(a.parts, a.passes, a.jobs)
-    return run(a.parts) if a.cmd == "run" else {"sheets": sheets, "cover": cover, "boxes": boxes, "check": check}[a.cmd]()
+    if a.cmd in ("run", "sheets"):
+        return {"run": run, "sheets": sheets}[a.cmd](a.parts)
+    return {"cover": cover, "boxes": boxes, "check": check}[a.cmd]()
 
 
 if __name__ == "__main__":

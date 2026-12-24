@@ -8,8 +8,8 @@ id	op	where	style	text
 2d/mv/m03/IN_04/bg2_s.screen	fill	0,34,48,22	#f6f6ff	-
 2d/mv/m03/IN_04/bg2_s.screen	text	0,34,48,22	bubble:12-14	Heroes!
 2d/mv/m03/IN_04/bg3_s.screen	fill	0,0,256,256	-	-
-2d/mv/m03/IN_04/bg3_s.screen	fill	0,22,48,60	#f6f6ff	-
-2d/mv/m03/IN_04/bg3_s.screen	text	0,23,48,58	narrow:12-14	You must save the princess!
+2d/mv/m03/IN_04/bg3_s.screen	text	-18,23,58,60	bubble:12-13:::w	You must save the princess!
+2d/mv/m03/IN_04/bg3_s.screen	text	238,23,58,60	bubble:12-13:::w	You must save the princess!
 2d/mv/m03/IN_05/bg1_s.screen	fill	28,6,30,80	#ffffff	-
 2d/mv/m03/IN_05/bg1_s.screen	text	14,30,56,40	bubble:20-28	Yes!
 2d/mv/m03/IN_07/bg1_s.screen	fill	0,0,256,256	-	-
@@ -67,9 +67,9 @@ id	op	where	style	text
 2d/mv/m03/ED_04/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m03/ED_04/bg2_s.screen	text	0,0,96,56	sfx:24-38:#ffff20>#ee0000:#000000::3:10	CRACK
 2d/mv/m03/ED_05_a/bg1_s.screen	fill	119,45,18,40	-	-
-2d/mv/m03/ED_05_a/bg1_s.screen	text	106,54,44,16	bubble:11-12:#000000:#ffffff	Urgh...
-2d/mv/m03/ED_06_c/obj_s.cells	cell	1,-4,0,72,16,0,100	-	-
-2d/mv/m03/ED_06_c/obj_s.cells	text	0,100,72,16	bubble:12-14:#000000:#ffffff	Princess...
+2d/mv/m03/ED_05_a/bg1_s.screen	text	115,54,44,16	bubble:11-12:#000000:#ffffff	Urgh...
+2d/mv/m03/ED_06_c/obj_s.cells	cell	1,-7,-11,72,24,0,100	-	-
+2d/mv/m03/ED_06_c/obj_s.cells	text	0,100,72,24	bubble:17:#ffffff:#000000	Princess...
 2d/mv/m03/ED_06_c/obj_s.cells	fill	112,0,24,16	-	-
 2d/mv/m03/ED_06_c/obj_s.cells	fill	140,0,8,8	-	-
 2d/mv/m03/ED_06_c/obj_s.cells	fill	152,0,8,8	-	-

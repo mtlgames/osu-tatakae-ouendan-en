@@ -30,9 +30,9 @@ id	op	where	style	text
 2d/mv/m01/PLA_01_NLa/bg3_s.screen	text	-26,40,116,48	sfx:28-46:#fff8c0>#ff3000:#000000::3:-72	GYAH!!
 2d/mv/m01/KNA_01/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/m01/KNA_01/bg2_s.screen	text	-12,34,104,44	sfx:28-40:#000000:#ffffff::3:-42	CLICK
-2d/mv/m01/KNA_02/obj_s.cells	cell	0,-3,-28,80,24,0,140	-	-
+2d/mv/m01/KNA_02/obj_s.cells	cell	0,-21,-28,80,24,0,140	-	-
 2d/mv/m01/KNA_02/obj_s.cells	text	0,140,80,24	bubble:15:#000000:#ffffff	FROGGER
-2d/mv/m01/KNB_02/obj_s.cells	cell	0,-57,-16,72,24,0,140	-	-
+2d/mv/m01/KNB_02/obj_s.cells	cell	0,-33,-16,72,24,0,140	-	-
 2d/mv/m01/KNB_02/obj_s.cells	text	0,140,72,24	bubble:13-15:#000000:#ffffff	CROCODILE
 2d/mv/m01/KNA_03/bg3_s.screen	fill	50,16,34,112	#ffffff	-
 2d/mv/m01/KNA_03/bg3_s.screen	text	30,48,62,50	bubble:16-24	JUMP!
@@ -42,8 +42,8 @@ id	op	where	style	text
 2d/mv/m01/KNB_05/obj_s.cells	text	0,128,72,24	narrow:13-15:#000000:#ffffff	Eeeeeek!!
 2d/mv/m01/KNB_03/obj_s.cells	fill	29,21,49,103	#ffffff	-
 2d/mv/m01/KNB_03/obj_s.cells	text	10,52,68,40	narrow:13-18	CRUSHERRR!!
-2d/mv/m01/KNA_06_GDa/obj_s.cells	cell	0,-128,-64,240,72,0,80	-	-
-2d/mv/m01/KNA_06_GDa/obj_s.cells	text	8,88,224,60	sfx:36-58:#fff8c0>#ff2000:#000000::4:5	KABOOOM
+2d/mv/m01/KNA_06_GDa/obj_s.cells	cell	0,-128,-40,240,72,0,80	-	-
+2d/mv/m01/KNA_06_GDa/obj_s.cells	text	8,93,224,56	sfx:36-46:#fff8c0>#ff2000:#000000::4:3	KABOOOM
 2d/mv/m01/KNA_06_BDa/obj_s.cells	cell	2,-70,-40,144,88,0,92	-	-
 2d/mv/m01/KNA_06_BDa/obj_s.cells	text	0,92,144,88	sfx:30-56:#fff8c0>#ff2000:#000000::4:8	MISS!
 2d/mv/m01/KNB_06_GDa/obj_s.cells	cell	1,-60,-30,120,64,0,70	-	-

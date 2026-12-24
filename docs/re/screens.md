@@ -55,7 +55,9 @@ writes a "go" code into r0, so the game does its own teardown and loading. The s
 scores a note, result 0-3 = 300, 100, 50, miss. Its three callers have the result at 0x0202E004 (u16 in the note at +0x46,
 beats), 0x0203033C (r7, slides) and 0x020399C8 (r6, spinners); `warp.lua` HIT changes it there. A spinner is only won by
 turning it (SPIN circles the pen). That brings up the hit marks, combo counter, 達成, 押忍！ and the results' graph with its
-thumbnails, which no warp shows.
+thumbnails, which no warp shows. Stage 15 has a break before its last part (movie `s15/ED_01_a`, `ED_01_b`, frame 12060 of a
+warp to `play_s15`): with the pen kept down by SPIN it stands still there for good, in the original too (verified; short taps
+from frame 11700 of the scene on didn't help after SPIN); without SPIN it goes on. So play stage 15 with HIT and GOD only.
 
 Difficulty picks the squad and with it other pictures: at extra the cheerleaders' `3d/map/fudewaku2`, `rnk` and hall
 pictures; `3d/cbf2N` = the costume crest of difficulty N.

@@ -39,8 +39,9 @@ HIDDEN, CONTRAST = 0.12, 0.45
 OK = gfx.REPO / "script/hidden_ok.tsv"
 SHOTS = gfx.REPO / "work/qa/view_en"
 MARGIN = 2  # pixels around the ink that count as its surroundings
-# The versus previews stay black or white in the shot viewer; the menu shows them (warps link_pick_1 to link_pick_6).
-NOT_DRAWN = {f"preview/m0{n}" for n in range(1, 7)}
+# The versus previews stay black or white in the shot viewer; the menu shows them (warps link_pick_1 to link_pick_6: there are
+# six songs, so 7 to 15 are spare copies nobody gets to).
+NOT_DRAWN = {f"preview/m{n:02d}" for n in range(1, 16)}
 
 
 def places():
@@ -169,7 +170,8 @@ def _job(job):
                 on = (sx >= 0) & (sx < offscreen.WIDE) & (sy >= 0) & (sy < offscreen.HIGH)
                 if (ink & on).any():
                     rest = [(a + 2, b) for a, b in times if b - a >= offscreen.HOLD]
-                    seen_at.append((bool(rest), sx, sy, on, rest or [(a, b + 2) for a, b in times]))
+                    seen_at.append((bool(rest), sx, sy, on, rest or
+                                    [(a + 2 if b - a > 4 else a, b + 2) for a, b in times]))  # the picture comes 2 frames late
             rests = any(s[0] for s in seen_at)
             bests = []
             for rest, sx, sy, on, times in seen_at:
@@ -183,7 +185,7 @@ def _job(job):
                         got.append((*measure(want[on], ink[on], seen), f, box))
                 best = min(got, key=rank, default=None)
                 if best:  # and the frames that show it as well as that one
-                    best += (tuple(m[2] for m in got if (m[1] < CONTRAST) == (best[1] < CONTRAST) and m[0] <= best[0] + 0.02),)
+                    best += (tuple(m[2] for m in got if (m[1] < CONTRAST) == (best[1] < CONTRAST) and m[0] <= best[0] + 0.08),)
                 bests.append(best)
             if seen_at and not rests:  # it never rests: one place where it can be read is enough
                 bests = [min((b for b in bests if b), key=rank, default=None)]
@@ -246,7 +248,7 @@ def main():
         print(" ".join(sorted({r[2] for r in found if r[4] is None})))
         return 0
     bad, blind, used = [], 0, set()
-    unseen = {(p.id, op.text) for p, texts, *_ in jobs for op in texts if op.op == "text"} - {r[:2] for r in found if r[4]}
+    unseen = {(p.id, op.text) for p, texts, *_ in jobs for op in texts if op.op in letter.TEXTS} - {r[:2] for r in found if r[4]}
     for r in found:
         i, text, name, cell, best = r
         if best is None:

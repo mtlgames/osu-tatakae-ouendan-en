@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 import pytest
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/debug")]
@@ -130,6 +131,32 @@ def test_fonts_have_every_letter():
     for style in letter.STYLES.values():
         have = TTFont(ROOT / "fonts" / style.font).getBestCmap()
         assert not [chr(c) for c in range(0x20, 0x7F) if c not in have], style.font
+
+
+def test_light_rims_have_no_grey_fringe():
+    im = Image.new("RGBA", (80, 30), (0, 0, 0, 0))
+    letter._text(im, letter.Op("x", "text", (0, 0, 80, 30), "bubble:14:#ff0000:#ffffff::2", "Osu", "x:1"))
+    px = np.array(im)
+    px = px[px[..., 3] > 0]
+    assert len(px) > 100 and (px[:, 0] >= 250).all()  # white and red have full red; mixed with black they hadn't
+
+
+def test_letters_on_unseen_white_keep_soft_edges():
+    def greys(place):
+        im = Image.new("RGBA", (80, 30), (0, 0, 0, 0))
+        letter._text(im, letter.Op("x", "text", (0, 0, 80, 30), f"bubble:14:#000000::{place}", "Osu", "x:1"))
+        px = np.array(im)
+        return int(((px[..., 3] >= 128) & (px[..., 0] > 50) & (px[..., 0] < 215)).sum())
+    assert greys("") == 0 and greys("w") > 20
+
+
+def test_a_drawn_word_must_be_there():
+    pic = next(p for p in gfx.pictures() if p.kind == "screen")
+    where = 8, 8, 24, 5
+    word = letter.Op(pic.id, "drawn", where, "#123456", "Osu", "x:2")
+    with pytest.raises(gfx.DoesNotFit, match="not there"):
+        letter.letter(pic, [word])
+    letter.letter(pic, [letter.Op(pic.id, "fill", where, "#123456", "-", "x:1"), word])
 
 
 def test_letters_fit():

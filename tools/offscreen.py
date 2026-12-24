@@ -28,9 +28,11 @@ WIDE, HIGH = 256, 192
 OK = {  # {id: reason}
     "2d/mv/s04/PLA_01_GK/bg0_s.screen": "the street scrolls past: every sign crosses the edge",
     "2d/mv/s04/PLB_01_GK/bg0_s.screen": "the street scrolls past: every sign crosses the edge",
+    "2d/mv/s05/IN_01/bg0_s.screen": "the wall of menu strips slides past: strips cross the edge, in the original too",
     "2d/mv/s09/IN_01/bg2_s.screen": "signs on the van, which drives through the picture",
     "2d/mv/s09/KNB_03/bg3_s.screen": "a sign on the van, which bumps in from the side",
     "2d/mv/s14/KNA_03_BD/bg1_s.screen": "the sign of a robot that stands half outside, in the original too",
+    "2d/mv/s14/KNA_03_GD/obj_s.cells": "the sign of a fallen robot that lies half outside, in the original too",
     "2d/mv/s14/OV_01/bg0_s.screen": "signs of robots cut by the edge at the shot's end, in the original too",
 }
 ROLL = "misc/end/endroll"  # the staff roll moves up through the screen
@@ -111,6 +113,8 @@ def ink(pic, ops):
             mask[part] = (a[part] != b[part]).any(axis=2) & (a[part][..., 3] > 0)
             if mask.any():
                 texts.append((op, mask))
+        elif op.op == "drawn":
+            texts.append((op, letter.drawn(a, op)))
     return new, texts
 
 

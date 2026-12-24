@@ -77,7 +77,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 夕日祭 | Sunset Festival | | | |
 | 花田金物店 | Hanada Hardware | | | |
 | 海川物産 | Umikawa Trading | | | |
-| ドラゴンラーメン | Dragon Ramen | | | |
+| ドラゴンラーメン | Dragon Ramen / Dragon | | "Dragon" only on coat tags whose lower half is covered | |
 | 清楚女学院 | Seiso Girls' Academy | | | |
 | 市民会館 | Civic Hall | | | |
 
@@ -85,11 +85,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 応援団 | Ouendan / Squad / OU EN DAN | | the squad itself; "Squad" only in the tutorial's rules | |
-| 応援団一行様 | The Ouendan Party | | the sign on their bus | |
+| 応援団一行様 | The Ouendan Party / Ouendan Party | | the sign on their bus; short on the song select, where the screen edge cuts the sign | |
 | 気合値 | Spirit | | the gauge | Kiai |
 | 気合ボーナス | Spirit bonus | | | |
 | 祝賀会 | Gala | | stage 2 | |
-| 大みこしレース / みこしレース | Shrine Race | | stage 4, a race with portable shrines | Mikoshi |
+| 大みこしレース / みこしレース | Great Shrine Race / Shrine Race | | stage 4, a race with portable shrines; "Great" where the Japanese has 大 | Mikoshi |
 | 善玉菌 | Good Bacteria | | stage 11 | |
 | 悪玉菌 | Bad Bacteria | | stage 11 | |
 | 善玉ドリンク | Good Bacteria Drink | | stage 11 | |

@@ -51,3 +51,21 @@ One line each: the skill reference file it belongs in, then the fact.
 - references/platform-nds.md: movie or layout scripts can count y on from the top screen to the bottom one (the bottom screen begins at 192). A position check that takes such a sprite for "off the screen" skips it without a word: count what a check skips, and measure the offset against screenshots.
 - references/emulator-qa.md: a check that looks only at places where text rests misses text that never stops (shaking effects, falling cries). Test those at their best place, layer by layer and sprite by sprite, not picture by picture.
 - references/emulator-qa.md: write the ROM's sha1 beside every set of screenshots and let the checks refuse old ones.
+- references/emulator-qa.md §Visual QA: pair the build and the original at the very same frame. With the "nearest" screenshot of the original, moving effects and fading titles were reported as faults 13 times.
+- references/emulator-qa.md §Visual QA: delete the old contact sheets before drawing new ones. When the drawing step failed, the reviewers judged the sheets of the build before.
+- scripts/vqa.py: `--jp` pairing halves sheets that are drawn at 2x already; draw the pair into one sheet yourself.
+- references/emulator-qa.md §Visual QA: findings at sheet scale also cover taste and things the original does; look at the original at the same frame before redrawing.
+- scripts/inkbox.py: a rect that takes in the border of a button in the ink colour (white on white) reads as off-centre; measure inside the border.
+- references/platform-nds.md: a game can stand still while the pen is held down (stage 15 of Ouendan in its break). An autoplay hook must let go of it.
+- references/graphics.md §Edit and re-import: give a soft outline its full colour and put the softness into the alpha only. Pasted through its mask onto an empty layer it mixes with black: grey specks round every light outline.
+- references/graphics.md §Edit and re-import: letters on transparent pixels lose their soft edges. Where the original had a white patch behind them, mix the edges with white (`w` in `tools/letter.py`).
+- references/graphics.md §Parallel redraws: a check "every word of the script is lettered" is passed by agents who write the word in an empty corner and wipe it. Give words that are set pixel by pixel their own entry (`drawn`) that fails when the pixels aren't there.
+- references/graphics.md §Parallel redraws: a sprite can hold a piece of a sign that the backdrop holds too. Painted over in plain colour it covers the new word; make it transparent there and look at the game.
+- references/graphics.md §Edit and re-import: lift letters off by their colours, not a whole strip from its edges: a strip healed sideways shows as a smear.
+- references/translation.md §Review: a name that breaks off and turns into the next shout (Hi... ro... shi/SHUT UP) is lost when the bubbles are translated one by one; have the chapter read as a whole after every change of words.
+- references/graphics.md §Edit and re-import: a small label in a screen corner (Skip) may show only part of its texture. Measure on a shot how many pixels are on the screen before redrawing it, outline included; one label cut by a pixel is a finding on every sheet.
+- references/graphics.md §Edit and re-import: where the Japanese lay over drawn art, take only its strokes off (heal by colour, one pixel more) and leave the rest: a hand-drawn flat patch looks pasted on.
+- scripts/qa_gate.py verdict: the second argument is the verdict file to write, not the chapter; it writes wherever it is told. Say so in the usage line.
+- references/emulator-qa.md §Visual QA: a viewer that draws movie shots alone keeps the shot before it on the other screen. Reviewers report that as torn art; say it in their brief.
+- references/emulator-qa.md §Visual QA: what an effect no longer covers can look like a leftover of it (a yellow triangle on a shop sign). Compare with the backdrop's own picture before wiping it.
+- scripts/qa_gate.py verdict: "None. The three from round 1 are settled" under Important counts as a finding and turns an `ok` into `issue`. Take the line as empty when it starts with "None".

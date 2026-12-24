@@ -16,6 +16,7 @@ import omv
 
 REPO = Path(__file__).resolve().parent.parent
 FOLDER = REPO / "work/parts"
+PLAYER = {"3d/skip", "3d/touch_s"}  # what the movie player draws over every shot by itself; no movie script names it
 
 
 def _sha(data):
@@ -59,7 +60,7 @@ def shot_files():
     for name, s in omv.shots().items():
         used = {n for tr in s.palettes.values() for _, n in tr}
         used |= {n for y in s.layers for tr in (y.maps, y.tiles) for _, n in tr} | {n for p in s.sprites for n in p.names}
-        out[name] = {f"2d/{n}".lower() for n in used if n} | {f"mov/{name}".lower()}
+        out[name] = {f"2d/{n}".lower() for n in used if n} | {f"mov/{name}".lower()} | PLAYER
     return out
 
 

@@ -36,12 +36,12 @@ id	op	where	style	text
 2d/mv/s00/KI_01/bg10_sh.screen	fill	0,0,132,28	-	-
 2d/mv/s00/KI_01/bg10_sh.screen	text	0,0,130,28	sfx:18-21:#201820:#ffffff::3	About Spirit
 2d/mv/s00/KI_01/bg11_s.screen	fill	0,0,66,26	-	-
-2d/mv/s00/KI_01/bg11_s.screen	text	0,0,112,26	sfx:18:#201820:#ffffff:r:3	About Hit
+2d/mv/s00/KI_01/bg11_s.screen	text	8,0,112,26	sfx:18:#201820:#ffffff:r:3	About Hit
 2d/mv/s00/KI_01/bg10_si.screen	fill	0,0,176,56	-	-
-2d/mv/s00/KI_01/bg10_si.screen	text	48,0,116,26	sfx:18:#201820:#ffffff:l:3	Markers,
+2d/mv/s00/KI_01/bg10_si.screen	text	56,0,116,26	sfx:18:#201820:#ffffff:l:3	Markers,
 2d/mv/s00/KI_01/bg10_si.screen	text	0,29,110,26	sfx:18-21:#201820:#ffffff::3	Part 1
 2d/mv/s00/KI_01/bg10_sj.screen	fill	0,0,176,56	-	-
-2d/mv/s00/KI_01/bg10_sj.screen	text	48,0,116,26	sfx:18:#201820:#ffffff:l:3	Markers,
+2d/mv/s00/KI_01/bg10_sj.screen	text	56,0,116,26	sfx:18:#201820:#ffffff:l:3	Markers,
 2d/mv/s00/KI_01/bg10_sj.screen	text	0,29,110,26	sfx:18-21:#201820:#ffffff::3	Part 2
 2d/mv/s00/KI_01/bg10_sk.screen	fill	0,0,231,56	-	-
 2d/mv/s00/KI_01/bg10_sk.screen	text	0,0,230,28	sfx:18-21:#201820:#ffffff::3	About Phrase Markers,
@@ -51,11 +51,11 @@ id	op	where	style	text
 2d/mv/s00/KI_01/bg10_sl.screen	text	0,29,230,26	sfx:18-21:#201820:#ffffff::3	Part 2
 2d/mv/s00/KI_01/bg10_sm.screen	fill	0,0,214,24	-	-
 2d/mv/s00/KI_01/bg10_sm.screen	text	0,0,210,24	sfx:18-21:#201820:#ffffff::3	About Spin Markers
-2d/mv/s00/ST_01/obj_s.cells	cell	0,-85,-18,176,24,0,24	-	-
+2d/mv/s00/ST_01/obj_s.cells	cell	0,-90,-18,176,24,0,24	-	-
 2d/mv/s00/ST_01/obj_s.cells	text	0,24,176,24	bubble:15:#181418:#ffffff	The rookie
-2d/mv/s00/ST_01/obj_s.cells	cell	1,-88,-20,176,24,178,24	-	-
+2d/mv/s00/ST_01/obj_s.cells	cell	1,-78,-20,176,24,178,24	-	-
 2d/mv/s00/ST_01/obj_s.cells	text	178,24,176,24	bubble:15:#181418:#ffffff	who can't even cheer!
-2d/mv/s00/ST_01/obj_s.cells	cell	2,-93,-20,176,24,0,50	-	-
+2d/mv/s00/ST_01/obj_s.cells	cell	2,-79,-20,176,24,0,50	-	-
 2d/mv/s00/ST_01/obj_s.cells	text	0,50,176,24	bubble:15:#181418:#ffffff	From now on, I'm
 2d/mv/s00/ST_01/obj_s.cells	cell	3,-87,-20,176,24,178,50	-	-
 2d/mv/s00/ST_01/obj_s.cells	text	178,50,176,24	bubble:15:#181418:#ffffff	whipping you into shape,
@@ -155,15 +155,15 @@ id	op	where	style	text
 2d/mv/s00/HT2_01/obj_s.cells	text	176,401,176,24	sfx:14-18:#201820:#ffffff::3	About Markers, Part 2
 2d/mv/s00/HT2_01/obj_s.cells	cell	10,-56,-20,96,24,354,401	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	354,401,96,24	bubble:15:#181418:#ffffff	See these
-2d/mv/s00/HT2_01/obj_s.cells	cell	11,-50,-20,104,24,0,451	-	-
+2d/mv/s00/HT2_01/obj_s.cells	cell	11,-43,-20,104,24,0,451	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	0,451,104,24	bubble:15:#181418:#ffffff	same-color
-2d/mv/s00/HT2_01/obj_s.cells	cell	12,-36,-19,72,24,106,451	-	-
+2d/mv/s00/HT2_01/obj_s.cells	cell	12,-17,-19,72,24,106,451	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	106,451,72,24	bubble:15:#181418:#ffffff	markers
-2d/mv/s00/HT2_01/obj_s.cells	cell	13,-19,-22,96,24,180,451	-	-
+2d/mv/s00/HT2_01/obj_s.cells	cell	13,-31,-19,96,24,180,451	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	180,451,96,24	bubble:15:#181418:#ffffff	in a row?
-2d/mv/s00/HT2_01/obj_s.cells	cell	14,-60,-22,104,24,278,451	-	-
+2d/mv/s00/HT2_01/obj_s.cells	cell	14,-54,-22,104,24,278,451	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	278,451,104,24	bubble:15:#181418:#ffffff	Hit them all
-2d/mv/s00/HT2_01/obj_s.cells	cell	15,-46,-21,96,24,384,451	-	-
+2d/mv/s00/HT2_01/obj_s.cells	cell	15,-50,-21,96,24,384,451	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	384,451,96,24	bubble:15:#181418:#ffffff	just right
 2d/mv/s00/HT2_01/obj_s.cells	cell	16,-21,-37,144,40,0,477	-	-
 2d/mv/s00/HT2_01/obj_s.cells	text	0,477,144,20	bubble:15:#181418:#ffffff	and you get a
@@ -182,14 +182,15 @@ id	op	where	style	text
 2d/mv/s00/HR1_01/obj_s.cells	cell	7,-90,-38,176,40,178,358	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	178,358,176,20	bubble:15:#181418:#ffffff	This is a
 2d/mv/s00/HR1_01/obj_s.cells	text	178,378,176,20	bubble:15:#1818ff:#ffffff	phrase marker.
-2d/mv/s00/HR1_01/obj_s.cells	cell	8,-25,-19,40,24,356,358	-	-
+2d/mv/s00/HR1_01/obj_s.cells	cell	8,-20,-19,40,24,356,358	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	356,358,40,24	bubble:15:#181418:#ffffff	And
-2d/mv/s00/HR1_01/obj_s.cells	cell	9,-37,-20,64,24,398,358	-	-
+2d/mv/s00/HR1_01/obj_s.cells	cell	9,-42,-19,64,24,398,358	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	398,358,64,24	bubble:15:#181418:#ffffff	this is
 2d/mv/s00/HR1_01/obj_s.cells	cell	10,-40,-20,72,24,0,400	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	0,400,72,24	bubble:15:#1818ff:#ffffff	the ball.
 2d/mv/s00/HR1_01/obj_s.cells	cell	11,-72,-20,144,24,74,400	-	-
-2d/mv/s00/HR1_01/obj_s.cells	text	74,400,144,24	bubble:15:#181418:#ffffff	Follow the ball:
+2d/mv/s00/HR1_01/obj_s.cells	text	103,400,62,24	bubble:15:#181418:#ffffff:l	Follow the
+2d/mv/s00/HR1_01/obj_s.cells	text	141,400,48,24	bubble:15:#1818ff:#ffffff:r	ball:
 2d/mv/s00/HR1_01/obj_s.cells	cell	12,-118,-19,176,24,220,400	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	220,400,176,24	bubble:15:#181418:#ffffff	keep the stylus on it
 2d/mv/s00/HR1_01/obj_s.cells	cell	13,-58,-20,128,24,0,426	-	-
@@ -198,9 +199,9 @@ id	op	where	style	text
 2d/mv/s00/HR1_01/obj_s.cells	text	130,426,72,64	bubble:14-15:#181418:#ffffff	All right,\ngive it\na try!
 2d/mv/s00/HR1_01/obj_s.cells	cell	15,-92,-33,176,32,204,426	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	204,426,176,32	sfx:13-15:#201820:#ffffff::2	About Phrase Markers,\nPart 2
-2d/mv/s00/HR1_01/obj_s.cells	cell	16,-73,-20,128,24,382,426	-	-
+2d/mv/s00/HR1_01/obj_s.cells	cell	16,-62,-20,128,24,382,426	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	382,426,128,24	bubble:15:#181418:#ffffff	Now, if the end
-2d/mv/s00/HR1_01/obj_s.cells	cell	17,-58,-20,104,24,0,492	-	-
+2d/mv/s00/HR1_01/obj_s.cells	cell	17,-55,-20,104,24,0,492	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	0,492,104,24	bubble:15:#181418:#ffffff	is an arrow,
 2d/mv/s00/HR1_01/obj_s.cells	cell	18,-34,-20,72,24,106,492	-	-
 2d/mv/s00/HR1_01/obj_s.cells	text	106,492,72,24	bubble:15:#1818ff:#ffffff	the ball
@@ -233,7 +234,10 @@ id	op	where	style	text
 2d/mv/s00/RL_01/obj_s.cells	text	292,522,72,64	bubble:14-15:#181418:#ffffff	All right,\ngive it\na try!
 2d/mv/s00/RL_01/obj_s.cells	cell	11,-52,-32,112,40,366,522	-	-
 2d/mv/s00/RL_01/obj_s.cells	text	366,522,112,40	bubble:16:#181418:#ffffff	The other way\nis fine, too!
-2d/mv/s00/RL_01/obj_s.cells	cell	7,-52,-52,120,112,0,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	7,-52,-52,64,64,0,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	7,4,-52,64,64,56,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	7,-52,-4,64,64,0,636	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	7,4,-4,64,64,56,636	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	56,636,64,64,388,116	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	0,636,64,64,0,232	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	48,588,64,64,172,184	-	-
@@ -247,7 +251,10 @@ id	op	where	style	text
 2d/mv/s00/RL_01/obj_s.cells	text	33,604,38,23	sfx:15-18:#000000:#ffffff::2:0	OU
 2d/mv/s00/RL_01/obj_s.cells	text	57,642,38,23	sfx:15-18:#000000:#ffffff::2:-120	EN
 2d/mv/s00/RL_01/obj_s.cells	text	9,643,38,23	sfx:15-18:#000000:#ffffff::2:120	DAN
-2d/mv/s00/RL_01/obj_s.cells	cell	8,-66,-60,120,112,122,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	8,-66,-60,64,64,122,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	8,-10,-60,64,64,178,588	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	8,-58,-12,64,64,130,636	-	-
+2d/mv/s00/RL_01/obj_s.cells	cell	8,-10,-12,64,64,178,636	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	122,588,64,64,372,184	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	178,588,64,64,56,300	-	-
 2d/mv/s00/RL_01/obj_s.cells	copy	130,636,64,64,132,348	-	-

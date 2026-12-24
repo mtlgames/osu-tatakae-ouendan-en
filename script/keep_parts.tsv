@@ -2,6 +2,21 @@ id	part	reason
 2d/mv/s01/IN_02_a/obj_s.cells	GO!	English (or French, or a number) in the original too
 2d/mv/s01/IN_04/obj_m.cells	GO!	English (or French, or a number) in the original too
 2d/mv/s01/KNB_02_GD/obj_s.cells	ZZZZ	English (or French, or a number) in the original too
+2d/mv/s03/KNA_04/bg2_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/KNB_03_BD/bg2_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/ED_07/bg1_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/ED_11/bg1_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/KNA_04/bg2_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/KNB_03_BD/bg2_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/KNB_02/bg2_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/ED_07/bg1_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/ED_11/bg1_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/OV_02/bg1_s.screen	ビリドン	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/IN_03/bg1_s.screen	ビリ	seven letters don't fit the cloth in clear 5 pixel letters (D10)
+2d/mv/s03/KNB_02/bg2_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/OV_02/bg1_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/PLD_01_GK/bg5_s.screen	5	English (or French, or a number) in the original too
+2d/mv/s03/PLD_01_GK/bg6_s.screen	5	English (or French, or a number) in the original too
 2d/mv/s03/PLA_01_GK/obj_s.cells	5	English (or French, or a number) in the original too
 2d/mv/s03/PLA_01_GK/obj_s.cells	ビリドン	under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/s04/OP_01/bg2_s.screen	祭	an emblem on clothes, lanterns or props, not text to read (D10)
@@ -16,7 +31,6 @@ id	part	reason
 2d/mv/s04/PLC_01_GK/bg0_s.screen	祭	an emblem on clothes, lanterns or props, not text to read (D10)
 2d/mv/s05/IN_02_a/obj_s.cells	GO!	English (or French, or a number) in the original too
 2d/mv/s05/IN_02_a/bg2_s.screen	応援?	an emblem on clothes, lanterns or props, not text to read (D10)
-2d/mv/s05/IN_03/bg0_s.screen	ラーメン	a second row of the same small curtain, under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/s07/OP_01/bg0_s.screen	清楚女学院	the gate post's carved name, dark on dark; the plate above it says it in English
 2d/mv/s07/OP_01/bg4_s.screen	3-B	English (or French, or a number) in the original too
 2d/mv/s07/OP_01/obj_m.cells	!!	dots and marks that need no translation
@@ -37,7 +51,6 @@ id	part	reason
 2d/mv/s14/ED_01/bg0_s.screen	100V	English (or French, or a number) in the original too
 2d/mv/s15/OP_02/obj_m.cells	What's	English (or French, or a number) in the original too
 2d/mv/s15/OP_05/bg2_s.screen	ラーメン	under about 6 pixels, nobody can read it at the game's size (D10)
-2d/mv/s15/IN_04_b/bg0_s.screen	花の大学生	the magazine's spine, turned away; the cover says it in English
 2d/mv/s15/IN_04_b/bg0_s.screen	??	only a cut-off piece is in the picture, no word to read
 2d/mv/s15/PLA_01_GK/obj_s.cells	?	only a cut-off piece is in the picture, no word to read
 2d/mv/s15/KNC_06_BD/obj_s.cells	Non!	English (or French, or a number) in the original too
@@ -52,21 +65,20 @@ id	part	reason
 3d/km/kiai_mark.tex	！！	dots and marks that need no translation
 3d/menu/opt_btn1.tex	団	an emblem on clothes, lanterns or props, not text to read (D10)
 2d/mv/preview/s01/bg0_s.screen	数学?	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
-2d/mv/preview/s01/bg0_s.screen	合格者番号	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
+2d/mv/preview/s01/bg0_s.screen	合格者番号	painted out of a thumbnail panel of the stage preview: no English can be read in that room
 2d/mv/preview/s03/bg0_s.screen	?	only a cut-off piece is in the picture, no word to read
 2d/mv/preview/s04/bg0_s.screen	お好み焼き	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/preview/s04/bg0_s.screen	たこ焼	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/preview/s04/bg0_s.screen	「後の/祭り」/ってか！	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
-2d/mv/preview/s04/bg0_s.screen	かっかっか	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
+2d/mv/preview/s04/bg0_s.screen	かっかっか	painted out of a thumbnail panel of the stage preview: no English can be read in that room
 2d/mv/preview/s04/bg0_s.screen	新ちゃん	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
-2d/mv/preview/s04/bg0_s.screen	あわわ	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
+2d/mv/preview/s04/bg0_s.screen	あわわ	painted out of a thumbnail panel of the stage preview: no English can be read in that room
 2d/mv/preview/s04/bg0_s.screen	????	under about 6 pixels, nobody can read it at the game's size (D10)
-2d/mv/preview/s05/bg0_s.screen	ガ	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
+2d/mv/preview/s05/bg0_s.screen	ガ	painted out of a thumbnail panel of the stage preview: no English can be read in that room
 2d/mv/preview/s05/bg0_s.screen	??	only a cut-off piece is in the picture, no word to read
 2d/mv/preview/s06/bg0_s.screen	??	only a cut-off piece is in the picture, no word to read
-2d/mv/preview/s07/bg0_s.screen	し	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
+2d/mv/preview/s07/bg0_s.screen	し	painted out of a thumbnail panel of the stage preview: no English can be read in that room
 2d/mv/preview/s08/bg0_s.screen	??	only a cut-off piece is in the picture, no word to read
-2d/mv/preview/s09/bg0_s.screen	いいじ	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/preview/s09/bg0_s.screen	市長選に/向けて	in a thumbnail panel of the stage preview, under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/preview/s09/bg0_s.screen	????	under about 6 pixels, nobody can read it at the game's size (D10)
 2d/mv/preview/s14/bg0_s.screen	????	under about 6 pixels, nobody can read it at the game's size (D10)
@@ -76,3 +88,6 @@ id	part	reason
 2d/mv/title/obj_m.cells	押忍！	the title's brush logo (D11)
 2d/mv/title/obj_m.cells	闘え！	the title's brush logo (D11)
 2d/mv/title/obj_m.cells	応援団	the title's brush logo (D11)
+2d/mv/block/b01_1/bg0_s.screen	祭	an emblem on clothes, lanterns or props, not text to read (D10)
+2d/mv/s10/PLB_01_GK/obj_s.cells	へのへのもへじ	a doodle of a face drawn with kana (henohenomoheji): the letters are the drawing itself
+2d/mv/s04/OV_03/bg1_s.screen	りんご飴	tiny blurred strokes on the stall roof, half behind a voice, no letters to read at screen size

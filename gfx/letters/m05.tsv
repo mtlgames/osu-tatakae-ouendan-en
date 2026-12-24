@@ -1,14 +1,14 @@
 id	op	where	style	text
 2d/mv/m05/IN_03_a/obj_s.cells	cell	0,-8,-12,72,104,0,104	-	-
-2d/mv/m05/IN_03_a/obj_s.cells	text	-16,134,104,44	sfx:26-42:#ffffc0>#ff2000:#000000::3:-70	CHEER
+2d/mv/m05/IN_03_a/obj_s.cells	text	-12,138,96,36	sfx:26-36:#ffffc0>#ff2000:#000000::3:-70	CHEER
 2d/mv/m05/IN_03_a/obj_s.cells	cell	1,-36,0,104,104,80,104	-	-
 2d/mv/m05/IN_03_a/obj_s.cells	text	92,145,80,18	bubble:12-14:#000000:#ffffff	Butchy T
 2d/mv/m05/IN_03_b/obj_s.cells	cell	0,-18,-12,80,104,0,104	-	-
-2d/mv/m05/IN_03_b/obj_s.cells	text	-12,134,104,44	sfx:26-42:#ffffc0>#ff2000:#000000::3:-70	CHEER
-2d/mv/m05/IN_03_b/obj_s.cells	cell	1,-40,0,96,104,88,104	-	-
-2d/mv/m05/IN_03_b/obj_s.cells	text	97,145,78,18	bubble:12-14:#000000:#ffffff	Joe Rodman
+2d/mv/m05/IN_03_b/obj_s.cells	text	-8,138,96,36	sfx:26-36:#ffffc0>#ff2000:#000000::3:-70	CHEER
+2d/mv/m05/IN_03_b/obj_s.cells	cell	1,-54,0,96,104,88,104	-	-
+2d/mv/m05/IN_03_b/obj_s.cells	text	97,134,78,40	bubble:13-14:#000000:#ffffff	Joe\nRodman
 2d/mv/m05/IN_06/obj_s.cells	cell	0,-12,-104,104,152,0,152	-	-
-2d/mv/m05/IN_06/obj_s.cells	text	-20,202,144,52	sfx:34-46:#ffffc0>#ff2000:#000000::3:-66	DIIING
+2d/mv/m05/IN_06/obj_s.cells	text	-20,198,144,60	sfx:48-56:#ffffc0>#ff2000:#000000::2:-72	DING
 2d/mv/m05/PLA_01_KT/obj_s.cells	cell	0,0,0,64,88,0,88	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,88,64,64,68,0	-	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	copy	0,144,64,32,0,56	-	-
@@ -34,10 +34,11 @@ id	op	where	style	text
 2d/mv/m05/PLA_01_KT/obj_s.cells	fill	161,127,19,16	#ffffff	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	fill	165,143,10,15	#ffffff	-
 2d/mv/m05/PLA_01_KT/obj_s.cells	text	147,110,42,34	bubble:12-15:::o	Ugh!
+2d/mv/m05/PLA_01_KT/obj_s.cells	fill	173,142,6,6	#ffffff	-
 2d/mv/m05/KNA_02/obj_s.cells	cell	0,-8,0,64,104,0,104	-	-
 2d/mv/m05/KNA_02/obj_s.cells	text	-20,134,104,44	sfx:28-42:#ffffc0>#ff2000:#000000::3:-72	CHEER
-2d/mv/m05/KNA_06_GDa/obj_s.cells	cell	0,-75,0,200,120,0,120	-	-
-2d/mv/m05/KNA_06_GDa/obj_s.cells	text	0,144,200,72	sfx:48-48:#ffffc0>#ff2000:#000000::3:20	KABOOM
+2d/mv/m05/KNA_06_GDa/obj_s.cells	cell	0,-61,0,200,120,0,120	-	-
+2d/mv/m05/KNA_06_GDa/obj_s.cells	text	0,140,200,72	sfx:48-48:#ffffc0>#ff2000:#000000::3:20	KABOOM
 2d/mv/m05/KNB_08_GDb/obj_s.cells	cell	0,-1,0,88,104,0,104	-	-
 2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	32,200,32,8,32,96	-	-
 2d/mv/m05/KNB_08_GDb/obj_s.cells	copy	80,168,8,32,80,64	-	-
@@ -81,15 +82,16 @@ id	op	where	style	text
 2d/mv/m05/KNA_04/bg1_s.screen	text	20,36,60,80	bubble:14-18:::o	Big Bang Crusher!!
 2d/mv/m05/KNB_01/bg2_s.screen	fill	34,6,22,65	#ffffff	-
 2d/mv/m05/KNB_01/bg2_s.screen	fill	84,6,20,76	#ffffff	-
-2d/mv/m05/KNB_01/bg2_s.screen	text	73,26,52,40	bubble:11-13	Rodman!!
-2d/mv/m05/KNB_01/bg2_s.screen	text	11,26,54,40	bubble:11-13	Butchyyy!
+2d/mv/m05/KNB_01/bg2_s.screen	text	70,47,46,26	narrow:14-15	Rodman!!
+2d/mv/m05/KNB_01/bg2_s.screen	text	20,46,40,26	narrow:13	Butchyyy!
 2d/mv/m05/KNB_01/bg4_s.screen	fill	19,25,42,47	#ffffff	-
 2d/mv/m05/KNB_01/bg4_s.screen	text	14,26,56,40	sfx:20-26:#000000:#ffffff::1:-14	Hmph!
+2d/mv/m05/KNB_01/bg4_s.screen	fill	44,71,6,4	#ffffff	-
 2d/mv/m05/KNB_03/bg3_s.screen	fill	0,0,256,256	-	-
 2d/mv/m05/KNB_03/bg3_s.screen	text	0,0,224,56	sfx:40-48:#ffffc0>#ff2000:#000000::3:8	GRAAAH!
 2d/mv/m05/KNB_04_a/bg3_s.screen	fill	36,30,38,66	#ffffff	-
 2d/mv/m05/KNB_04_a/bg3_s.screen	fill	36,94,15,12	#ffffff	-
-2d/mv/m05/KNB_04_a/bg3_s.screen	text	22,34,66,70	bubble:13-15:::o	The crowd's on fire, too!!
+2d/mv/m05/KNB_04_a/bg3_s.screen	text	17,34,66,70	bubble:13-14:::o	The crowd's on fire, too!!
 2d/mv/m05/KNB_04_a/bg4_s.screen	fill	0,0,256,256	-	-
 2d/mv/m05/KNB_04_a/bg4_s.screen	text	0,22,224,60	sfx:48-48:#ffffc0>#ff2000:#000000::3:16	OOOOH
 2d/mv/m05/KNB_04_a/bg1_s.screen	fill	27,25,18,61	#ffffff	-

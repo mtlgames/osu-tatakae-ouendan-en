@@ -81,3 +81,7 @@ original and English). The words are final; only their lettering changes.
 ## Report (your final message, under 40 lines)
 Per scene: the last line of `check` (or what is left, which should be only the SHORTER/KEEP rows), then the SHORTER, KEEP
 and TEXT lines, tab separated, exactly in those forms.
+- **Words set pixel by pixel** with `fill` lines need a `drawn` line (place, colour, word) in the end, so that the checks know
+  them. Never write a word somewhere else and wipe it: that is a false entry.
+- **Dark letters on transparent pixels** that are white in the game (bubbles on another layer): place `w`, or their edges come
+  out jagged.
