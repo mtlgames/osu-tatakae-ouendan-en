@@ -359,7 +359,8 @@ def hand_drawn():
 
 
 def changed_files():
-    """{path in the ROM: bytes} of all English pictures. Exits with the list of those that don't fit."""
+    """{path in the ROM: bytes} of all English pictures, and of the movie shots with moved sprites (gfx/places.tsv).
+    Exits with the list of the pictures that don't fit."""
     import letter  # it uses this module
     drawn, bad = hand_drawn()
     lettered, more = letter.edits()
@@ -372,7 +373,7 @@ def changed_files():
     bad += [f"{s}: {n} bytes bigger, {STAGE_ROOM} are free during play" for s, n in stages.items() if n > STAGE_ROOM]
     if bad:
         sys.exit("pictures that don't fit:\n" + "\n".join(bad))
-    return {"data/" + n: d for n, d in files.items()}
+    return {"data/" + n: d for n, d in (files | omv.moved()).items()}
 
 
 def insert(edits):

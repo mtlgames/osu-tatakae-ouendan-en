@@ -62,7 +62,7 @@ def animations(name):
 def places():
     """{(map file, tiles file): {(shot, cell or None, x, y)}}, names in small letters."""
     out = collections.defaultdict(set)
-    for s in omv.shots().values():
+    for s in omv.shots(english=True).values():
         if s.name == ROLL:
             continue
         for y in s.layers:

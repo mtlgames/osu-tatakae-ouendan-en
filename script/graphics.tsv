@@ -26,7 +26,7 @@ id	kind	tiles	used	jp	notes
 2d/bg/m_stgsel_bc.screen	system	2d/bg/m_stgsel_bc.NCGR_	yes	親機が曲を選んでいます	red on the pale panel over the town map
 2d/bg/multi_bg_01.screen	label	2d/bg/multi_bg_01.NCGR_	yes	みんなで応援 | 応援団一行様 | 貸切 | 応援団一行様	title is brush lettering in a burst bubble; the rest are tiny signs on the bus (window top, window bottom, banner), tilted
 2d/bg/multi_bg_02.screen	system	2d/bg/multi_bg_02.NCGR_	yes	プレイヤーの１人は親機を/他のプレイヤーは子機を/タッチしてください。/最大４人でプレイできます。 | 応援を開始 | 応援に参加	親機 red, 子機 blue; 応援を開始 (red) and 応援に参加 (blue) are captions below, for the two buttons; over a pale panel
-2d/bg/multi_bg_t.screen	label	2d/bg/multi_bg_t.NCGR_	yes	パートに分かれて交互にプレイ | チームに分かれて腕を競う	background is scrambled (wrong tiles or palette in the render), text itself is clear; captions of the co-op and versus buttons
+2d/bg/multi_bg_t.screen	label	2d/bg/multi_bg_t.NCGR_	yes	パートに分かれて交互にプレイ | チームに分かれて腕を競う	drawn with the palette of multi_bg_02, not multi_bg_01 (checked in the game, warp link_mode); captions of the co-op and versus buttons
 2d/bg/no_bg.screen	system	2d/bg/no_bg.NCGR_	yes	親機が見つかりませんでした	red on the pale panel, warning icon top left
 2d/bg/opt_bg1.screen	label	2d/bg/opt_bg1.NCGR_	yes	オプション | 項目を選んでください | 応援	応援 is the big star emblem behind the panel (logo, can stay)
 2d/bg/rank_bg1.screen	label	2d/bg/rank_bg1.NCGR_	yes	オプション | 格付 | 応援	応援 is the small star emblem bottom left (logo, can stay)

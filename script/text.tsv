@@ -269,7 +269,7 @@ id	scene	shot	jp	en
 2d/mv/s04/PLA_01_GK/bg2_s.screen	s04	s04/PLA_01_GK 0-90	夕	
 2d/mv/s04/PLA_01_GK/obj_s.cells	s04	s04/PLA_01_GK 0-9	ドドドド | わっしょい!! | 夕 | くそっ	THUD THUD | HEAVE-HO!! | ~ | DAMN IT!
 2d/mv/s04/PLA_01_NL/bg1_2s.screen	s04	s04/PLA_01_NL 0-432	夕	
-2d/mv/s04/PLA_01_NL/obj_s.cells	s04	s04/PLA_01_NL 0-432	どよ～～ん | み | ん | な | ・ | ぜい	GLOOOM | Guys | ... | ... | ... | WHEEZE
+2d/mv/s04/PLA_01_NL/obj_s.cells	s04	s04/PLA_01_NL 0-432	どよ～～ん | み | ん | な | ・ | ぜい	GLOOOM | G | u | ys | . | WHEEZE
 2d/mv/s04/KNA_01/bg0_s.screen	s04	s04/KNA_01 0-150	やきそば | カキ氷 | た	Yakisoba | Shaved ice | ~
 2d/mv/s04/KNA_01/bg3_s.screen	s04	s04/KNA_01 0-150	なに/あれ？	What's that?
 2d/mv/s04/KNA_01/obj_s.cells	s04	s04/KNA_01 0-150	へ？ | まぁ、ガンバレばぁ～	Huh? | Well, like, good luck~

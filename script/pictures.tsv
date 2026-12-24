@@ -26,7 +26,7 @@ id	copy	kind	map	tiles	palette
 2d/bg/m_stgsel_bc.screen	1	screen	2d/bg/m_stgsel_bc.NSCR_	2d/bg/m_stgsel_bc.NCGR_	2d/bg/m_stgsel_bc.NCLR_
 2d/bg/multi_bg_01.screen	1	screen	2d/bg/multi_bg_01.NSCR_	2d/bg/multi_bg_01.NCGR_	2d/bg/multi_bg_01.NCLR_
 2d/bg/multi_bg_02.screen	1	screen	2d/bg/multi_bg_02.NSCR_	2d/bg/multi_bg_02.NCGR_	2d/bg/multi_bg_02.NCLR_
-2d/bg/multi_bg_t.screen	1	screen	2d/bg/multi_bg_t.NSCR_	2d/bg/multi_bg_t.NCGR_	2d/bg/multi_bg_01.NCLR_
+2d/bg/multi_bg_t.screen	1	screen	2d/bg/multi_bg_t.NSCR_	2d/bg/multi_bg_t.NCGR_	2d/bg/multi_bg_02.NCLR_
 2d/bg/no_bg.screen	1	screen	2d/bg/no_bg.NSCR_	2d/bg/no_bg.NCGR_	2d/bg/no_bg.NCLR_
 2d/bg/opt_bg1.screen	1	screen	2d/bg/opt_bg1.NSCR_	2d/bg/opt_bg1.NCGR_	2d/bg/opt_bg1.NCLR_
 2d/bg/rank_bg1.screen	1	screen	2d/bg/rank_bg1.NSCR_	2d/bg/rank_bg1.NCGR_	2d/bg/rank_bg1.NCLR_

@@ -107,7 +107,7 @@ def ruled(im, box, zoom):
     return out
 
 
-all_shots = functools.cache(omv.shots)
+all_shots = functools.cache(functools.partial(omv.shots, english=True))
 
 
 def cells_on_screen(pic):
@@ -255,7 +255,7 @@ def game(scene, only):
     folder = OUT / scene
     folder.mkdir(parents=True, exist_ok=True)
     rom = folder / "preview.nds"
-    rom.write_bytes(build.build(build.ROM.read_bytes(), {"data/" + n: d for n, d in files.items()}))
+    rom.write_bytes(build.build(build.ROM.read_bytes(), {"data/" + n: d for n, d in (files | omv.moved()).items()}))
     lengths = movies.shots()
     want = [(n, t) for n, t, _ in story.moments(None, [scene]).get(scene, []) if not only or n.split("/")[-1] in only]
     names = [n for n in lengths if n in {w[0] for w in want}]

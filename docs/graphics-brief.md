@@ -45,6 +45,7 @@ If a file is longer than ~4 KB, Read returns only a stub: read it with offset an
   bubble at a time. Keep every part of the English on the cell of its Japanese part, so that it appears at the right
   moment. The ` | ` parts of `jp` and `en` match one to one. A cell too narrow for its English: `cell` gives it a new,
   larger box (see letter.py; the line in `s06.tsv` for `OP_01/obj_s` is an example; boxes from `list.tsv`).
+  Letters that appear one by one from right to left: move the sprites in `gfx/places.tsv` (columns: `tools/omv.py`).
   When one bubble's lines are spread over cells of the same moment, spread the English over them.
 - ` | ` separates texts apart in the picture; `~` as a part means that part stays as drawn.
 - The same picture often exists twice (`bg1_s`, `bg1_sb`, a grey or flashing copy): letter them identically.

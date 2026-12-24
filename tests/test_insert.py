@@ -11,6 +11,7 @@ import gfx
 import insert
 import letter
 import marker
+import omv
 
 pytestmark = pytest.mark.skipif(not (gfx.SRC / "2d").is_dir(), reason="run tools/nitro.py unpack")
 
@@ -105,6 +106,23 @@ def test_marker_blocks_read_back():
     art[13:21, 6:22] = np.where(marker.block(1234, 0)[..., None], 200, 30)
     art[13:21, 22:38] = np.where(marker.block(77, 1)[..., None], 200, 30)
     assert sorted(marker.read_blocks(art)) == [(6, 13, 0, 1234), (22, 13, 1, 77)]
+
+
+def test_moved_sprites_change_nothing_else():
+    rows = [r.split("\t") for r in omv.PLACES.read_text(encoding="utf-8").splitlines()[1:]]
+    places = {(shot, int(n)): tuple(int(v) for v in now.split(",")) for shot, n, _, now in rows}
+    moved = omv.moved()
+    assert {f"mov/{shot}.omv_" for shot, _ in places} == set(moved)
+    for file, data in moved.items():
+        name = file[4:].removesuffix(".omv_")
+        old = (omv.MOV / f"{name}.omv_").read_bytes()
+        a, b = omv.parse(old, name), omv.parse(data, name)
+        assert len(old) == len(data) and a._replace(sprites=[]) == b._replace(sprites=[])
+        for i, (p, q) in enumerate(zip(a.sprites, b.sprites, strict=True)):
+            want = p.tracks[2]
+            if (name, i) in places:
+                want = [(want[0][0], *(v << 12 for v in places[name, i]))]
+            assert q == p._replace(tracks=p.tracks[:2] + [want] + p.tracks[3:])
 
 
 def test_fonts_have_every_letter():

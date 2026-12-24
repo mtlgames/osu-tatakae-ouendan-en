@@ -36,6 +36,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`script/keep_parts.tsv`). `tools/offscreen.py` works out from the movie scripts which words run off the screen (found
     and fixed: a dozen cut or wrapped words, the stage 5 game-over poem printed over itself). `tests/test_pictures.py`
     checks all three and is part of phase 7's check; phase 6's own check is unchanged, as the rules ask.
+  - Phase 6, second harness review (2026-12-24): its three Important points are fixed and were looked at in the game. Stage 4: the
+    father's head no longer covers his lines; the stammered bubble spells "G... Guys..." from left to right, with its sprites
+    moved in the movie files (`gfx/places.tsv`, applied by `tools/omv.py`). Cheer Together: `multi_bg_t` had the wrong palette
+    in `script/pictures.tsv`. Its minor points are in `docs/polish.md`.
 - **Next:** phase 7. Its `check` in `status.json` is a start (pictures, all tests); add the ROM checks and the ticked polish list
   before you flip it. Work through `docs/polish.md` (small faults, by scene), then the checks: `romdiff.py` against
   allowed ranges, control codes of the strings. Compare with `preview.py game SCENE` / `warp SCENE PLACE`. After a change of

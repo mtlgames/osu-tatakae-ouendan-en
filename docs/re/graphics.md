@@ -46,6 +46,7 @@ Verified by `tests/test_insert.py` (all 1,387 different pictures redrawn complet
 same files unchanged) and in the game by the marker build (148 scenes, 1,309 shots) and the English of phase 6.
 - `letter.py` draws the operations in `gfx/letters/*.tsv` (clear, fill, text, new sprite boxes) into every copy of a row;
   `gfx/en/` takes hand-drawn PNGs. `insert.py` makes the tiles, maps and sprites. Sprites may move, grow and multiply.
+  Where a movie puts a sprite is in the movie file: `gfx/places.tsv` moves it there (`omv.moved()`, same file size).
 - Every map belongs to one tile file, but 30 tile files serve several maps; all of a file's pictures go in together
   (`script/users.tsv`).
 - Not supported: lettering in format 5 (4x4 block) textures; the only one with Japanese (`3d/map/FieldTex`) stays as drawn.

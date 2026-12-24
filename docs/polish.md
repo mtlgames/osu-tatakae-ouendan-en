@@ -39,5 +39,14 @@ Small faults found while translating and lettering; phase 7 fixes and ticks them
 - [ ] The versus previews (`m01`-`m05`): the shot viewer shows them blank, in the original too
 - [ ] Wireless, multiplayer and sleep screens were only seen in part; long rank names in the small frames of the rank-up movies
 
+## Minor points of the second harness review of phase 6
+- [ ] A check that plays every shot with lettering and compares each text's ink with the screenshots, per place of a sprite: `offscreen.py`
+      and the picture review can't see text behind another layer, a sprite over its own copy, or a wrong palette. Leave out
+      what only the O/X result mark covers
+- [ ] s04 `KNA_05_BD/bg1_s` (朝 on the father's lapels) and `KNA_06/bg2_s` (夕) are kept as "an emblem", but they are the cut-off start of
+      朝日町 / 夕日町: letter them like the other collars (D14) or give the true reason in `script/keep_jp.txt`
+- [ ] s04 collars: "SUN" / "RISE" over two lapels in some pictures, "Sunrise" in others; use one form
+- [ ] Rank-up `2d/mv/rnk/LV_01/obj_s`: "Full-Fledged Member" is wider than its frame (warp `rankup_05`); narrower font or two lines
+
 ## Text
 - [ ] `dl_title` (trial version in another DS's Download Play list) drops "(Demo)": 48 bytes are too few, move the string (`docs/re/text.md`)

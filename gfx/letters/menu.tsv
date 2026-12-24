@@ -118,9 +118,9 @@ id	op	where	style	text
 2d/bg/multi_bg_02.screen	heal	148,146,75,21	#0058a0~170+1	-
 2d/bg/multi_bg_02.screen	text	32,150,92,18	bubble:15:#d03000	Start Cheering
 2d/bg/multi_bg_02.screen	text	144,150,92,18	bubble:15:#0058a0	Join Cheering
-2d/bg/multi_bg_t.screen	heal	38,68,180,18	#000000~200+1	-
+2d/bg/multi_bg_t.screen	heal	38,67,182,19	#000000~330+1	-
 2d/bg/multi_bg_t.screen	text	20,68,216,18	bubble:15:#000000	Split into parts and take turns
-2d/bg/multi_bg_t.screen	heal	52,141,154,18	#000000~200+1	-
+2d/bg/multi_bg_t.screen	heal	50,140,158,19	#000000~330+1	-
 2d/bg/multi_bg_t.screen	text	20,141,216,18	bubble:15:#000000	Split into teams and compete
 2d/bg/l_s_bg_01.screen	fill	0,0,110,35	#ffffff	-
 2d/bg/l_s_bg_01.screen	text	4,4,112,30	sfx:20-26:#000000	Cheer Alone
