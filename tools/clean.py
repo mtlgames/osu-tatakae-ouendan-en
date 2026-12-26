@@ -16,9 +16,9 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
+KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/pictures", "qa/review", "qa/plog2", "qa/manifest.tsv",
         "qa/manifest.tsv.build", "qa/manifest.tsv.waive")
-SAVES = {".sav", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
+SAVES = {".sav", ".dsv", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
 
 
 def git(repo, *args):

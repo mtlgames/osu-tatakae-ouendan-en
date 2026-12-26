@@ -74,3 +74,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - references/emulator-qa.md §QA tour: stills every 60 frames miss anything that shows for less than a second after a press. Add a run with stills every 5 frames for each button that starts a transition.
 - assets/playtester-brief.md: say how to scroll a touch map: chained touches with --gap 0 (`"t220,110*3" "t200,110*3" .. --gap 0`); every playtester lost calls to finding that out.
 - hooks/tsv_cols.py: an Edit whose old_string ends in a tab loses that tab in new_string; end the edit on the next column's text.
+- tools/clean.py (template): KEEP misses `work/qa/pictures` (picture-review verdicts) and SAVES misses `.dsv` (DeSmuME). It also deletes `work/qa/human/_run/<session>/battery`, the player's save: copy it to `work/saves/` first.
