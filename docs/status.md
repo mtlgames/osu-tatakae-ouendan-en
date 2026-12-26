@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done 2026-12-24, `tools/release.py --version 1.0 --force` exits 0. The zip is built and checked; publishing it is up to the user.
+- **Phase:** all done. 1.0 was published on 2026-12-26 (repo public, GitHub release v1.0, build `1562fdda`) after a human QA session without reports.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and two
@@ -60,7 +60,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     DONE. `tools/leftover.py` finds no picture that still looks like the original without a ruling. Saves: stage 1 played from a cold
     boot on both ROMs gives the same save file byte for byte, and each opens the other's. What was touched was built, toured and reviewed
     again on build `1562fdda`. `tools/release.py --version 1.0` makes `release/Osu_Tatakae_Ouendan_EN_v1.0.zip` (patch and README).
-- **Next:** nothing is left but publishing, which is the user's: `gh release create` was not run and the repo is still private.
+- **Next:** player reports (GitHub issues). `tools/clean.py` was run after publishing: see "Fresh clone" in `AGENTS.md` for the tools.
   Not covered by any check: a real DS or flash card, wireless play between two consoles, songs played by hand with the pen (the
   playtesters used the debug tool's cheat for them; the tutorial was tapped for real). After a change of lettering: build, `view.py --stale`, `shotcheck.py`,
   `offscreen.py`, `objcheck.py`, `review.py pictures`, `tour.py run`, `sheets`, `review`, `check`, in that order; after a change of
